@@ -1,0 +1,97 @@
+{
+  "doc_id": "A_0109",
+  "stratum": "A",
+  "rank": 109,
+  "key": "W7166082116",
+  "title": "Resource-Aware Neuro-Symbolic Reasoning for Local Small Language Models",
+  "year": 2026,
+  "venue_or_source": "arXiv",
+  "fulltext_url": "https://arxiv.org/pdf/2606.27281",
+  "fulltext_version": "arxiv v1",
+  "fulltext_sha256": "11511dbf3d7991e85c88a312e35ca619c508070a66151d12e8ac46414028b10c",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "laptop_desktop",
+  "accelerator": "mixed",
+  "runtimes": "LM Studio (MLX/Metal; CPU-only condition)",
+  "doc_type": "method_eval",
+  "n_devices": 1,
+  "items": {
+    "I1": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: thread, core, -t, nthreads, num_threads, affinity, big cores (a CPU-only condition is run ('lms load -gpu off') but the thread count is not stated)"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence (seeds govern data generation only; order of method runs not stated)"
+    },
+    "I3": {
+      "code": 1,
+      "evidence": "The repeated probe reports mean accuracy and mean latency across three independent local reruns",
+      "location": "Table 11 caption"
+    },
+    "I4": {
+      "code": 1,
+      "evidence": "Entries are mean ± sample standard deviation computed from logged runtime metadata.",
+      "location": "Table 12 caption (also bootstrap intervals, Sec. 6 Metrics)"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot (means with SD/bootstrap intervals only)"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C (text states thermal throttling was not measured ('It does not measure energy, thermal throttling'))"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, nvpmodel, MAXN, power saving, AC, performance mode (MacBook power source / battery / power mode not stated)"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, performance governor, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet (text states fixed system load was not controlled ('controlled repeated-session peak memory under fixed system load'))"
+    },
+    "I10": {
+      "code": 1,
+      "evidence": "latency is measured for serial execution on a single loaded local model",
+      "location": "Sec. 5 (method, resource policy paragraph)"
+    },
+    "I11": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Q4, INT4, INT8, GGUF, quant, bits per weight, bpw, GB, MB, model size (models described only as '4-bit artifact' / '4-bit LM Studio artifacts'; no exact scheme or file size)"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build, b followed by digits (LM Studio and MLX/Metal named without version)"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, prefill, decode, output length, generated (output budgets stated (128 answer tokens; 1024-1280 formalization tokens, Table 2) but input/prompt length not stated; only total tokens reported)"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "The primary hardware condition is a MacBook Pro with Apple M3 Pro and 18 GB of unified memory.",
+      "location": "Sec. 6 Experimental Design, Local hardware and models"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement (the 'artifact' is referred to but no repository or archive link is given)"
+    }
+  },
+  "coder_notes": "No journal-ref or DOI for a venue on the arXiv record. Latency is per-problem serial wall-clock (s) including multiple calls; I10 coded 1 on the 'single loaded local model' statement, which is a judgement call."
+}

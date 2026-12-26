@@ -1,0 +1,21 @@
+{
+ "doc_id": "P_0150",
+ "stratum": "P",
+ "rank": 150,
+ "key": "W7239753611",
+ "title": "Accelerating LLM Decoding on RISC-V AIoT Edge Devices via RMSNorm-Linear Fusion",
+ "year": 2026,
+ "venue_or_source": "Conference proceedings/Conference proceedings - IEEE International Conference on Systems, Man, and Cybernetics",
+ "fulltext_url": "",
+ "fulltext_version": "",
+ "fulltext_sha256": "",
+ "eligible": false,
+ "exclusion_reason": "C5: no free full text found (searched IEEE venue/DOI landing, Semantic Scholar and OpenAlex/Unpaywall OA locations, arXiv title search, web search)",
+ "device_class": "",
+ "accelerator": "",
+ "runtimes": "",
+ "doc_type": "",
+ "n_devices": 0,
+ "items": {},
+ "coder_notes": "Venue version (IEEE SMC 2026) is closed access; no arXiv or author copy located."
+}

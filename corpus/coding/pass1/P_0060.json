@@ -1,0 +1,97 @@
+{
+  "doc_id": "P_0060",
+  "stratum": "P",
+  "rank": 60,
+  "key": "W4409356606",
+  "title": "Imp: Highly Capable Large Multimodal Models for Mobile Devices",
+  "year": 2025,
+  "venue_or_source": "IEEE Transactions on Multimedia",
+  "fulltext_url": "https://arxiv.org/pdf/2405.12107",
+  "fulltext_version": "arxiv v2",
+  "fulltext_sha256": "818ec3553ef196d405a245cf6404edd39209d405d418fd22495539317f146c17",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "phone_tablet",
+  "accelerator": "mixed",
+  "runtimes": "llama.cpp (latency table); MLC for the ImpChat-Mobile app",
+  "doc_type": "method_eval",
+  "n_devices": 3,
+  "items": {
+    "I1": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: thread, core, -t, nthreads, num_threads, affinity, big cores"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, power saving, AC, performance mode"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Q4, INT4, INT8, GGUF, quant, bits per weight, bpw, GB, MB, model size"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build, b+digits"
+    },
+    "I13": {
+      "code": 1,
+      "evidence": "all models are fed with the same text prompt (41 tokens) and generate the response with the same length (stops at the 64th token)",
+      "location": "Sec. 5.2"
+    },
+    "I14": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Snapdragon, device names, SoC, phone model"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement"
+    }
+  },
+  "coder_notes": "Venue (TMM) version paywalled; arXiv v2 coded. I10 coded 0: text says \"the model loading time is not counted in the total time\" (exclusion, not a separate cold/warm report). I11 coded 0: \"16/8/4-bit\" with sizes in GB but no exact llama.cpp scheme. I14 coded 0: phones identified only by SoC (Snapdragon 8Gen3, 888), no device model. I15 coded 0: github.com/MILVLG/imp is the model code; no measurement scripts or data linked. n_devices includes an RTX 3090 (24 GB, not edge class); phone backend (CPU/GPU) not stated."
+}

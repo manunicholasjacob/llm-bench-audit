@@ -1,0 +1,75 @@
+{
+ "doc_id": "G_0024",
+ "items": {
+  "I1": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA: reported numbers are Adreno GPU runs with no CPU compute stage reported."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": "No order statement."
+  },
+  "I3": {
+   "code": 0,
+   "quotes": [],
+   "note": "No run count."
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": "No dispersion statistic."
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "TTFT reported as single values."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": "No thermal statement."
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": "No battery or power mode."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": "No clock or governor setting."
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": "No control of other activity."
+  },
+  "I10": {
+   "code": 0,
+   "quotes": [],
+   "note": "No warm-up or cold/warm statement."
+  },
+  "I11": {
+   "code": 0,
+   "quotes": [],
+   "note": "q4f16_0 named; no model size in bytes or bits per weight."
+  },
+  "I12": {
+   "code": 1,
+   "quotes": [
+    "pip install mlc_llm_adreno_cpu-0.1.dev0-cp38-cp38-manylinux_2_28_x86_64.whl"
+   ],
+   "note": "Getting Started, SDK installation; uncertain: version appears in install wheel names."
+  },
+  "I13": {
+   "code": 1,
+   "quotes": [
+    "Encode for 256 prompt",
+    "Decode (toks/sec) for 100"
+   ],
+   "note": "Model Coverage table headers; input length 256, decode length 100."
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "doc_id": "P_0244",
+ "items": {
+  "I1": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA rule: inference on Metal (MPS) GPU backend; no CPU compute stage reported."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I3": {
+   "code": 1,
+   "quotes": [
+    "Runs are repeated three times and averaged."
+   ],
+   "note": "Sec. IV-E."
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": "95% CIs are stated for MCC and F1, not for performance numbers."
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "Latency reported as averages only."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": "MacBook; no charging or power mode stated."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I10": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I11": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA rule: no quantized model measured (bfloat16 inference)."
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": "transformers and accelerate named without versions."
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": "Only an input cap (1,024 tokens) and 2-token generation limit (Sec. IV-D); actual input length not stated. Uncertain."
+  }
+ }
+}

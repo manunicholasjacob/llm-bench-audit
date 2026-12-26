@@ -1,0 +1,79 @@
+{
+ "doc_id": "P_0186",
+ "items": {
+  "I1": {
+   "code": 0,
+   "quotes": [],
+   "note": "Raspberry Pi 4 CPU inference; no thread or core count."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I3": {
+   "code": 0,
+   "quotes": [],
+   "note": "Averages per sample or query; number of runs not stated."
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I6": {
+   "code": 1,
+   "quotes": [
+    "measured after 100 warm-up iterations to\nstabilize thermal conditions"
+   ],
+   "note": "Section 3.3."
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": "Jetson modules; no power mode stated."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I10": {
+   "code": 1,
+   "quotes": [
+    "measured after 100 warm-up iterations to\nstabilize thermal conditions"
+   ],
+   "note": "Section 3.3."
+  },
+  "I11": {
+   "code": 1,
+   "quotes": [
+    "EdgeDistill Student (264 MB, INT4/INT8\n\n mixed)",
+    "EdgeDistill Student (264 MB, INT4/INT8\n\n mixed)"
+   ],
+   "note": "Table 6."
+  },
+  "I12": {
+   "code": 1,
+   "quotes": [
+    "Deep Learning Framework PyTorch 2.1.0 + CUDA 12.1"
+   ],
+   "note": "Table 1; unified environment for training and evaluation."
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": "Only a training maximum sequence length; no output length."
+  }
+ }
+}

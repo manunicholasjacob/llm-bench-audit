@@ -1,0 +1,97 @@
+{
+  "doc_id": "P_0073",
+  "stratum": "P",
+  "rank": 73,
+  "key": "W7223807052",
+  "title": "A retrieval-augmented generation system for Serbian military technical documentation using local language models",
+  "year": 2026,
+  "venue_or_source": "OTEH 2026 (proceedings)",
+  "fulltext_url": "https://scindeks-clanci.ceon.rs/data/pdf/proc-0095/2026/proc-00952606540V.pdf",
+  "fulltext_version": "venue",
+  "fulltext_sha256": "9465ee73524c9a5ea4ed54127c4e650b957d03d2bafec81b38b2da3178b72cfb",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "laptop_desktop",
+  "accelerator": "gpu",
+  "runtimes": "Ollama (Metal backend)",
+  "doc_type": "method_eval",
+  "n_devices": 1,
+  "items": {
+    "I1": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA: generation runs on the Apple M2 integrated GPU via Metal; no CPU compute stage reported"
+    },
+    "I2": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA: only one configuration (Gemma 3 4B on one machine) is measured"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over"
+    },
+    "I4": {
+      "code": 1,
+      "evidence": "Generation time averages 44.7 ± 31.8 seconds per query (median 38.2 seconds)",
+      "location": "Sec. 4.3, Table 2"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot (mean and median only)"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature (only sampling temperature = 0.3), cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, power saving, AC, performance mode"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA: no quantized model is stated as measured (Gemma 3 4B via Ollama, 3.3 GB, no quantization format given)"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build, b+digits (Ollama named without version)"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, prefill, decode, output length, generated (output averages 621 characters; input length not stated)"
+    },
+    "I14": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Apple M, device names (only \"Apple M2, 16 GB RAM\"; no device model)"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement"
+    }
+  },
+  "coder_notes": "Venue missing in order file; the PDF is the OTEH 2026 proceedings version (pp. 540-544). I3 coded 0: timing is averaged over the 90 evaluation queries, but no sentence ties a run/trial count to the timing. I11 NA because no quantization is stated (Ollama default build likely quantized, not inferred). I13: retrieval uses top-5 chunks (corpus average chunk 1,247 characters) but the prompt length itself is not stated. Saved text has the ± sign as a replacement character; I4 span checked against a UTF-8 extraction of the same PDF."
+}

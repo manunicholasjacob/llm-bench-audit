@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0166",
+  "stratum": "P",
+  "rank": 166,
+  "key": "W4415524653",
+  "title": "Lucio at RoboCup@Home: An Open-Hardware Mobile Manipulator with Modular Software and On-Device LLM Planning",
+  "year": 2025,
+  "venue_or_source": "IEEE-RAS International Conference on Humanoid Robots (Humanoids)",
+  "fulltext_url": "",
+  "fulltext_version": "",
+  "fulltext_sha256": "",
+  "eligible": false,
+  "exclusion_reason": "C5: no free full text found (searched venue/DOI landing page, OpenAlex and Semantic Scholar OA fields, arXiv API by title, web search for author copy)",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "IEEE Humanoids 2025 proceedings, closed (S2 and OpenAlex: CLOSED); no arXiv or author copy found. arXiv 2501.16899 (RDMM) uses the same robot but has a different title and scope, so it was not treated as this paper."
+}

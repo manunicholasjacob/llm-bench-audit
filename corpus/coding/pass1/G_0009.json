@@ -1,0 +1,97 @@
+{
+  "doc_id": "G_0009",
+  "stratum": "G",
+  "rank": 9,
+  "key": "https://github.com/ggml-org/llama.cpp/discussions/32609",
+  "title": "LokalBot: Running Qwen3.5 4B, EmbeddingGemma 2, and Gemma 4 E2B together via llama.cpp in a native desktop app (with latency & KV warm-up benchmarks)",
+  "year": 2026,
+  "venue_or_source": "llama.cpp discussions",
+  "fulltext_url": "https://github.com/ggml-org/llama.cpp/discussions/32609",
+  "fulltext_version": "web page (opening post via gh api graphql + linked Benchmarks/README.md at 8b7702b)",
+  "fulltext_sha256": "548f20a9875ad36d4e1001df8e1a9e4ffd729b39a76024cf16435c69c225cd25",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "laptop_desktop",
+  "accelerator": "mixed",
+  "runtimes": "llama.cpp (Metal; b10173), WhisperKit, Core ML, FluidAudio",
+  "doc_type": "report",
+  "n_devices": 2,
+  "items": {
+    "I1": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: thread, core, -t, nthreads, num_threads, affinity, big cores (CPU runs reported, e.g. Ryzen 7 9700X screen, but no thread count)"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence (only \"Swapping the order of the two options\" for classifier prompts, not run order)"
+    },
+    "I3": {
+      "code": 1,
+      "evidence": "Headless keystroke benchmark across 788 word positions on Apple Silicon:",
+      "location": "opening post, section 1"
+    },
+    "I4": {
+      "code": 1,
+      "evidence": "26-minute meeting in 33.4 s warm and 59.8 s cold; 91-minute meeting in 71.5–74.2 s.",
+      "location": "README, Summaries and actions row"
+    },
+    "I5": {
+      "code": 1,
+      "evidence": "Per keystroke: 56/102 ms vs 26/76 ms median/p95.",
+      "location": "README, Autocomplete row"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, nvpmodel, MAXN, power saving, AC, performance mode (Apple laptops mentioned; no power state stated)"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, performance governor, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet (\"idle pause\" refers to app idle time, not background control)"
+    },
+    "I10": {
+      "code": 1,
+      "evidence": "26-minute meeting in 33.4 s warm and 59.8 s cold",
+      "location": "README, Summaries and actions row"
+    },
+    "I11": {
+      "code": 1,
+      "evidence": "EmbeddingGemma 2 `Q8_0`",
+      "location": "README, Semantic search row; same row: \"at half the download (0.31 vs 0.64 GB)\""
+    },
+    "I12": {
+      "code": 1,
+      "evidence": "About 85 tok/s decode on llama.cpp b10173.",
+      "location": "README, Summaries and actions row"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, prefill, decode, output length, generated (input sizes as meeting minutes or \"~20K-token input\"; no output length)"
+    },
+    "I14": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: device names, SoC, Snapdragon, Dimensity, Apple M, Cortex, Jetson, RTX (\"one Apple M4 Max\" and \"Ryzen 7 9700X\" processors; no device model)"
+    },
+    "I15": {
+      "code": 1,
+      "evidence": "All benchmark harnesses and data are in [`Benchmarks/`](https://github.com/stevyhacker/LokalBot/tree/master/Benchmarks)",
+      "location": "opening post, closing paragraph"
+    }
+  },
+  "coder_notes": "Uncertain: I3 (788 keystroke positions read as trials behind the median), I4 (unlabeled ranges such as 71.5–74.2 s read as min/max), I11 (format+size given only for the EmbeddingGemma embedding model, not the generative models). README taken at its last commit before the post."
+}

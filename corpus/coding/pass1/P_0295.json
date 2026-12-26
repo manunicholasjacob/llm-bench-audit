@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0295",
+  "stratum": "P",
+  "rank": 295,
+  "key": "W7155484466",
+  "title": "TailorLLM: Collaborative End-Cloud Inference of Large and Small Language Models Based on Low-Rank Adaptation",
+  "year": 2026,
+  "venue_or_source": "European Conference on Computer Systems",
+  "fulltext_url": "",
+  "fulltext_version": "",
+  "fulltext_sha256": "",
+  "eligible": false,
+  "exclusion_reason": "C5-blocked: open access but automated retrieval blocked by a bot check",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "EuroSys 2026; Semantic Scholar and OpenAlex list the ACM DL PDF as hybrid OA (CC-BY), but dl.acm.org returned a 403 Cloudflare challenge; no arXiv version (title and abstract-term searches) or author copy found."
+}

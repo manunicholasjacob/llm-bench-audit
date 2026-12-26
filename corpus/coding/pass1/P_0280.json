@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0280",
+  "stratum": "P",
+  "rank": 280,
+  "key": "W7166592277",
+  "title": "Memory-Efficient KV Cache Optimization for Large Language Model Inference at the Edge",
+  "year": 2026,
+  "venue_or_source": "IEEE Conference on Computer Communications (INFOCOM)",
+  "fulltext_url": "",
+  "fulltext_version": "",
+  "fulltext_sha256": "",
+  "eligible": false,
+  "exclusion_reason": "C5: no free full text found (searched venue, arXiv, Semantic Scholar, Unpaywall, web)",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "IEEE INFOCOM 2026 version is closed access per Semantic Scholar, OpenAlex and Unpaywall; arXiv title searches and a web search found no preprint or author copy."
+}

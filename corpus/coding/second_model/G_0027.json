@@ -1,0 +1,81 @@
+{
+ "doc_id": "G_0027",
+ "items": {
+  "I1": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA rule I1: eligible LLM numbers run on iGPU or NPU; no CPU compute stage reported for them."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": "Several configurations; no order statement."
+  },
+  "I3": {
+   "code": 0,
+   "quotes": [],
+   "note": "No run or trial count for LLM numbers."
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": "No dispersion statistic."
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "TTFT reported, no percentile or distribution."
+  },
+  "I6": {
+   "code": 1,
+   "quotes": [
+    "Thermal Solution: Air Cooled for all power and performance KPIs"
+   ],
+   "note": "Configuration blocks in 200H entries."
+  },
+  "I7": {
+   "code": 1,
+   "quotes": [
+    "Power Mode: Best Power Efficiency mode for power KPIs in DC. Best Performance mode for performance benchmarks in AC."
+   ],
+   "note": "Configuration blocks in 200H entries."
+  },
+  "I8": {
+   "code": 1,
+   "quotes": [
+    "Processor: Intel Core Ultra 7 265H TDP=28W, HT Off, Turbo On;"
+   ],
+   "note": "Series 2 265H LLM claims."
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": "Only Defender etc. enabled and Administrator mode; no control of other activity."
+  },
+  "I10": {
+   "code": 0,
+   "quotes": [],
+   "note": "No warm-up or cache state."
+  },
+  "I11": {
+   "code": 0,
+   "quotes": [],
+   "note": "INT4 stated; no model size or bits per weight beyond the precision label."
+  },
+  "I12": {
+   "code": 1,
+   "quotes": [
+    "As measured by OpenVINO GenAI LLM Bench 2025.4.1"
+   ],
+   "note": "265H LLM claims."
+  },
+  "I13": {
+   "code": 1,
+   "quotes": [
+    "Beam: 1, BS: 1, Input: 1024, output: 128",
+    "Beam: 1, BS: 1, Input: 1024, output: 128"
+   ],
+   "note": "200H Llama-3-8B first-token latency entry."
+  }
+ }
+}

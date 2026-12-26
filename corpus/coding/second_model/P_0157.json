@@ -1,0 +1,76 @@
+{
+ "doc_id": "P_0157",
+ "items": {
+  "I1": {
+   "code": 1,
+   "quotes": [
+    "loads across the six higher-performance cores, excluding the"
+   ],
+   "note": "Sec 6.1, OnePlus 12; text is interleaved with Table 3."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": "Eviction/drop order is fixed by design; no run order randomisation or check."
+  },
+  "I3": {
+   "code": 1,
+   "quotes": [
+    "and random-out, averaged over 10 runs."
+   ],
+   "note": "Sec 6.3, Fig. 11b; applies to one policy."
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": "Large variance mentioned in words; no dispersion statistic or described error bars."
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "TTFT reported; no percentiles or distribution plot."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": "Thermal throttling discussed only as a limitation (Sec 7)."
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": "Battery current and voltage sampled; charging state, level or power mode not stated."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": "No clock or governor setting for measurements."
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": "ADB execution and core role assignment only; no control of other activity. Dummy process and apps are manipulations."
+  },
+  "I10": {
+   "code": 1,
+   "quotes": [
+    "ing amounts of LLM memory remaining in system memory."
+   ],
+   "note": "Sec 6.2; memory residency state of weights and KV cache."
+  },
+  "I11": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA rule I11: no quantized model weights stated; 8-bit quantization is applied to KV cache compression."
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": "llama.cpp named without version."
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": "Input of 8 tokens and context lengths stated; output length not stated (TTFT metric)."
+  }
+ }
+}

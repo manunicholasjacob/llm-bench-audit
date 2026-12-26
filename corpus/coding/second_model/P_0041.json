@@ -1,0 +1,75 @@
+{
+ "doc_id": "P_0041",
+ "items": {
+  "I1": {
+   "code": 0,
+   "quotes": [],
+   "note": "CPU kernel results reported without thread or core count."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": "No order statement."
+  },
+  "I3": {
+   "code": 0,
+   "quotes": [],
+   "note": "No run or trial count."
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": "No dispersion statistic."
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "Latency reported; no percentile or distribution plot."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": "Thermal behaviour only mentioned as a possible cause of differences; no state or cooling."
+  },
+  "I7": {
+   "code": 1,
+   "quotes": [
+    "bench power supply, and use the resulting electrical traces to com-"
+   ],
+   "note": "Section 5.3; uncertain: laptops powered and measured through a lab bench supply; no power plan."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": "No clock or governor setting."
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": "No control of other activity."
+  },
+  "I10": {
+   "code": 0,
+   "quotes": [],
+   "note": "No warm-up, cold/warm or load statement."
+  },
+  "I11": {
+   "code": 1,
+   "quotes": [
+    "asymmetric quantization with group size 128.",
+    "as packed 4-bit integers with per-group scales and zero-points."
+   ],
+   "note": "Sections 2.2; AWQ-style 4-bit weights; footnote 3 also gives Q4_K bits."
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": "llama.cpp named with a date only; no version or commit."
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": "Prompt sizes given; generated length for generation throughput not stated."
+  }
+ }
+}

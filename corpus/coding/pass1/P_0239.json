@@ -1,0 +1,97 @@
+{
+  "doc_id": "P_0239",
+  "stratum": "P",
+  "rank": 239,
+  "key": "W4405934565",
+  "title": "EdgeShard: Efficient LLM Inference via Collaborative Edge Computing",
+  "year": 2024,
+  "venue_or_source": "IEEE Internet of Things Journal",
+  "fulltext_url": "https://arxiv.org/pdf/2405.14371",
+  "fulltext_version": "arxiv v1",
+  "fulltext_sha256": "ebd45b7b39f583e95edf8a6cbde60076cbbb8383553fccf79112789501f21053",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "embedded_gpu",
+  "accelerator": "gpu",
+  "runtimes": "not named",
+  "doc_type": "method_eval",
+  "n_devices": 3,
+  "items": {
+    "I1": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: thread, core, -t, nthreads, num_threads, affinity, big cores (execution unit (CPU or GPU) not stated for the Jetson runs, so the GPU-only NA rule cannot be applied from the text)"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over (Table IV reports 'average latency'; profiling 'take the average'; number of runs not stated)"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR ('variance of 20%' refers to the emulated link bandwidth setting, not a dispersion statistic)"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot (average ms/token only)"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, nvpmodel, MAXN, power saving, AC, performance mode (Jetson power mode not stated)"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, performance governor, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet ('idle' appears only for pipeline bubbles)"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard ('dynamic model loading' refers to profiling on low-memory devices, not cold vs warm state)"
+    },
+    "I11": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA: no quantized model measured ('We use full-precision model inference in all the following experiments')"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build, b followed by digits (no inference framework named)"
+    },
+    "I13": {
+      "code": 1,
+      "evidence": "We extract a subset of samples with the length of input tokens as 32 and generate 96 tokens.",
+      "location": "Sec. V-A Benchmarks"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "We use 15 devices, including 12 Jetson AGX Orin, 2 Jetson Orin NX, and one cloud server",
+      "location": "Sec. V-A Testbed; Table III (Jetson AGX Orin, Jetson Orin NX, RTX 3090)"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement"
+    }
+  },
+  "coder_notes": "Venue version (IEEE IoT-J) paywalled; coded arXiv v1. Eligible via the Edge-Solo Llama2-7B result on a single Jetson AGX Orin (Table IV); n_devices counts distinct models (15 physical units incl. an RTX 3090 'cloud server'); accelerator recorded as gpu although the text gives only TFLOPS, not the execution unit."
+}

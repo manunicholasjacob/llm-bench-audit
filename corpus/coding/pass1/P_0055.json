@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0055",
+  "stratum": "P",
+  "rank": 55,
+  "key": "W7202124637",
+  "title": "Adaptive Task Scheduling for Edge Large Language Models Based on Multi-Source Sensing Context",
+  "year": 2026,
+  "venue_or_source": "International Conference on Electronic Information Technology and Computer Engineering (EITCE)",
+  "fulltext_url": "https://www.researchsquare.com/article/rs-10009913/latest.pdf",
+  "fulltext_version": "author copy",
+  "fulltext_sha256": "e0ee12f69ccd90dbb5ff364fd3a2096eee66a3a1da9d8719da5339b7ec303dc1",
+  "eligible": false,
+  "exclusion_reason": "C2: only relative latency/energy gains (percent vs FCFS) from a combined event-driven simulation and prototype; the LLM is an unnamed \"compact transformer-based LLM\" with no size, and no device is identified",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "Research Square preprint (Short Report, posted 15 Jun 2026) coded as the free copy of the EITCE paper. Results come mainly from a simulated six-node cluster; the prototype is described only as validating the latency trend, so no absolute measured number for an identifiable >=100M generative LM on identified edge hardware is reported (C3 also unverifiable)."
+}

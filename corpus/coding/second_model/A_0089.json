@@ -1,0 +1,70 @@
+{
+ "doc_id": "A_0089",
+ "items": {
+  "I1": {
+   "code": 0,
+   "quotes": [],
+   "note": "CPU used (FAISS, CPU backend); SoC core counts given but no thread count used."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": "No order statement."
+  },
+  "I3": {
+   "code": 0,
+   "quotes": [],
+   "note": "Averages reported; no run or query count."
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": "No dispersion statistic."
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "Only average latency."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": "No thermal statement."
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": "No battery, charging or power mode."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": "Only maximum CPU clock in SoC spec table; no setting or governor."
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": "Background contention levels used to train the regression model, not to control measurements."
+  },
+  "I10": {
+   "code": 0,
+   "quotes": [],
+   "note": "No warm-up or cold/warm statement."
+  },
+  "I11": {
+   "code": 0,
+   "quotes": [],
+   "note": "INT8 stated; no model size in bytes or bits per weight."
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": "llama.cpp, Powerserve, Faiss named without versions."
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": "Approximate input lengths given; output length not stated."
+  }
+ }
+}

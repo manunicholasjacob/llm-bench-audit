@@ -1,0 +1,97 @@
+{
+  "doc_id": "P_0229",
+  "stratum": "P",
+  "rank": 229,
+  "key": "W4416873642",
+  "title": "Edge-First Language Model Inference: Models, Metrics, and Tradeoffs",
+  "year": 2025,
+  "venue_or_source": "IEEE International Conference on Distributed Computing Systems Workshops (ICDCSW)",
+  "fulltext_url": "https://arxiv.org/pdf/2505.16508",
+  "fulltext_version": "arxiv v2",
+  "fulltext_sha256": "bd1c192887c7cab3115cc9d01f3c7433fc6bed60a9335d4d3880b2d0d3f5b9b3",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "embedded_gpu",
+  "accelerator": "gpu",
+  "runtimes": "not named",
+  "doc_type": "benchmark_study",
+  "n_devices": 2,
+  "items": {
+    "I1": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA: every reported on-device number runs on the Jetson GPU ('All experiments on the Jetson used its on-board GPU'); no CPU compute stage reported"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over ('average' power/energy per query reported; number of runs not stated)"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR (error bars appear only for network latency to cloud LLM services (Fig. 1), not for on-device numbers)"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot (TTFT reported as a single value per model)"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, nvpmodel, MAXN, power saving, AC, performance mode (Jetson power mode not stated)"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, performance governor, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA: no quantized model is stated as measured (models named only as Qwen2.5:0.5b etc.; quantization mentioned only in background)"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build, b followed by digits (no inference runtime named)"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, prefill, decode, output length, generated (input 48 / output 249 tokens stated only for the GPT-4 cloud cost example, not for the edge runs)"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "we used two edge devices--Jetson AGX Orin and Jetson Nano Orin, commonly found in edge AI applications",
+      "location": "Sec. III-B"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement"
+    }
+  },
+  "coder_notes": "Venue version (ICDCSW 2025) paywalled; coded arXiv v2 (accepted-version note on p.1). A smartphone is mentioned but no smartphone result is reported, so n_devices=2; I14 coded 1 on the Jetson module names (Orin SoC implied by the module name), which is a judgement call; Sec. V is simulation only and was not coded."
+}

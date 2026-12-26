@@ -1,0 +1,15 @@
+{"doc_id":"G_0028","items":{
+"I1":{"code":0,"quotes":[],"note":"Threads mentioned as nth, no count given."},
+"I2":{"code":0,"quotes":[],"note":""},
+"I3":{"code":0,"quotes":[],"note":""},
+"I4":{"code":0,"quotes":[],"note":""},
+"I5":{"code":"NA","quotes":[],"note":"NA rule: no latency metric reported (throughput, memory, size, kernel cycles)."},
+"I6":{"code":0,"quotes":[],"note":""},
+"I7":{"code":"NA","quotes":[],"note":"NA rule: desktop CPU workstation, no battery and no power mode discussed."},
+"I8":{"code":0,"quotes":[],"note":""},
+"I9":{"code":0,"quotes":[],"note":""},
+"I10":{"code":1,"quotes":["| **`pp = 403` (Slot-0 Warm)** | `25.05 tok/s` | **`44.36 tok/s`** | **`+77.1%`** |"],"note":"Section 2 table; warm state marked for one row."},
+"I11":{"code":1,"quotes":["custom **64-weight block `GGML_TYPE_Q2_0` (`3.75 bpw`, 30 bytes/64 weights)**","**File size:** `76.87 GiB` $\\rightarrow$ **`56.56 GiB`**"],"note":"Section 1."},
+"I12":{"code":1,"quotes":["| Baseline `v2.3.0` (`tok/s`) | Whole-Model 4-Level Cache-Tiled `v2.4.0` (`tok/s`) |"],"note":"Section 2 table; versions appear to be of the authors' patch set on llama.cpp."},
+"I13":{"code":0,"quotes":[],"note":"Prompt lengths given; no output length."}
+}}

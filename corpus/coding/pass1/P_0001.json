@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0001",
+  "stratum": "P",
+  "rank": 1,
+  "key": "W7163366670",
+  "title": "HALO: A heterogeneous accelerator for low-latency and energy-efficient edge LLM inference",
+  "year": 2026,
+  "venue_or_source": "Future Generation Computer Systems",
+  "fulltext_url": "",
+  "fulltext_version": "",
+  "fulltext_sha256": "",
+  "eligible": false,
+  "exclusion_reason": "C5: no free full text found (searched venue/DOI landing page, OpenAlex and Semantic Scholar OA fields, arXiv API by title, web search for author copy)",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "Venue (Future Generation Computer Systems) closed. arXiv 2510.02675 \"HALO: Memory-Centric Heterogeneous Accelerator with 2.5D Integration for Low-Batch LLM Inference\" has a different title and scope, so it was not treated as this paper."
+}

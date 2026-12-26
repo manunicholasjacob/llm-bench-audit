@@ -1,0 +1,21 @@
+{
+  "doc_id": "A_0056",
+  "stratum": "A",
+  "rank": 56,
+  "key": "W7129680073",
+  "title": "GLIMPSE : Real-Time Text Recognition and Contextual Understanding for VQA in Wearables",
+  "year": 2026,
+  "venue_or_source": "arXiv",
+  "fulltext_url": "https://arxiv.org/pdf/2602.13479",
+  "fulltext_version": "arxiv v1",
+  "fulltext_sha256": "fa9a469500d962ca90bc7abda95cdcbc6209f76709cdac6cc7b323b38d704747",
+  "eligible": false,
+  "exclusion_reason": "C2/C3: no on-device performance number for a generative LM; on-device components are vision-only (blur, text detection, OCR) and the Video LLM runs server-side; wearable power is reported only relative to a streaming baseline",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "On-device latency (~70 ms per frame) is for a detection model; LLM reasoning is server-side with no hardware or timing reported."
+}

@@ -1,0 +1,70 @@
+{
+ "doc_id": "P_0147",
+ "items": {
+  "I1": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA: reported inference runs on the GPU (RTX 4060 Ti 16GB); no CPU compute stage reported."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": "Three schedulers compared; no order statement."
+  },
+  "I3": {
+   "code": 0,
+   "quotes": [],
+   "note": "No repetition count; task counts are not repeats."
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": "No dispersion statistic."
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "No percentile; Fig. 6 mentions numerical distributions of TPOT but no distribution plot type is described. Uncertain."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": "No thermal statement."
+  },
+  "I7": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA: desktop host with no power mode discussed."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": "No clock or governor statement."
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": "No background control stated."
+  },
+  "I10": {
+   "code": 0,
+   "quotes": [],
+   "note": "No warm-up or load statement."
+  },
+  "I11": {
+   "code": 0,
+   "quotes": [],
+   "note": "INT4 and 6GB GPU memory given; INT4 is not an exact scheme and the figure is a memory requirement. Uncertain."
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": "FastLLM named without version."
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": "Prompt and output lengths not stated."
+  }
+ }
+}

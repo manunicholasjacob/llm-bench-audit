@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0029",
+  "stratum": "P",
+  "rank": 29,
+  "key": "W7161146633",
+  "title": "GreenGuard: A neuro-symbolic edge-LLM controller for safe and energy-aware greenhouse microclimate regulation",
+  "year": 2026,
+  "venue_or_source": "Smart Agricultural Technology",
+  "fulltext_url": "https://www.sciencedirect.com/science/article/pii/S2772375526004065",
+  "fulltext_version": "venue",
+  "fulltext_sha256": "3c3987a5b004fec4b430ce300061ad481faa0db2a0d75e935bd3a16026b1db03",
+  "eligible": false,
+  "exclusion_reason": "C3: LLM latency (about 0.92 s per decision) measured on unspecified hardware (\"CUDA-capable GPU when available; otherwise CPU\"); no device named, so edge-class hardware cannot be established",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "Venue OA page blocked scripted download (HTTP 403); read in the browser. The saved file is a verbatim excerpt; fulltext_sha256 is of that excerpt, and the SHA-256 of the full rendered article text (1efd5636b2f796ef8e28a5cd30a791ba1e90741ea7d57947a140d27ef7afa419) is recorded in the excerpt header. Greenhouse dynamics are simulated, but the LLM inference itself appears to run physically; exclusion rests on C3."
+}

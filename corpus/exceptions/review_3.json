@@ -1,0 +1,1171 @@
+[
+ {
+  "doc_id": "A_0004",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "OTHER-WORK",
+    "reason": "Describes edge idling in existing stop-and-wait pipelines, not measurement control."
+   },
+   {
+    "n": 2,
+    "decision": "OTHER-WORK",
+    "reason": "Describes existing frameworks leaving the edge idle; not background-load control."
+   },
+   {
+    "n": 3,
+    "decision": "DESIGN",
+    "reason": "Idle compute used by the proposed method to expand a token tree."
+   },
+   {
+    "n": 4,
+    "decision": "DESIGN",
+    "reason": "Attention isolation mask in the method, not process isolation."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0031",
+  "item": "I11",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "PARTIAL",
+    "reason": "AWQ 4-bit INT4 format stated; no model size in bytes anywhere in the text."
+   },
+   {
+    "n": 2,
+    "decision": "PARTIAL",
+    "reason": "INT8 format for vision networks only; no model size in bytes."
+   },
+   {
+    "n": 3,
+    "decision": "PARTIAL",
+    "reason": "AWQ INT4 format stated; model size in bytes not stated anywhere."
+   },
+   {
+    "n": 4,
+    "decision": "REF",
+    "reason": "Title of the cited AWQ paper."
+   },
+   {
+    "n": 5,
+    "decision": "SPEC",
+    "reason": "24 GB is device memory in the hardware table, not model size."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0044",
+  "item": "I3",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "\"three times\" is a performance ratio, not a repetition count."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0049",
+  "item": "I4",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "95% of accepted tokens retained, not a confidence interval."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0053",
+  "item": "I8",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "VAGUE",
+    "reason": "Warm-up lets clocks stabilize; no clock setting, governor, or default-scaling statement."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "General architecture discussion of discrete GPU clock speeds."
+   },
+   {
+    "n": 3,
+    "decision": "VAGUE",
+    "reason": "Explains sustained clocks from active cooling; no frequency setting stated."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0054",
+  "item": "I8",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "2.4 GHz is the WiFi band, not a processor clock."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0057",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Idle power refers to energy accounting baseline, not background activity control."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0073",
+  "item": "I7",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "\"Performance Modeling\" section title, not a device performance mode."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0074",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "\"isolate\" means isolating an experimental effect; also in an appendix."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0089",
+  "item": "I1",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Stage-accelerator affinity in scheduling, not CPU thread affinity."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "Stage-accelerator affinity in scheduling, not CPU thread affinity."
+   },
+   {
+    "n": 3,
+    "decision": "OTHER-WORK",
+    "reason": "Related-work comparison table of prior systems' affinity support."
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "Stage-accelerator affinity in scheduling, not CPU thread affinity."
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "Stage-accelerator affinity in scheduling, not CPU thread affinity."
+   },
+   {
+    "n": 6,
+    "decision": "DESIGN",
+    "reason": "Profiling models capturing PU affinity for the proposed scheduler."
+   },
+   {
+    "n": 7,
+    "decision": "SENSE",
+    "reason": "Stage-accelerator affinity in scheduling, not CPU thread affinity."
+   },
+   {
+    "n": 8,
+    "decision": "SENSE",
+    "reason": "Stage-accelerator affinity in scheduling, not CPU thread affinity."
+   },
+   {
+    "n": 9,
+    "decision": "SENSE",
+    "reason": "Stage-accelerator affinity in scheduling, not CPU thread affinity."
+   },
+   {
+    "n": 10,
+    "decision": "DESIGN",
+    "reason": "Scheduler assigning stages to accelerators; not a thread count."
+   },
+   {
+    "n": 11,
+    "decision": "SENSE",
+    "reason": "Stage-accelerator affinity in scheduling, not CPU thread affinity."
+   },
+   {
+    "n": 12,
+    "decision": "SENSE",
+    "reason": "Stage-accelerator affinity in scheduling, not CPU thread affinity."
+   },
+   {
+    "n": 13,
+    "decision": "SENSE",
+    "reason": "Stage-accelerator affinity in scheduling, not CPU thread affinity."
+   },
+   {
+    "n": 14,
+    "decision": "DESIGN",
+    "reason": "Affinity-aware scheduling result claim; no thread count."
+   },
+   {
+    "n": 15,
+    "decision": "SENSE",
+    "reason": "Stage-accelerator affinity in scheduling, not CPU thread affinity."
+   },
+   {
+    "n": 16,
+    "decision": "DESIGN",
+    "reason": "Summarizes scheduler design awareness of hardware affinity; no thread count."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0089",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Section heading \"Background\"."
+   },
+   {
+    "n": 2,
+    "decision": "DESIGN",
+    "reason": "Background contention levels used to train the regression cost model."
+   },
+   {
+    "n": 3,
+    "decision": "DESIGN",
+    "reason": "Scheduler issues nodes when a processing unit becomes idle."
+   },
+   {
+    "n": 4,
+    "decision": "DESIGN",
+    "reason": "Scheduling algorithm loop over idle processing units."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0090",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "\"Background\" is an abstract heading meaning context."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "Table-of-contents entry \"Background and Related Work\"."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "Section heading \"Background and Related Work\"."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0097",
+  "item": "I5",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "DESIGN",
+    "reason": "20th-percentile similarity threshold for memory segmentation."
+   },
+   {
+    "n": 2,
+    "decision": "DESIGN",
+    "reason": "Percentile similarity threshold for boundaries; not a latency percentile."
+   },
+   {
+    "n": 3,
+    "decision": "DESIGN",
+    "reason": "Percentile threshold in the method; not latency distribution."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0101",
+  "item": "I11",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "PARTIAL",
+    "reason": "Q4_K_M format stated; model size in bytes or bpw not stated anywhere."
+   },
+   {
+    "n": 2,
+    "decision": "PARTIAL",
+    "reason": "Q4_K_M format and commit stated; no model file size or bpw."
+   },
+   {
+    "n": 3,
+    "decision": "OTHER-WORK",
+    "reason": "Introductory citation of 4-bit quantization in prior work."
+   },
+   {
+    "n": 4,
+    "decision": "VAGUE",
+    "reason": "Abbreviation list entry for AWQ; no measured format."
+   },
+   {
+    "n": 5,
+    "decision": "REF",
+    "reason": "Reference list entry for AWQ."
+   },
+   {
+    "n": 6,
+    "decision": "REF",
+    "reason": "Reference list entry for GPTQ."
+   },
+   {
+    "n": 7,
+    "decision": "SENSE",
+    "reason": "16 GB is device RAM, not model size."
+   },
+   {
+    "n": 8,
+    "decision": "SENSE",
+    "reason": "Resident server memory in GiB, not model size in bytes."
+   },
+   {
+    "n": 9,
+    "decision": "SENSE",
+    "reason": "Maximum resident set size, not model file size."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0107",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "\"version\" refers to model variants (instruct versions), not runtime version."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "Instruct version of models, not a runtime version."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "Dataset version description."
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "LLaMA model versions, not runtime version."
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "Model name suffix v0.1 of Mixtral, not runtime."
+   },
+   {
+    "n": 6,
+    "decision": "SENSE",
+    "reason": "Section number, not a version."
+   },
+   {
+    "n": 7,
+    "decision": "SENSE",
+    "reason": "Section number, not a version."
+   },
+   {
+    "n": 8,
+    "decision": "SENSE",
+    "reason": "Section number, not a version."
+   },
+   {
+    "n": 9,
+    "decision": "SENSE",
+    "reason": "Section number, not a version."
+   },
+   {
+    "n": 10,
+    "decision": "SENSE",
+    "reason": "Section number, not a version."
+   },
+   {
+    "n": 11,
+    "decision": "SENSE",
+    "reason": "Section number, not a version."
+   },
+   {
+    "n": 12,
+    "decision": "SENSE",
+    "reason": "Section number, not a version."
+   },
+   {
+    "n": 13,
+    "decision": "SENSE",
+    "reason": "Section number, not a version."
+   },
+   {
+    "n": 14,
+    "decision": "SENSE",
+    "reason": "Section number, not a version."
+   },
+   {
+    "n": 15,
+    "decision": "SENSE",
+    "reason": "Section number, not a version."
+   },
+   {
+    "n": 16,
+    "decision": "SENSE",
+    "reason": "Section number, not a version."
+   },
+   {
+    "n": 17,
+    "decision": "SENSE",
+    "reason": "\"released\" refers to models, not runtime release."
+   },
+   {
+    "n": 18,
+    "decision": "SENSE",
+    "reason": "Model release year, not runtime."
+   },
+   {
+    "n": 19,
+    "decision": "SENSE",
+    "reason": "Dataset release, not runtime."
+   },
+   {
+    "n": 20,
+    "decision": "SENSE",
+    "reason": "Released model evaluation setting, not runtime version."
+   },
+   {
+    "n": 21,
+    "decision": "SENSE",
+    "reason": "Device release time in hardware table."
+   }
+  ]
+ },
+ {
+  "doc_id": "G_0009",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Idle pause causes cold state; not control of background activity."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "Idle server memory footprint, not background load control."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "\"pinned\" means a fixed software configuration, not CPU pinning."
+   }
+  ]
+ },
+ {
+  "doc_id": "G_0027",
+  "item": "I1",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SPEC",
+    "reason": "\"CPU: 16 cores\" is a nominal processor specification in a system listing."
+   }
+  ]
+ },
+ {
+  "doc_id": "G_0028",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Title term for L3 cache isolation, not process isolation."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "Isolated kernel microbenchmark speedup, not background isolation."
+   },
+   {
+    "n": 3,
+    "decision": "DESIGN",
+    "reason": "Cache-way isolation optimization heading."
+   },
+   {
+    "n": 4,
+    "decision": "DESIGN",
+    "reason": "Prefetch hints isolating weights in cache; kernel mechanism."
+   },
+   {
+    "n": 5,
+    "decision": "DESIGN",
+    "reason": "Accumulators pinned in registers; kernel mechanism."
+   },
+   {
+    "n": 6,
+    "decision": "DESIGN",
+    "reason": "Pinning activations in cache; kernel mechanism, not CPU pinning."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0041",
+  "item": "I2",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "DESIGN",
+    "reason": "Interleaved pre-tiling memory layout, not interleaved run order."
+   },
+   {
+    "n": 2,
+    "decision": "DESIGN",
+    "reason": "Interleaved pre-tiling memory layout, not interleaved run order."
+   },
+   {
+    "n": 3,
+    "decision": "DESIGN",
+    "reason": "Interleaved pre-tiling memory layout, not interleaved run order."
+   },
+   {
+    "n": 4,
+    "decision": "DESIGN",
+    "reason": "Interleaved pre-tiling memory layout, not interleaved run order."
+   },
+   {
+    "n": 5,
+    "decision": "DESIGN",
+    "reason": "Interleaved pre-tiling memory layout, not interleaved run order."
+   },
+   {
+    "n": 6,
+    "decision": "DESIGN",
+    "reason": "Interleaved pre-tiling memory layout, not interleaved run order."
+   },
+   {
+    "n": 7,
+    "decision": "DESIGN",
+    "reason": "Interleaved pre-tiling memory layout, not interleaved run order."
+   },
+   {
+    "n": 8,
+    "decision": "DESIGN",
+    "reason": "Interleaved pre-tiling memory layout, not interleaved run order."
+   },
+   {
+    "n": 9,
+    "decision": "DESIGN",
+    "reason": "Interleaved pre-tiling memory layout, not interleaved run order."
+   },
+   {
+    "n": 10,
+    "decision": "DESIGN",
+    "reason": "Interleaved pre-tiling memory layout, not interleaved run order."
+   },
+   {
+    "n": 11,
+    "decision": "DESIGN",
+    "reason": "Interleaved pre-tiling memory layout, not interleaved run order."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0042",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Section heading \"Background and Motivation\"."
+   },
+   {
+    "n": 2,
+    "decision": "DESIGN",
+    "reason": "System background energy term in the proposed energy model."
+   },
+   {
+    "n": 3,
+    "decision": "DESIGN",
+    "reason": "Background energy component in the model results."
+   },
+   {
+    "n": 4,
+    "decision": "DESIGN",
+    "reason": "Model for background energy amortization."
+   },
+   {
+    "n": 5,
+    "decision": "DESIGN",
+    "reason": "Table legend: system background energy component."
+   },
+   {
+    "n": 6,
+    "decision": "DESIGN",
+    "reason": "Table legend: system background energy component."
+   },
+   {
+    "n": 7,
+    "decision": "DESIGN",
+    "reason": "Background energy from idle components as a model component."
+   },
+   {
+    "n": 8,
+    "decision": "DESIGN",
+    "reason": "SoC idle power used in background energy formula."
+   },
+   {
+    "n": 9,
+    "decision": "VAGUE",
+    "reason": "Active-minus-idle power; \"other conditions held constant\" names no background activity control."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0065",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SPEC",
+    "reason": "ARM v8.2 is the CPU architecture in a hardware spec."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0067",
+  "item": "I5",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "DESIGN",
+    "reason": "Percentile clipping in the quantization method."
+   },
+   {
+    "n": 2,
+    "decision": "DESIGN",
+    "reason": "CDF estimated for quantization thresholds, not latency distribution."
+   },
+   {
+    "n": 3,
+    "decision": "DESIGN",
+    "reason": "Inverse CDF used to derive quantization thresholds."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0102",
+  "item": "I3",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Wikipedia pages referenced more than 10 times; dataset filter."
+   },
+   {
+    "n": 2,
+    "decision": "DESIGN",
+    "reason": "Model update interval every 20 rounds."
+   },
+   {
+    "n": 3,
+    "decision": "DESIGN",
+    "reason": "Window over recent 500 rounds in the method."
+   },
+   {
+    "n": 4,
+    "decision": "VAGUE",
+    "reason": "Ablation over query rounds; unclear repeats, metric is method efficiency weight."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0143",
+  "item": "I1",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SPEC",
+    "reason": "32 cores is the nominal CPU specification of the laptop."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0147",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "\"background\" meaning context in roadmap."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "Section heading \"Background and Related Work\"."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "Section heading fragment \"Background\"."
+   },
+   {
+    "n": 4,
+    "decision": "OTHER-WORK",
+    "reason": "Describes batch processing leaving tasks idle in prior systems."
+   },
+   {
+    "n": 5,
+    "decision": "DESIGN",
+    "reason": "Proposed rate allocation from idle to overloaded states."
+   },
+   {
+    "n": 6,
+    "decision": "OTHER-WORK",
+    "reason": "Splitwise/DistServe isolate phases; another system."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0157",
+  "item": "I4",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "std::promise C++ primitive, not standard deviation."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0168",
+  "item": "I4",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "95% CPU utilization, not a confidence interval."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "95% CPU utilization, not a dispersion statistic."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "95% CPU utilization, not a dispersion statistic."
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "95% CPU utilization, not a dispersion statistic."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0174",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Quantized model versions, not runtime version."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "Lower-parameter model versions."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "\"conversion\" matched; timestamp conversion, not a version."
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "Q4 quantized versions of models, not runtime version."
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "Section number, not a version."
+   },
+   {
+    "n": 6,
+    "decision": "SENSE",
+    "reason": "Section number, not a version."
+   },
+   {
+    "n": 7,
+    "decision": "SENSE",
+    "reason": "Section number, not a version."
+   },
+   {
+    "n": 8,
+    "decision": "SENSE",
+    "reason": "Section number, not a version."
+   },
+   {
+    "n": 9,
+    "decision": "SENSE",
+    "reason": "Section number, not a version."
+   },
+   {
+    "n": 10,
+    "decision": "SENSE",
+    "reason": "Section number, not a version."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0191",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "v0.3 is the Mistral model version, not a runtime."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0229",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Model family version, not runtime version."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "Gemma2 model versions, not runtime version."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0233",
+  "item": "I4",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "std of query distributions, not dispersion of a performance number."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "std of quantized query/key values, not performance dispersion."
+   },
+   {
+    "n": 3,
+    "decision": "DESIGN",
+    "reason": "Variance of weight distribution in the QAT formulation."
+   },
+   {
+    "n": 4,
+    "decision": "DESIGN",
+    "reason": "Distribution variance difference motivating the method."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0244",
+  "item": "I10",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Learning-rate warmup in fine-tuning, not inference warm-up."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "warmup_ratio is a training schedule setting."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0261",
+  "item": "I4",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "VAGUE",
+    "reason": "IQR used only for outlier filtering; means reported without dispersion."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0262",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "\"background\" meaning context in roadmap."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "Section heading \"Background\"."
+   },
+   {
+    "n": 3,
+    "decision": "DESIGN",
+    "reason": "Compute units idle during memory-bound decode; architectural explanation."
+   },
+   {
+    "n": 4,
+    "decision": "OTHER-WORK",
+    "reason": "Accelerator idle waiting for host data, cited from prior work."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0307",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "REF",
+    "reason": "Journal editorial metadata \"final revised version\"."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "v0.3 is the Swallow model version, not a runtime."
+   },
+   {
+    "n": 3,
+    "decision": "REF",
+    "reason": "DOI in reference list."
+   },
+   {
+    "n": 4,
+    "decision": "REF",
+    "reason": "DOI in reference list."
+   },
+   {
+    "n": 5,
+    "decision": "REF",
+    "reason": "DOI in reference list."
+   },
+   {
+    "n": 6,
+    "decision": "SENSE",
+    "reason": "\"Committee\" matched; ethics committee, not a commit."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0308",
+  "item": "I4",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Standard deviation reported for accuracy, not for a speed or latency measurement."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "Table caption: std of zero-shot accuracy, not a performance measurement."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0324",
+  "item": "I4",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "95% F1-score accuracy, not a confidence interval."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "95% accuracy, not a dispersion statistic."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0344",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Section heading \"Background and Motivation\"."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "User-study rating dimension name, not background-load control."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "User-study rating of background non-interference."
+   },
+   {
+    "n": 4,
+    "decision": "DESIGN",
+    "reason": "Describes when the method populates its cache in the user study."
+   },
+   {
+    "n": 5,
+    "decision": "DESIGN",
+    "reason": "Method runs cache population during device idle time."
+   },
+   {
+    "n": 6,
+    "decision": "DESIGN",
+    "reason": "Method runs cache population during device idle time."
+   },
+   {
+    "n": 7,
+    "decision": "DESIGN",
+    "reason": "Method runs cache population during device idle time."
+   },
+   {
+    "n": 8,
+    "decision": "DESIGN",
+    "reason": "Method runs cache population during device idle time."
+   },
+   {
+    "n": 9,
+    "decision": "DESIGN",
+    "reason": "Method runs cache population during device idle time."
+   },
+   {
+    "n": 10,
+    "decision": "DESIGN",
+    "reason": "Method runs cache population during device idle time."
+   },
+   {
+    "n": 11,
+    "decision": "DESIGN",
+    "reason": "Method runs cache population during device idle time."
+   },
+   {
+    "n": 12,
+    "decision": "DESIGN",
+    "reason": "Method runs cache population during device idle time."
+   },
+   {
+    "n": 13,
+    "decision": "DESIGN",
+    "reason": "Method runs cache population during device idle time."
+   },
+   {
+    "n": 14,
+    "decision": "DESIGN",
+    "reason": "Method runs cache population during device idle time."
+   },
+   {
+    "n": 15,
+    "decision": "OTHER-WORK",
+    "reason": "Prior work optimizes stages in isolation."
+   }
+  ]
+ }
+]

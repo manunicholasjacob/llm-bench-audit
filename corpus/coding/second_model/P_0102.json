@@ -1,0 +1,76 @@
+{
+ "doc_id": "P_0102",
+ "items": {
+  "I1": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I3": {
+   "code": 1,
+   "quotes": [
+    "Each setting uses 500 queries and"
+   ],
+   "note": "Sec V.D, Table VI: 500 queries behind each latency value; no repeated runs otherwise. Judgement call."
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": "Shaded areas are cumulative versus moving averages, not dispersion."
+  },
+  "I5": {
+   "code": 1,
+   "quotes": [
+    "Mean P95 Full Fallback Partial None"
+   ],
+   "note": "Fig. 11(b) legend shows mean and P95 latency."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": "Jetson and phone used; no power mode or charging state."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I10": {
+   "code": 1,
+   "quotes": [
+    "non-resident model, while warm execution reuses a resident"
+   ],
+   "note": ""
+  },
+  "I11": {
+   "code": 0,
+   "quotes": [],
+   "note": "Table I gives GB sizes for INT4/INT8/FP16; no exact llama.cpp quantization scheme named."
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": "llama.cpp, Ollama without versions."
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  }
+ }
+}

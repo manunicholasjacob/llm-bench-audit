@@ -1,0 +1,11 @@
+Data and documentation: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Manu Nicholas Jacob
+
+The files in corpus/, data/, evidence/ and expected/, and the Markdown files, are licensed under CC BY 4.0, except for
+the Python scripts in those folders, which are under the MIT License (see LICENSE).
+
+Licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Not covered: titles and short quotations from the audited documents. They remain the property of their authors and
+publishers and are reproduced only so that the codes can be verified. Bibliographic metadata came from OpenAlex and arXiv.

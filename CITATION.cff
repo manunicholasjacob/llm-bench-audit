@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite it as below."
+title: "llm-bench-audit: codes, evidence and scripts for an audit of on-device LLM performance reports"
+type: dataset
+authors:
+  - family-names: Jacob
+    given-names: Manu Nicholas
+    affiliation: Independent Researcher
+version: 1.0.0
+doi: 10.5281/zenodo.25665699
+date-released: 2026-12-26
+repository-code: https://github.com/manunicholasjacob/llm-bench-audit
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - large language models
+  - benchmarking
+  - reporting practice
+  - content analysis

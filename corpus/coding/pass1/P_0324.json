@@ -1,0 +1,97 @@
+{
+  "doc_id": "P_0324",
+  "stratum": "P",
+  "rank": 324,
+  "key": "W7143337941",
+  "title": "AgriAdvisor: On-Device Embedded LLM System for Crop Disease Detection and Prescriptive Advisory with Differential Privacy",
+  "year": 2026,
+  "venue_or_source": "International Research Journal of Modernization in Engineering Technology and Science",
+  "fulltext_url": "https://www.irjmets.com/upload_newfiles/irjmets71000045478/paper_file/irjmets71000045478.pdf",
+  "fulltext_version": "venue",
+  "fulltext_sha256": "84ba4eb3b76938cad94f5916bc489c48f504da29127bce63b5e29f5b4f02d38a",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "phone_tablet",
+  "accelerator": "not stated",
+  "runtimes": "ONNX Runtime (LLM), TensorFlow Lite (detector)",
+  "doc_type": "method_eval",
+  "n_devices": 2,
+  "items": {
+    "I1": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: thread, core, -t, nthreads, num_threads, affinity, big cores"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over (a 1,000-run scalability test is mentioned but no reported number is tied to a run count)"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C (temperature appears only as a contrastive-loss parameter)"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, power saving, AC, performance mode"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, performance governor, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Q4, INT4, INT8, GGUF, quant, bits per weight, bpw, GB, MB, model size (INT8 stated; size given only as a 75% reduction and runtime memory)"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build (TensorFlow Lite and ONNX Runtime named without versions)"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, prefill, decode, output length, generated (output capped at 200 tokens; input length not stated)"
+    },
+    "I14": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: device names, SoC, Snapdragon (SoC named, 'mid-range Android phone (Snapdragon 695)', no device model)"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement"
+    }
+  },
+  "coder_notes": "Measured claim: Phi-2 (2.7B) advisory latency 1.0 s, memory 1500 MB, energy 0.2 J on a Snapdragon 695 phone via Android Profiler (Table 3); Snapdragon 665 latency also given. PDF header reads Vol 07 Issue 10, October-2025 while the order file date is 2026-03-30; both in window."
+}

@@ -1,0 +1,21 @@
+{
+  "doc_id": "G_0001",
+  "stratum": "G",
+  "rank": 1,
+  "key": "https://github.com/ggml-org/llama.cpp/discussions/26332",
+  "title": "Performance of MTMD Vision Module on CUDA / ROCm",
+  "year": 2026,
+  "venue_or_source": "llama.cpp discussions",
+  "fulltext_url": "https://github.com/ggml-org/llama.cpp/discussions/26332",
+  "fulltext_version": "web page (GitHub Discussion opening post via gh api graphql)",
+  "fulltext_sha256": "7603b715f439b7f12401e93c598e1d2f684f50f8fe391e73ad2817c2efbde4d6",
+  "eligible": false,
+  "exclusion_reason": "C2: only a conv_2d operator microbenchmark (llama.cpp vs PyTorch), no LM inference performance number; RTX 5090 (32 GB) also exceeds C3",
+  "device_class": "laptop_desktop",
+  "accelerator": "gpu",
+  "runtimes": "llama.cpp (ggml CUDA/ROCm), PyTorch",
+  "doc_type": "report",
+  "n_devices": 2,
+  "items": {},
+  "coder_notes": "Saved text from the earlier attempt checked against a fresh gh api fetch: identical up to whitespace. AMD \"Navi 4\" card not named."
+}

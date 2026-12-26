@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0094",
+  "stratum": "P",
+  "rank": 94,
+  "key": "W7247739031",
+  "title": "Risk-Controlled Adaptive Self-Consistency for Edge-IoT LLM Reasoning",
+  "year": 2026,
+  "venue_or_source": "IEEE Internet of Things Journal",
+  "fulltext_url": "",
+  "fulltext_version": "",
+  "fulltext_sha256": "",
+  "eligible": false,
+  "exclusion_reason": "C5: no free full text found (searched venue DOI landing, Semantic Scholar openAccessPdf=closed, OpenAlex oa_status=closed, arXiv title and author queries, web search)",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "Venue version paywalled; no arXiv or author copy found on 24 Dec 2026."
+}

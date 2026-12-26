@@ -1,0 +1,21 @@
+{
+ "doc_id": "P_0145",
+ "stratum": "P",
+ "rank": 145,
+ "key": "W7237348628",
+ "title": "UMS: A Plug-and-Play Model Shielding System for Secure On-Device LLM Deployment",
+ "year": 2026,
+ "venue_or_source": "Asia-Pacific Symposium on Internetware",
+ "fulltext_url": "https://doi.org/10.1145/3834680.3834713",
+ "fulltext_version": "",
+ "fulltext_sha256": "",
+ "eligible": false,
+ "exclusion_reason": "C5-blocked: open access but automated retrieval blocked by a bot check; no arXiv or author copy found",
+ "device_class": "",
+ "accelerator": "",
+ "runtimes": "",
+ "doc_type": "",
+ "n_devices": 0,
+ "items": {},
+ "coder_notes": "Record written by the coordinating coder from the pass-1 coder report."
+}

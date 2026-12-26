@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0353",
+  "stratum": "P",
+  "rank": 353,
+  "key": "W7239693173",
+  "title": "Sustainable Extractive Question Answering for Resource-Constrained Personalized Document Assistants",
+  "year": 2026,
+  "venue_or_source": "CEUR Workshop Proceedings",
+  "fulltext_url": "https://ceur-ws.org/Vol-4206/LLM4Good-4.pdf",
+  "fulltext_version": "venue",
+  "fulltext_sha256": "2bba5fddc713c8585a4121ef76c18996eb0275823a6cca68e55a7c7fab4be62c",
+  "eligible": false,
+  "exclusion_reason": "C2: the measured system is a TF-IDF extractive QA pipeline (no generative LM); SLM latency, memory and energy are estimated from llama.cpp documentation, not measured",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "CEUR open-access PDF coded. Sec. 4.5: 'Latency and memory are estimated from llama.cpp documentation for CPU inference on a standard laptop.' Limitations section also states the SLM baselines are estimated rather than measured."
+}

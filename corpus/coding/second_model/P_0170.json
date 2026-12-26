@@ -1,0 +1,70 @@
+{
+ "doc_id": "P_0170",
+ "items": {
+  "I1": {
+   "code": 0,
+   "quotes": [],
+   "note": "Phone inference; no thread or core count found."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I3": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "TTFT reported as ranges; no percentile or distribution."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": "Battery drain is named as a metric; no charging state, level or mode."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I10": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I11": {
+   "code": 0,
+   "quotes": [],
+   "note": "Sec V.A gives Q4 and Q8; no model size or bits per weight tied to an exact scheme."
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": "No framework version."
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  }
+ }
+}

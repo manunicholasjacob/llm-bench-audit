@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0205",
+  "stratum": "P",
+  "rank": 205,
+  "key": "W7127599076",
+  "title": "Idle Consumer GPUs as a Complement to Enterprise Hardware for LLM Inference: Performance, Cost and Carbon Analysis",
+  "year": 2025,
+  "venue_or_source": "Proceedings of AIBC 2025 (ACM)",
+  "fulltext_url": "",
+  "fulltext_version": "",
+  "fulltext_sha256": "",
+  "eligible": false,
+  "exclusion_reason": "C5-blocked: open access but automated retrieval blocked by a bot check",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "ACM gold OA (CC BY) PDF at dl.acm.org returned a Cloudflare challenge (HTTP 403); no arXiv copy found. Abstract names H100 and RTX 4090 (24 GB) only, so C3 would likely also fail; a related IOG Foundation benchmark repo exists but is not the paper."
+}

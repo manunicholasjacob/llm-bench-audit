@@ -1,0 +1,77 @@
+{
+ "doc_id": "A_0093",
+ "items": {
+  "I1": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA rule I1: eligible numbers are Jetson Orin GPU forward latency; no CPU compute stage reported."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": "Randomised order (Sec V-B2) applies to the multi-edge server testbed only (R1)."
+  },
+  "I3": {
+   "code": 1,
+   "quotes": [
+    "80 short and 10 long inputs and exclude the first input of"
+   ],
+   "note": "Sec V-B1; uncertain whether it also covers the Orin curve in Fig. 8."
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": "IQR and standard deviations belong to A6000 and server experiments (R1)."
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "No percentile or distribution for the edge device; Fig. 9 percentiles are A6000."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": "No thermal information."
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": "Jetson Orin; no power mode stated."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": "Clock locking mention concerns A6000 (R1)."
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": "No background control stated for the Jetson."
+  },
+  "I10": {
+   "code": 1,
+   "quotes": [
+    "each group after a cut change as warm-up."
+   ],
+   "note": "Sec V-B1."
+  },
+  "I11": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA rule I11: inference uses bfloat16; no quantized model."
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": "No framework version."
+  },
+  "I13": {
+   "code": 1,
+   "quotes": [
+    "(16�128 tokens) for single-edge decode, controlled replay,",
+    "Single-edge requests generate exactly 64 tokens,"
+   ],
+   "note": "Sec V-A."
+  }
+ }
+}

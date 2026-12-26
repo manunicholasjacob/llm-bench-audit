@@ -1,0 +1,97 @@
+{
+  "doc_id": "P_0067",
+  "stratum": "P",
+  "rank": 67,
+  "key": "W7208739326",
+  "title": "LeanStream: A Speculate-and-Refine Streaming Framework for Efficient on-Device LLM Inference",
+  "year": 2026,
+  "venue_or_source": "ACM Annual International Conference on Mobile Computing and Networking (MobiCom)",
+  "fulltext_url": "https://arxiv.org/pdf/2609.03079",
+  "fulltext_version": "arxiv v2",
+  "fulltext_sha256": "0e6c024b5fecaa5b397362d343198a8512fe903ddaa95b61cc4513659c0e5d9d",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "mixed",
+  "accelerator": "gpu",
+  "runtimes": "own system (CUDA on Jetson, OpenCL on phone) built from DejaVu; baselines PowerInfer-2, DejaVu",
+  "doc_type": "method_eval",
+  "n_devices": 3,
+  "items": {
+    "I1": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: thread, core, -t, nthreads, num_threads, affinity, big cores (CPU runs activation prediction and I/O; no thread count)"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over"
+    },
+    "I4": {
+      "code": 1,
+      "evidence": "DNN 1.41 ± 0.03 ms 1.18 ± 0.03 ms 1.49 ± 0.04 ms",
+      "location": "Table 6 (predictor latency, Jetson AGX Orin)"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot"
+    },
+    "I6": {
+      "code": 1,
+      "evidence": "None of the evaluated systems experiences thermal throttling during the two-hour execution.",
+      "location": "Sec. 4.3.8, Table 7"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, nvpmodel, MAXN, power saving, AC, performance mode"
+    },
+    "I8": {
+      "code": 1,
+      "evidence": "we fix the CPU and GPU frequencies at 2201 MHz and 713 MHz, respectively, for all systems.",
+      "location": "Sec. 4.3.8"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache (only the weight-cache design parameter), preload, discard"
+    },
+    "I11": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA: no quantized model is measured (no quantization format stated for Mistral-7B, Llama2-7B, Qwen2.5-7B)"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build, b+digits"
+    },
+    "I13": {
+      "code": 1,
+      "evidence": "Even for a 256-token prompt followed by 256-token generation, decoding remains the dominant contributor to total inference latency.",
+      "location": "Sec. 4.3.7, Fig. 13"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "a mobile platform, the OnePlus 13, featuring the Snapdragon 8 Elite chipset and UFS 4.0 flash storage.",
+      "location": "Sec. 4.1"
+    },
+    "I15": {
+      "code": 1,
+      "evidence": "Source code is available at https://github.com/RenyuanLIU/LeanStream.",
+      "location": "Abstract"
+    }
+  },
+  "coder_notes": "ACM DL version is open access but returned HTTP 403 to the script; arXiv v2 (camera-ready, carries the MobiCom DOI) coded. Saved text is pdftotext -layout of a two-column PDF; evidence spans were checked against a non-layout extraction of the same PDF. I4 rests on predictor latency (Table 6), not end-to-end LLM numbers. I13 output length (256) is stated only for the Fig. 13 prefill study. I8 frequency fixing is stated for the energy/thermal experiment only."
+}

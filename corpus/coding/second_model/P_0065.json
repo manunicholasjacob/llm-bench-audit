@@ -1,0 +1,72 @@
+{
+ "doc_id": "P_0065",
+ "items": {
+  "I1": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA rule: GPU-module runs with no CPU compute stage reported; core count given only as device specification."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I3": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I7": {
+   "code": 1,
+   "quotes": [
+    "Robot Battery External Power Robot Battery"
+   ],
+   "note": "Table 2 (column layout interleaved in text); power source stated, no power mode."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I10": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I11": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA rule: no quantized model is stated as measured."
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": "Torch named without version."
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": "512-token limit refers to BERT embedding tokenization, not the performance runs."
+  }
+ }
+}

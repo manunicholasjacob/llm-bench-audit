@@ -1,0 +1,97 @@
+{
+  "doc_id": "P_0313",
+  "stratum": "P",
+  "rank": 313,
+  "key": "W7167680969",
+  "title": "Is Your NPU Ready for LLMs? Dissecting the Hidden Efficiency Bottlenecks in Mobile LLM Inference",
+  "year": 2026,
+  "venue_or_source": "Proceedings of the ACM on Measurement and Analysis of Computing Systems",
+  "fulltext_url": "https://arxiv.org/pdf/2607.05475",
+  "fulltext_version": "arxiv v2",
+  "fulltext_sha256": "07c0ca5662cff6adb839fda3c25481e57657814e174919a64eb8ccca1fb72f1a",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "phone_tablet",
+  "accelerator": "mixed",
+  "runtimes": "llama.cpp, MNN, MLC-LLM, MLLM, Qualcomm GENIE",
+  "doc_type": "benchmark_study",
+  "n_devices": 4,
+  "items": {
+    "I1": {
+      "code": 1,
+      "evidence": "By default, we pin the inference process to the CPU cores specified by the affinity mask 0xe0.",
+      "location": "Sec. 3.5"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 1,
+      "evidence": "Each configuration includes one warm-up run followed by at least three recorded trials, and we report the mean across repeated runs",
+      "location": "Sec. 3.5"
+    },
+    "I4": {
+      "code": 1,
+      "evidence": "standard deviation (SD) in tok/s; the coefficient of variation (CV) is SD divided by the mean.",
+      "location": "Table 5 caption"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot (layer/operator latency reported as means)"
+    },
+    "I6": {
+      "code": 1,
+      "evidence": "Before each experiment, devices are cooled to an initial battery temperature below 28C to limit thermal throttling and residual-heat effects.",
+      "location": "Sec. 3.5"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, power saving, AC, performance mode (battery appears only as temperature)"
+    },
+    "I8": {
+      "code": 1,
+      "evidence": "we use 21 valid CPU frequency-level combina- tions and 15 GPU frequency levels in our evaluation.",
+      "location": "Sec. 8.3"
+    },
+    "I9": {
+      "code": 1,
+      "evidence": "We further disable background services, notifications, and network connectivity. Devices run in airplane mode",
+      "location": "Sec. 3.5"
+    },
+    "I10": {
+      "code": 1,
+      "evidence": "Each configuration includes one warm-up run followed by at least three recorded trials",
+      "location": "Sec. 3.5"
+    },
+    "I11": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Q4, INT4, INT8, GGUF, quant, bits per weight, bpw, GB, MB, model size (W4 scheme stated; no per-runtime format name or model size in bytes)"
+    },
+    "I12": {
+      "code": 1,
+      "evidence": "llama.cpp [22] Community Custom kernel (open source) eadc418",
+      "location": "Table 2"
+    },
+    "I13": {
+      "code": 1,
+      "evidence": "This benchmark provides a unified view of throughput and energy for 256-token prefill and decode workloads.",
+      "location": "Sec. 4"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "Xiaomi 17 2025 SM8850",
+      "location": "Table 3"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement (only third-party framework links)"
+    }
+  },
+  "coder_notes": "ACM venue PDF is open access but returned a Cloudflare bot check (403), so the arXiv v2 (which carries the PACMMEAS header) was coded. I5 coded 0 because layer- and operator-level latency is measured; main results are throughput and energy."
+}

@@ -1,0 +1,97 @@
+{
+  "doc_id": "G_0011",
+  "stratum": "G",
+  "rank": 11,
+  "key": "https://github.com/ggml-org/llama.cpp/discussions/15013",
+  "title": "Performance of llama.cpp on Nvidia CUDA",
+  "year": 2025,
+  "venue_or_source": "llama.cpp discussions",
+  "fulltext_url": "https://github.com/ggml-org/llama.cpp/discussions/15013",
+  "fulltext_version": "web page (GitHub Discussion opening post via gh api graphql)",
+  "fulltext_sha256": "5a0e8744f5afe73fab24bcb4ca3212d25de1fb85f0910fa7805c769e7f0c6cdf",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "mixed",
+  "accelerator": "gpu",
+  "runtimes": "llama.cpp (CUDA, llama-bench)",
+  "doc_type": "report",
+  "n_devices": 57,
+  "items": {
+    "I1": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA: every reported number is full GPU offload (-ngl 99); no CPU compute stage reported"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over"
+    },
+    "I4": {
+      "code": 1,
+      "evidence": "| RTX 5080 | 16 GB / GDDR7 / 256 bit | 8297.36 ± 9.50 | 181.99 ± 0.42 | 8a4280c |",
+      "location": "CUDA Scoreboard (no FA) table"
+    },
+    "I5": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA: only throughput (pp512 / tg128 t/s) reported, no latency metric"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, nvpmodel, MAXN, power saving, AC, performance mode"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, performance governor, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Q4, INT4, INT8, GGUF, quant, bits per weight, bpw, GB, MB, model size (Q4_0 named; only \"small enough to fit on a 4GB GPU\", no model size)"
+    },
+    "I12": {
+      "code": 1,
+      "evidence": "| RTX 5080 | 16 GB / GDDR7 / 256 bit | 8297.36 ± 9.50 | 181.99 ± 0.42 | 8a4280c |",
+      "location": "CUDA Scoreboard tables, Commit column"
+    },
+    "I13": {
+      "code": 1,
+      "evidence": "| Chip | Memory | pp512 t/s | tg128 t/s | Commit | Thanks to |",
+      "location": "CUDA Scoreboard table header"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "| Jetson AGX Orin | 64 GB / LPDDR5 / 256 bit | 991.31 ± 1.15 |",
+      "location": "CUDA Scoreboard (no FA) table"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement (only model download and general llama.cpp releases linked)"
+    }
+  },
+  "coder_notes": "Scoreboard compiled by the post author from commenters' runs, coded per task rule (opening post has eligible devices, e.g. RTX 5080 16 GB, Jetson AGX Orin); 57 chips includes datacenter GPUs. Spans whitespace-normalized from markdown tables. I14 uncertain: discrete GPU rows give GPU model and memory but no host system; Jetson row taken as device plus SoC. I4 relies on unlabeled ± (llama-bench stddev)."
+}

@@ -1,0 +1,97 @@
+{
+  "doc_id": "A_0057",
+  "stratum": "A",
+  "rank": 57,
+  "key": "arXiv:2604.24785",
+  "title": "Cloud to Edge: Benchmarking LLM Inference On Hardware-Accelerated Single-Board Computers",
+  "year": 2026,
+  "venue_or_source": "arXiv",
+  "fulltext_url": "https://arxiv.org/pdf/2604.24785",
+  "fulltext_version": "arxiv v2",
+  "fulltext_sha256": "2e331fa8526734835b43ac00dd5472d05514bb1b08747f67fd2c89bb6bb64d17",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "mixed",
+  "accelerator": "mixed",
+  "runtimes": "Ollama, Hailo Ollama, M5Stack StackFlow",
+  "doc_type": "benchmark_study",
+  "n_devices": 4,
+  "items": {
+    "I1": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: thread, core, -t, nthreads, num_threads, affinity (CPU-only configurations on RPi 5 and Jetson CPU; only hardware core counts in Table 2)"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 1,
+      "evidence": "Each configuration was executed for n = 5 runs, with the mean reported and per-run values retained.",
+      "location": "Sec. 3.5"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR (only means reported; per-run values retained in the OSF data)"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C (paper states thermal effects were not captured)"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, nvpmodel, MAXN, performance mode (Jetson Orin Nano Super has selectable power modes)"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, locked (only nominal CPU speeds in Table 2)"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, other processes (\"idle power was not subtracted\" concerns energy accounting)"
+    },
+    "I10": {
+      "code": 1,
+      "evidence": "a warmup request is issued to ensure the model is loaded into memory before timed runs begin",
+      "location": "Sec. 3.5"
+    },
+    "I11": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Q4, INT4, INT8, GGUF, quant, bits per weight, bpw, GB, MB, model size (Q4_K_M stated, no model size in bytes)"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build (Ollama, Hailo Ollama, StackFlow named without versions)"
+    },
+    "I13": {
+      "code": 1,
+      "evidence": "used a fixed prompt (“Explain why the sky is blue in two or more paragraphs.”) with a generation length capped at 100 tokens",
+      "location": "Sec. 3.3"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "NVIDIA Jetson 100 × 79 × 21 mm Orin Nano Super Dev Kit [...] Arm Cortex-A78AE",
+      "location": "Table 2"
+    },
+    "I15": {
+      "code": 1,
+      "evidence": "Source code is publicly available https://github.com/kaze-technologies/LLM-Edge-Benchmarking-Suite",
+      "location": "Sec. 3.5 footnote 1; data at osf.io/5r9t4"
+    }
+  },
+  "coder_notes": "Four boards in five configurations (M5Stack AX630C, RPi 5, RPi 5 + Hailo-10H, Jetson Orin Nano Super CPU/GPU). I13 coded 1 because the exact fixed prompt is quoted and output is capped at 100 tokens, though prompt length is not given as a token count."
+}

@@ -1,0 +1,76 @@
+{
+ "doc_id": "P_0307",
+ "items": {
+  "I1": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA: reported inference runs on an RTX 3080 GPU; no CPU compute stage reported."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": "No order statement."
+  },
+  "I3": {
+   "code": 1,
+   "quotes": [
+    "200 inputs, corresponding to approximately 2.23 mWh per",
+    "consumed 33.65 Wh per 200 replies, corresponding to"
+   ],
+   "note": "Sustainability and Energy Use; per-request figures over 200 requests, not repeated runs. Uncertain."
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": "CIs are for accuracy only; memory average and peak are not a performance dispersion statistic."
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "Latency given as approximate single values."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": "No thermal statement."
+  },
+  "I7": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA: GPU workstation-type device with no battery or power mode mentioned."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": "No clock statement."
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": "No background control stated."
+  },
+  "I10": {
+   "code": 1,
+   "quotes": [
+    "integrating the trace, excluding the one-time",
+    "model load. For the LENOHA ST classifier"
+   ],
+   "note": "Sustainability section; model load excluded from the energy figure (R3)."
+  },
+  "I11": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA: no quantized model stated."
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": "No inference framework version."
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": "No token lengths."
+  }
+ }
+}

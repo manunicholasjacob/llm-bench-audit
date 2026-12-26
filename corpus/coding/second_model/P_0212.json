@@ -1,0 +1,76 @@
+{
+ "doc_id": "P_0212",
+ "items": {
+  "I1": {
+   "code": 1,
+   "quotes": [
+    "Memory Decrypt (8GB, 4 Cores)"
+   ],
+   "note": "Table 1; core count given for the decryption step only."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I3": {
+   "code": 0,
+   "quotes": [],
+   "note": "Averages reported; no number of runs found."
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "TTFT and response latency reported without percentiles or distributions."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I7": {
+   "code": "NA",
+   "quotes": [],
+   "note": "I7 NA rule: development board without battery; no selectable power mode discussed."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I9": {
+   "code": 1,
+   "quotes": [
+    "stress-ng [6] to generate background memory load, e.g., 8GB."
+   ],
+   "note": "Sec 7.1: background memory load generated with stress-ng at a stated level, varied 0-10 GB in one figure."
+  },
+  "I10": {
+   "code": 1,
+   "quotes": [
+    "are disabled to reveal the cold-start performance."
+   ],
+   "note": ""
+  },
+  "I11": {
+   "code": 0,
+   "quotes": [],
+   "note": "INT8 and 7.5 GB for Llama3.1 8B weights stated; only bare INT8, no exact scheme."
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": "Own framework; kernel and OP-TEE versions only."
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": "Prompt lengths given; no output length."
+  }
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "doc_id": "G_0030",
+ "items": {
+  "I1": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA rule I1: scoreboard runs are GPU offload (-ngl 100); no CPU compute stage reported."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": "Many configurations; no order statement."
+  },
+  "I3": {
+   "code": 0,
+   "quotes": [],
+   "note": "No run count."
+  },
+  "I4": {
+   "code": 1,
+   "quotes": [
+    "Nvidia RTX 5080|7444.99 ± 20.11|185.10 ± 0.54|f6b533d89|coopmat2|"
+   ],
+   "note": "Scoreboard tables give ± values; statistic not named."
+  },
+  "I5": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA rule I5: only throughput reported."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": "Not stated."
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": "Laptop and handheld entries present; no charge state or power mode."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": "Not stated."
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": "Not stated."
+  },
+  "I10": {
+   "code": 0,
+   "quotes": [],
+   "note": "Not stated."
+  },
+  "I11": {
+   "code": 0,
+   "quotes": [],
+   "note": "Q4_0 stated; no model size in bytes or bits per weight (only that it fits a 4GB GPU)."
+  },
+  "I12": {
+   "code": 1,
+   "quotes": [
+    "Share your llama-bench results along with the git hash and Vulkan info string in the comments."
+   ],
+   "note": "Commit column per scoreboard row."
+  },
+  "I13": {
+   "code": 1,
+   "quotes": [
+    "| Chip | pp512 t/s | tg128 t/s | Commit| Comments |",
+    "| Chip | pp512 t/s | tg128 t/s | Commit| Comments |"
+   ],
+   "note": "Column headers pp512 and tg128 give input and output token counts."
+  }
+ }
+}

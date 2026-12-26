@@ -1,0 +1,97 @@
+{
+  "doc_id": "G_0027",
+  "stratum": "G",
+  "rank": 27,
+  "key": "https://edc.intel.com/content/www/kr/ko/products/performance/benchmarks/intel-core-ultra-processors-series-2_2/",
+  "title": "Intel Core Ultra Processors (Series 2) benchmarks",
+  "year": 2026,
+  "venue_or_source": "Intel benchmark page",
+  "fulltext_url": "https://edc.intel.com/content/www/kr/ko/products/performance/benchmarks/intel-core-ultra-processors-series-2_2/",
+  "fulltext_version": "web page",
+  "fulltext_sha256": "22a8aa37fa7399334633b6c385457087c7bc0f4b4c8496364607c9a815d4eb79",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "laptop_desktop",
+  "accelerator": "mixed",
+  "runtimes": "OpenVINO GenAI LLM Bench 2025.4.1; MLPerf Client 0.5.0; UL Procyon 2.10.1523 with OpenVINO 2024.5",
+  "doc_type": "report",
+  "n_devices": 9,
+  "items": {
+    "I1": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: thread, core, -t, nthreads, num_threads, affinity, big cores (only processor specs such as '16C16T' and 'HT Off' found; no thread count used for inference)"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over ('average' Time to First Token appears without a run count)"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot"
+    },
+    "I6": {
+      "code": 1,
+      "evidence": "Thermal Solution: Air Cooled for all power and performance KPIs",
+      "location": "200H Ultra 9 285H system configuration row (Graphics performance claim), referenced as 'Same as above' by the ML Perf Client and Procyon Mistral 7B / Llama 3 (8B) / Llama 2 (13B) rows"
+    },
+    "I7": {
+      "code": 1,
+      "evidence": "Power plan set to AC Balanced for all performance benchmarks except SYSmark 30 and CrossMark which are measured in AC BAPCo plan.",
+      "location": "200H Ultra 9 285H system configuration row, referenced as 'Same as above' by the LLM rows"
+    },
+    "I8": {
+      "code": 1,
+      "evidence": "Intel Core Ultra 7 265H TDP=28W, HT Off, Turbo On",
+      "location": "265H AI Performance rows (DeepSeek R1-Distill-Qwen, Phi-4-mini-reasoning, Qwen3-8B on iGPU/NPU), Systems Measured column"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet (configs state 'Windows 11 with VBS, Defender, Tamper Protection enabled'; not coded as control of other activity)"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Q4, INT4, INT8, GGUF, quant, bits per weight, bpw, GB, MB, model size ('INT4 precision' / 'Llama-3-8B (INT4)' stated; no model size in bytes or bits per weight)"
+    },
+    "I12": {
+      "code": 1,
+      "evidence": "As measured by OpenVINO GenAI LLM Bench 2025.4.1",
+      "location": "265H AI Performance rows, Measurement column"
+    },
+    "I13": {
+      "code": 1,
+      "evidence": "Beam: 1, BS: 1, Input: 1024, output: 128",
+      "location": "200H AI performance row (Ultra 9 285 vs Ultra 9-185H, Llama-3-8B INT4 1st token latency)"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "Intel Core Ultra 7 265H TDP=28W, HT Off, Turbo On; tested in LENOVO ThinkEdge SE60n",
+      "location": "265H AI Performance rows, Systems Measured column"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement"
+    }
+  },
+  "coder_notes": "Coded on the LLM claims only (265H iGPU/NPU tokens/s and TTFT rows; 285H/265H/265U ML Perf Client 0.5.0 and Procyon LLM rows; Llama-3-8B 1st-token row); vision, SPEC and graphics rows ignored. I6/I7 spans come from system-configuration rows that the LLM rows reference as 'Same as above'. Korean-locale URL with English content; page dated 12/21/2026, claims dated Nov 2024 to Feb 2026. fetch_fulltext.py printed sha256 e673766099cd2b6cb865adfd6ba76c5a21e062d4a0fe50d7c0d419160d563b8c (text before Windows newline translation); the recorded sha256 is of the saved file bytes. n_devices counts distinct systems behind LLM numbers (approximate)."
+}

@@ -1,0 +1,1331 @@
+[
+ {
+  "doc_id": "A_0004",
+  "item": "I6",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "'Fan-out vector' in an algorithm, not a cooling fan."
+   },
+   {
+    "n": 2,
+    "decision": "REF",
+    "reason": "Author surname Fan in the reference list."
+   },
+   {
+    "n": 3,
+    "decision": "REF",
+    "reason": "Author surname Fan in the reference list."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0016",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "'Background' polling thread is the measurement tool; no control of other activity."
+   },
+   {
+    "n": 2,
+    "decision": "VAGUE",
+    "reason": "States threads were not pinned; speculates on background preemption, no control or monitoring."
+   },
+   {
+    "n": 3,
+    "decision": "VAGUE",
+    "reason": "General remark that background OS load varies across devices."
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "'Isolated' means separating controller overhead in a microbenchmark."
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "'Isolated' means model-free overhead measurement, not background isolation."
+   },
+   {
+    "n": 6,
+    "decision": "SENSE",
+    "reason": "'Isolated' refers to root-cause analysis of tail latency."
+   },
+   {
+    "n": 7,
+    "decision": "SENSE",
+    "reason": "'Isolated' describes a single latency outlier."
+   },
+   {
+    "n": 8,
+    "decision": "SENSE",
+    "reason": "'Isolates' means a metric separates controller cost."
+   },
+   {
+    "n": 9,
+    "decision": "SENSE",
+    "reason": "'Isolating' refers to attributing tail latency causes."
+   },
+   {
+    "n": 10,
+    "decision": "VAGUE",
+    "reason": "Speculates unpinned threads may cause tails; no isolation stated."
+   },
+   {
+    "n": 11,
+    "decision": "VAGUE",
+    "reason": "Core-pinned reruns listed as future work."
+   },
+   {
+    "n": 12,
+    "decision": "VAGUE",
+    "reason": "States no pinned affinity was used; not a control."
+   },
+   {
+    "n": 13,
+    "decision": "VAGUE",
+    "reason": "Pinned experiments described as needed, not performed."
+   },
+   {
+    "n": 14,
+    "decision": "VAGUE",
+    "reason": "Pinned experiments described as needed, not performed."
+   },
+   {
+    "n": 15,
+    "decision": "VAGUE",
+    "reason": "Core pinning proposed as a possible future mitigation."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0044",
+  "item": "I2",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Interleaved speaker content in a social-media post, not run order."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0049",
+  "item": "I13",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Figure label for input tokens in a diagram; no length stated."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "Figure label for input tokens in a diagram; no length stated."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "Figure label for input tokens in a diagram; no length stated."
+   },
+   {
+    "n": 4,
+    "decision": "PARTIAL",
+    "reason": "Output length 128 stated; input or prompt length never stated in document."
+   },
+   {
+    "n": 5,
+    "decision": "PARTIAL",
+    "reason": "Output-length sweep heading; no input length anywhere."
+   },
+   {
+    "n": 6,
+    "decision": "PARTIAL",
+    "reason": "Output length varied; input length not stated anywhere."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0053",
+  "item": "I7",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "VAGUE",
+    "reason": "General remark on battery life as a design constraint."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0054",
+  "item": "I6",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "REF",
+    "reason": "Author name Fan Lai in the reference list."
+   },
+   {
+    "n": 2,
+    "decision": "REF",
+    "reason": "Author name Fan Lai in the reference list."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0057",
+  "item": "I8",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SPEC",
+    "reason": "Nominal CPU clock in a device specification table."
+   },
+   {
+    "n": 2,
+    "decision": "SPEC",
+    "reason": "Nominal CPU clock in a device specification table."
+   },
+   {
+    "n": 3,
+    "decision": "SPEC",
+    "reason": "Nominal CPU clock in a device specification table."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0073",
+  "item": "I6",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "VAGUE",
+    "reason": "Lists thermal variation as a latency factor."
+   },
+   {
+    "n": 2,
+    "decision": "VAGUE",
+    "reason": "Lists thermal effects as a factor, with citations."
+   },
+   {
+    "n": 3,
+    "decision": "VAGUE",
+    "reason": "Keywords and phase description mention thermal throttling only."
+   },
+   {
+    "n": 4,
+    "decision": "VAGUE",
+    "reason": "Edge devices have tight thermal budgets; no condition stated."
+   },
+   {
+    "n": 5,
+    "decision": "OTHER-WORK",
+    "reason": "Describes prior mobile thermal management work [17]."
+   },
+   {
+    "n": 6,
+    "decision": "OTHER-WORK",
+    "reason": "Describes prior mobile thermal management work [17]."
+   },
+   {
+    "n": 7,
+    "decision": "VAGUE",
+    "reason": "Thermal state named as a runtime condition in general."
+   },
+   {
+    "n": 8,
+    "decision": "VAGUE",
+    "reason": "Mobile platforms have tighter thermal envelopes; generic."
+   },
+   {
+    "n": 9,
+    "decision": "DESIGN",
+    "reason": "Dynamic embedding of the predictor captures thermal effects."
+   },
+   {
+    "n": 10,
+    "decision": "DESIGN",
+    "reason": "Training objective discussion; thermal states shift latency."
+   },
+   {
+    "n": 11,
+    "decision": "VAGUE",
+    "reason": "Lists thermal variation among factors."
+   },
+   {
+    "n": 12,
+    "decision": "VAGUE",
+    "reason": "Platform table says device represents thermal variation; no state given."
+   },
+   {
+    "n": 13,
+    "decision": "OTHER-WORK",
+    "reason": "Cites prior work on DVFS and thermal throttling."
+   },
+   {
+    "n": 14,
+    "decision": "REF",
+    "reason": "Reference title on thermal management."
+   },
+   {
+    "n": 15,
+    "decision": "REF",
+    "reason": "Reference title on thermal throttling."
+   },
+   {
+    "n": 16,
+    "decision": "REF",
+    "reason": "Reference title on thermal throttling."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0074",
+  "item": "I6",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "REF",
+    "reason": "Citation of ZipServ (Fan et al., 2026)."
+   },
+   {
+    "n": 2,
+    "decision": "REF",
+    "reason": "Citation of Fan et al., 2026."
+   },
+   {
+    "n": 3,
+    "decision": "REF",
+    "reason": "Citation of ZipServ (Fan et al., 2026)."
+   },
+   {
+    "n": 4,
+    "decision": "REF",
+    "reason": "Author name Ruibo Fan in interleaved reference text."
+   },
+   {
+    "n": 5,
+    "decision": "REF",
+    "reason": "Author name Ruibo Fan in the reference list."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0083",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "'Background' is a section heading."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "'In isolation' means optimizing or measuring a component separately."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "'In isolation' means optimizing or measuring a component separately."
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "'In isolation' means optimizing or measuring a component separately."
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "'In isolation' means optimizing or measuring a component separately."
+   },
+   {
+    "n": 6,
+    "decision": "SENSE",
+    "reason": "'In isolation' means optimizing or measuring a component separately."
+   },
+   {
+    "n": 7,
+    "decision": "SENSE",
+    "reason": "'In isolation' means optimizing or measuring a component separately."
+   },
+   {
+    "n": 8,
+    "decision": "SENSE",
+    "reason": "'In isolation' means optimizing or measuring a component separately."
+   },
+   {
+    "n": 9,
+    "decision": "SENSE",
+    "reason": "'In isolation' means optimizing or measuring a component separately."
+   },
+   {
+    "n": 10,
+    "decision": "SENSE",
+    "reason": "'In isolation' means optimizing or measuring a component separately."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0089",
+  "item": "I8",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SPEC",
+    "reason": "Nominal max CPU clock in device table."
+   },
+   {
+    "n": 2,
+    "decision": "SPEC",
+    "reason": "Nominal max CPU clock in device table."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0090",
+  "item": "I8",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SPEC",
+    "reason": "Nominal RAM speed and CPU clock in hardware table."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0097",
+  "item": "I3",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Access counts of memory regions, not repeated runs."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "Latency averaged over queries, not repeated runs."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "Energy averaged over ten dataset samples, not repeated runs."
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "Accuracy averaged over questions, not repeated runs."
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "Answer scores averaged over questions, not repeated runs."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0099",
+  "item": "I8",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SPEC",
+    "reason": "Nominal GPU clock in SoC description."
+   },
+   {
+    "n": 2,
+    "decision": "SPEC",
+    "reason": "Nominal CPU core clocks in SoC description."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0107",
+  "item": "I11",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "PARTIAL",
+    "reason": "Figure label names k-quant format; no model size in bytes or bpw stated."
+   },
+   {
+    "n": 2,
+    "decision": "PARTIAL",
+    "reason": "Figure label names k-quant format; no model size in bytes or bpw stated."
+   },
+   {
+    "n": 3,
+    "decision": "PARTIAL",
+    "reason": "Figure label names k-quant format; no model size in bytes or bpw stated."
+   },
+   {
+    "n": 4,
+    "decision": "PARTIAL",
+    "reason": "Figure label names k-quant format; no model size in bytes or bpw stated."
+   },
+   {
+    "n": 5,
+    "decision": "PARTIAL",
+    "reason": "Figure label names k-quant format; no model size in bytes or bpw stated."
+   },
+   {
+    "n": 6,
+    "decision": "PARTIAL",
+    "reason": "Figure label names k-quant format; no model size in bytes or bpw stated."
+   },
+   {
+    "n": 7,
+    "decision": "PARTIAL",
+    "reason": "Figure label names k-quant format; no model size in bytes or bpw stated."
+   },
+   {
+    "n": 8,
+    "decision": "PARTIAL",
+    "reason": "Figure label names k-quant format; no model size in bytes or bpw stated."
+   },
+   {
+    "n": 9,
+    "decision": "PARTIAL",
+    "reason": "Figure label names k-quant format; no model size in bytes or bpw stated."
+   },
+   {
+    "n": 10,
+    "decision": "VAGUE",
+    "reason": "General explanation of int8 benefits on server GPUs."
+   },
+   {
+    "n": 11,
+    "decision": "VAGUE",
+    "reason": "General remark on int8 support on Jetson."
+   },
+   {
+    "n": 12,
+    "decision": "OTHER-WORK",
+    "reason": "Describes cited work [84] comparing FP8 and INT8."
+   },
+   {
+    "n": 13,
+    "decision": "OTHER-WORK",
+    "reason": "Describes findings of cited FP8 vs INT8 work."
+   },
+   {
+    "n": 14,
+    "decision": "OTHER-WORK",
+    "reason": "Describes findings of cited FP8 vs INT8 work."
+   },
+   {
+    "n": 15,
+    "decision": "REF",
+    "reason": "Reference title."
+   },
+   {
+    "n": 16,
+    "decision": "PARTIAL",
+    "reason": "Generic 4-bit quantization; no exact scheme or model size."
+   },
+   {
+    "n": 17,
+    "decision": "PARTIAL",
+    "reason": "Generic 4-bit quantization; no exact scheme or model size."
+   },
+   {
+    "n": 18,
+    "decision": "VAGUE",
+    "reason": "Comparative remark on 3-bit vs 4-bit; no format plus size."
+   },
+   {
+    "n": 19,
+    "decision": "VAGUE",
+    "reason": "Explains 3-bit overhead; no format plus size."
+   },
+   {
+    "n": 20,
+    "decision": "VAGUE",
+    "reason": "Comparative remark on 4-bit efficiency."
+   },
+   {
+    "n": 21,
+    "decision": "VAGUE",
+    "reason": "Comparative remark on 5/6-bit vs 8-bit latency."
+   },
+   {
+    "n": 22,
+    "decision": "OTHER-WORK",
+    "reason": "Describes AWQ [51]."
+   },
+   {
+    "n": 23,
+    "decision": "OTHER-WORK",
+    "reason": "Describes AWQ results."
+   },
+   {
+    "n": 24,
+    "decision": "OTHER-WORK",
+    "reason": "Describes AWQ with TinyChat."
+   },
+   {
+    "n": 25,
+    "decision": "REF",
+    "reason": "Reference title."
+   },
+   {
+    "n": 26,
+    "decision": "SPEC",
+    "reason": "Device variant name and DRAM size."
+   },
+   {
+    "n": 27,
+    "decision": "SENSE",
+    "reason": "Runtime memory footprint incl. KV cache, not model size in bytes."
+   },
+   {
+    "n": 28,
+    "decision": "SPEC",
+    "reason": "Device name Jetson Orin NX 16GB."
+   },
+   {
+    "n": 29,
+    "decision": "SPEC",
+    "reason": "Device name in figure legend."
+   },
+   {
+    "n": 30,
+    "decision": "SPEC",
+    "reason": "Device name in figure legend."
+   },
+   {
+    "n": 31,
+    "decision": "SPEC",
+    "reason": "Device name Jetson Orin NX 16GB."
+   },
+   {
+    "n": 32,
+    "decision": "SENSE",
+    "reason": "Compute buffer size, not model size."
+   },
+   {
+    "n": 33,
+    "decision": "SENSE",
+    "reason": "Compute buffer size, not model size."
+   },
+   {
+    "n": 34,
+    "decision": "SENSE",
+    "reason": "KV cache size, not model size."
+   },
+   {
+    "n": 35,
+    "decision": "REF",
+    "reason": "Reference title (Pile dataset)."
+   }
+  ]
+ },
+ {
+  "doc_id": "G_0008",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "'Version' refers to the model; llama.cpp named without version."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "'Version' refers to the optimized model, not the runtime."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "'Version' refers to the optimized model, not the runtime."
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "'Version' of the model."
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "'Conversion' of the model, not a runtime version."
+   },
+   {
+    "n": 6,
+    "decision": "SENSE",
+    "reason": "'Conversion' of the model, not a runtime version."
+   },
+   {
+    "n": 7,
+    "decision": "SENSE",
+    "reason": "'Commit' means a support pledge, not a code commit."
+   },
+   {
+    "n": 8,
+    "decision": "SENSE",
+    "reason": "'Release' of the model card, not the runtime."
+   }
+  ]
+ },
+ {
+  "doc_id": "G_0013",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "VAGUE",
+    "reason": "Disclaimer that background apps can affect performance; no control stated."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "'Pinned down' means confirmed later; BIOS/driver versions."
+   }
+  ]
+ },
+ {
+  "doc_id": "G_0028",
+  "item": "I4",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Activation variance in a pruning method, not result dispersion."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "Output activation variance, not result dispersion."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "Expert output variance, not result dispersion."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0041",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "'Conversion' of weights, not a version."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "'Conversion' of formats, not a version."
+   },
+   {
+    "n": 3,
+    "decision": "REF",
+    "reason": "Reference to AMD documentation version."
+   },
+   {
+    "n": 4,
+    "decision": "REF",
+    "reason": "Reference to AMD documentation version."
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "Section number 4.1.1."
+   },
+   {
+    "n": 6,
+    "decision": "SENSE",
+    "reason": "Section number 4.1.2."
+   },
+   {
+    "n": 7,
+    "decision": "SENSE",
+    "reason": "Section number 4.1.3."
+   },
+   {
+    "n": 8,
+    "decision": "SENSE",
+    "reason": "Section number 4.1.4."
+   },
+   {
+    "n": 9,
+    "decision": "SENSE",
+    "reason": "Figure axis numbers."
+   },
+   {
+    "n": 10,
+    "decision": "VAGUE",
+    "reason": "llama.cpp kernels dated 'as of January 2026'; no version, release, or commit."
+   },
+   {
+    "n": 11,
+    "decision": "REF",
+    "reason": "Release date of cited AMD documentation."
+   },
+   {
+    "n": 12,
+    "decision": "REF",
+    "reason": "Release date of cited AMD documentation."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0042",
+  "item": "I7",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "REF",
+    "reason": "URL of the ODROID SmartPower3 meter citation."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "'Power models' for energy estimation, not power mode."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "'Power models' for WiFi, not power mode."
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "LCD power model, not power mode."
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "LCD power model, not power mode."
+   },
+   {
+    "n": 6,
+    "decision": "SENSE",
+    "reason": "Validated power models, not power mode."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0065",
+  "item": "I1",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SPEC",
+    "reason": "Jetson Orin NX spec 'up to 6 CPU cores'; not cores used."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0067",
+  "item": "I2",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "DESIGN",
+    "reason": "System interleaves I/O with compute; mechanism, not run order."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0102",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Simplified version of GraphRAG method."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "Author biography: Technical Committee."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "Author biography: Steering Committee."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0117",
+  "item": "I3",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Metrics averaged over trap mechanisms, not repeated runs."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0147",
+  "item": "I6",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "REF",
+    "reason": "Author A. Fan in the reference list."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0157",
+  "item": "I2",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Interleaving app use creates memory pressure; not order of compared conditions."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0168",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Operating-system release (Trixie); llama.cpp has no version."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0174",
+  "item": "I11",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "VAGUE",
+    "reason": "General remark on quantized versions on Huggingface."
+   },
+   {
+    "n": 2,
+    "decision": "PARTIAL",
+    "reason": "Generic Q4 only; no exact scheme or model size."
+   },
+   {
+    "n": 3,
+    "decision": "PARTIAL",
+    "reason": "4-bit chosen; no exact scheme or model size."
+   },
+   {
+    "n": 4,
+    "decision": "SERVER",
+    "reason": "Fine-tuning on a Kaggle T4 GPU, not the edge measurement."
+   },
+   {
+    "n": 5,
+    "decision": "PARTIAL",
+    "reason": "'4-bit medium' GGUF named; no model size in bytes or bpw."
+   },
+   {
+    "n": 6,
+    "decision": "PARTIAL",
+    "reason": "GGUF format only; no scheme or size."
+   },
+   {
+    "n": 7,
+    "decision": "PARTIAL",
+    "reason": "GGUF format only; no scheme or size."
+   },
+   {
+    "n": 8,
+    "decision": "VAGUE",
+    "reason": "Speculates larger GGUF file raised latency; no size given."
+   },
+   {
+    "n": 9,
+    "decision": "SPEC",
+    "reason": "Board RAM 16 GB specification."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0191",
+  "item": "I11",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "PARTIAL",
+    "reason": "Generic 4-bit quantization; no exact scheme or model size."
+   },
+   {
+    "n": 2,
+    "decision": "PARTIAL",
+    "reason": "Q4 naming means 4-bit; no exact scheme or size."
+   },
+   {
+    "n": 3,
+    "decision": "DESIGN",
+    "reason": "1.7GB refers to the gating network, not the quantized LLM."
+   },
+   {
+    "n": 4,
+    "decision": "SPEC",
+    "reason": "Device name Jetson AGX Orin 64GB."
+   },
+   {
+    "n": 5,
+    "decision": "SPEC",
+    "reason": "Device name in table; 64GB is device memory."
+   },
+   {
+    "n": 6,
+    "decision": "SPEC",
+    "reason": "Device name in table; 64GB is device memory."
+   },
+   {
+    "n": 7,
+    "decision": "SPEC",
+    "reason": "Device name in table; 64GB is device memory."
+   },
+   {
+    "n": 8,
+    "decision": "SPEC",
+    "reason": "Device name Jetson AGX Orin 64GB."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0212",
+  "item": "I6",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "REF",
+    "reason": "Author Angela Fan in reference list."
+   },
+   {
+    "n": 2,
+    "decision": "REF",
+    "reason": "Author Shulin Fan in reference list."
+   },
+   {
+    "n": 3,
+    "decision": "REF",
+    "reason": "Author Yang Fan in reference list."
+   },
+   {
+    "n": 4,
+    "decision": "REF",
+    "reason": "Author Fan Mo in reference list."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0233",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Quantized vs FP16 'versions' of the model."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "FP16 and quantized 'versions' of the model."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0239",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "DESIGN",
+    "reason": "Idle devices in the pipeline schedule, not background control."
+   },
+   {
+    "n": 2,
+    "decision": "DESIGN",
+    "reason": "Idle devices in the pipeline schedule, not background control."
+   },
+   {
+    "n": 3,
+    "decision": "DESIGN",
+    "reason": "Idle devices in the pipeline schedule, not background control."
+   },
+   {
+    "n": 4,
+    "decision": "DESIGN",
+    "reason": "Idle devices in the pipeline schedule, not background control."
+   },
+   {
+    "n": 5,
+    "decision": "DESIGN",
+    "reason": "Idle devices in the pipeline schedule, not background control."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0261",
+  "item": "I11",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "DESIGN",
+    "reason": "Dynamic activation conversion inside the NPU pipeline; Q4_0 stated elsewhere but no size."
+   },
+   {
+    "n": 2,
+    "decision": "REF",
+    "reason": "Reference to AWQ paper."
+   },
+   {
+    "n": 3,
+    "decision": "REF",
+    "reason": "Reference to GPTQ paper."
+   },
+   {
+    "n": 4,
+    "decision": "SPEC",
+    "reason": "Device RAM 16 GB specification."
+   },
+   {
+    "n": 5,
+    "decision": "SPEC",
+    "reason": "NPU VTCM capacity 8 MiB."
+   },
+   {
+    "n": 6,
+    "decision": "SPEC",
+    "reason": "CPU L3 cache 12 MB."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0262",
+  "item": "I7",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "REF",
+    "reason": "Reference: Performance Modeling venue."
+   },
+   {
+    "n": 2,
+    "decision": "REF",
+    "reason": "Reference: Roofline performance model title."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0268",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Background noise in adversarial audio."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "'Isolate' directions of semantic variation."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "Setup isolates effect of adapter rank on accuracy."
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "Ablation isolates component contributions."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0308",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Mistral-v0.3 is a model version, not a runtime."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "Mistral-v0.3 model version."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "Mistral-v0.3 model version in table header."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0324",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "'Inversion' attacks, not a version."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "'Inversion' attacks, not a version."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0344",
+  "item": "I7",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "VAGUE",
+    "reason": "General remark on mobile battery constraints."
+   },
+   {
+    "n": 2,
+    "decision": "VAGUE",
+    "reason": "General remark that load drains battery."
+   },
+   {
+    "n": 3,
+    "decision": "VAGUE",
+    "reason": "Caption of battery-drain figure; charging state for measurements not stated."
+   },
+   {
+    "n": 4,
+    "decision": "VAGUE",
+    "reason": "Battery consumption experiment; charging state or level not stated."
+   },
+   {
+    "n": 5,
+    "decision": "VAGUE",
+    "reason": "Reports battery consumed, not the battery level or charging state."
+   },
+   {
+    "n": 6,
+    "decision": "DESIGN",
+    "reason": "System runs when idle, optionally while charging."
+   },
+   {
+    "n": 7,
+    "decision": "VAGUE",
+    "reason": "Devices may be charging in deployment; state not fixed or stated."
+   },
+   {
+    "n": 8,
+    "decision": "VAGUE",
+    "reason": "User-study rating dimension on battery impact."
+   },
+   {
+    "n": 9,
+    "decision": "VAGUE",
+    "reason": "User-study rating dimension on battery impact."
+   },
+   {
+    "n": 10,
+    "decision": "VAGUE",
+    "reason": "User-study battery ratings."
+   },
+   {
+    "n": 11,
+    "decision": "VAGUE",
+    "reason": "Perceived battery impact in user study."
+   },
+   {
+    "n": 12,
+    "decision": "DESIGN",
+    "reason": "Predicts queries during idle or charging periods; mechanism."
+   },
+   {
+    "n": 13,
+    "decision": "DESIGN",
+    "reason": "Users could trigger population while charging; deployment feature."
+   }
+  ]
+ }
+]

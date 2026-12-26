@@ -1,0 +1,75 @@
+{
+ "doc_id": "P_0344",
+ "items": {
+  "I1": {
+   "code": 0,
+   "quotes": [],
+   "note": "No thread or core count found."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": "No randomization or order check stated."
+  },
+  "I3": {
+   "code": 1,
+   "quotes": [
+    "51 cache-population processes consume 10% battery capacity, corresponding to approximately 0.196% per predicted query."
+   ],
+   "note": "Sec. 5.8; repeated processes behind the energy figure; no run count for latency."
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": "No dispersion statistic found."
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "Latencies reported as means and per-query breakdowns; no percentiles or distribution plot described."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": "No thermal statement."
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": "Battery consumption is an outcome; charging is mentioned only for deployment scheduling. Uncertain."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": "No clock or governor statement."
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": "Idle periods are part of the system design, not a stated measurement control."
+  },
+  "I10": {
+   "code": 0,
+   "quotes": [],
+   "note": "No warm-up or model load state; QKV cache loading time in Table 1 is part of the method."
+  },
+  "I11": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA: no quantized model is stated as measured."
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": "mllm named without version or commit."
+  },
+  "I13": {
+   "code": 1,
+   "quotes": [
+    "using a query from Dialog0 of MISeD (349 input tokens and 136 output tokens)",
+    "using a query from Dialog0 of MISeD (349 input tokens and 136 output tokens)"
+   ],
+   "note": "Sec. 5.8; applies to the battery measurement."
+  }
+ }
+}

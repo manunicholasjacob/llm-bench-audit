@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0077",
+  "stratum": "P",
+  "rank": 77,
+  "key": "W4417282938",
+  "title": "Think Fast, Infer Smart: A Hybrid Distributed LLMs Inference at the Wireless Edge",
+  "year": 2025,
+  "venue_or_source": "IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC)",
+  "fulltext_url": "",
+  "fulltext_version": "",
+  "fulltext_sha256": "",
+  "eligible": false,
+  "exclusion_reason": "C5: no free full text found (searched venue DOI landing, Semantic Scholar openAccessPdf=closed, OpenAlex oa_status=closed, arXiv title and author queries, web search)",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "Venue version paywalled; no arXiv or author copy found on 24 Dec 2026; HBKU repository record page returned 403, no PDF located."
+}

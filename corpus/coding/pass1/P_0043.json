@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0043",
+  "stratum": "P",
+  "rank": 43,
+  "key": "W4416035579",
+  "title": "Efficient Compositional Multi-tasking for On-device Large Language Models",
+  "year": 2025,
+  "venue_or_source": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "fulltext_url": "https://aclanthology.org/2025.emnlp-main.1429.pdf",
+  "fulltext_version": "venue",
+  "fulltext_sha256": "ffaacaf5b3e8eef690811c6364a8ad176d6b041e723fba2292039b235fe6dcaf",
+  "eligible": false,
+  "exclusion_reason": "C2: no measured inference performance number (only adapter parameter counts and storage in MB; no device run reported)",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "Paper asserts latency identical to standard LoRAs but reports no measured latency, throughput, energy or memory."
+}

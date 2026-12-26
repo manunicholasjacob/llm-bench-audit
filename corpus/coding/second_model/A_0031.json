@@ -1,0 +1,70 @@
+{
+ "doc_id": "A_0031",
+ "items": {
+  "I1": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA rule I1: LLM profiling runs on NPU or GPU; CPU latencies reported only for non-generative models."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": "No order statement."
+  },
+  "I3": {
+   "code": 0,
+   "quotes": [],
+   "note": "Averages mentioned; no run count."
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": "Not stated."
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "LLM latencies reported without percentiles or distribution."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": "Not stated."
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": "No power mode or charging state for the Ryzen AI system."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": "Not stated."
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": "Not stated."
+  },
+  "I10": {
+   "code": 0,
+   "quotes": [],
+   "note": "Not stated."
+  },
+  "I11": {
+   "code": 0,
+   "quotes": [],
+   "note": "AWQ 4-bit INT4 stated; no model size or bits-per-weight byte accounting beyond the scheme."
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": "ONNX Runtime GenAI and RyzenAI SW named without versions."
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": "Profiling input lengths given in figures; output length for measured latencies not stated ('32 decode iterations' concerns the simulator)."
+  }
+ }
+}

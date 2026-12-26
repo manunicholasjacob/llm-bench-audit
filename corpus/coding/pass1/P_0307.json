@@ -1,0 +1,97 @@
+{
+  "doc_id": "P_0307",
+  "stratum": "P",
+  "rank": 307,
+  "key": "W4414818188",
+  "title": "A Locally Executable AI System for Improving Preoperative Patient Communication: Multidomain Clinical Evaluation",
+  "year": 2026,
+  "venue_or_source": "JMIR Medical Informatics",
+  "fulltext_url": "https://nagasaki-u.repo.nii.ac.jp/record/2004483/files/JMIRMI14_e89173.pdf",
+  "fulltext_version": "venue",
+  "fulltext_sha256": "f709a2489d75d32987ca87ca0f96c571f8a733eea523cbf6c300cabd4352ccab",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "laptop_desktop",
+  "accelerator": "gpu",
+  "runtimes": "not stated (NVML used for power sampling)",
+  "doc_type": "method_eval",
+  "n_devices": 1,
+  "items": {
+    "I1": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA: all reported energy/latency numbers are GPU runs (RTX 3080 board power via NVML); no CPU compute stage reported"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 1,
+      "evidence": "the local SLM pathway (Swallow-8B) consumed 33.65 Wh per 200 replies, corresponding to approximately 168 mWh per reply",
+      "location": "Results, Sustainability and Energy Use"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR (95% CIs only for classification metrics)"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA: consumer GPU host with no battery or selectable power mode discussed (laptop vs desktop not stated)"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, performance governor, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet"
+    },
+    "I10": {
+      "code": 1,
+      "evidence": "sampling the GPU board power at 1 Hz using the NVIDIA Management Library and integrating the trace, excluding the one-time model load.",
+      "location": "Results, Sustainability and Energy Use"
+    },
+    "I11": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA: no quantized model measured (no quantization stated)"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build (no inference framework named)"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, prefill, decode, output length, generated"
+    },
+    "I14": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: device names, RTX (GPU model 'RTX 3080' named, host device model not stated)"
+    },
+    "I15": {
+      "code": 1,
+      "evidence": "The code used in this study is available in reference [35].",
+      "location": "Data Availability"
+    }
+  },
+  "coder_notes": "Venue (JMIR, gold OA) PDF retrieved from the Nagasaki University repository copy. Edge-class basis: consumer RTX 3080 (at most 16 GB VRAM in any variant). I3 coded 1 from per-reply energy averaged over 200 replies (distinct inputs, not repeated runs of one input); I15 GitHub repo cited as the study code, not checked for measurement scripts."
+}

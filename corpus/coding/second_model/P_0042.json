@@ -1,0 +1,75 @@
+{
+ "doc_id": "P_0042",
+ "items": {
+  "I1": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA rule I1: LLM inference runs on NPU (Rockchip) or GPU (NVIDIA)."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": "Not stated."
+  },
+  "I3": {
+   "code": 0,
+   "quotes": [],
+   "note": "No repeat count per measurement."
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": "MAE/MAPE describe model error, not measurement dispersion."
+  },
+  "I5": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA rule I5: measured results are energy; no latency metric reported (only modeled speedups)."
+  },
+  "I6": {
+   "code": 1,
+   "quotes": [
+    "with a 10s cooldown between tests."
+   ],
+   "note": "Experimental Methodology, Environmental Control (25 °C)."
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": "AGX Orin power mode not stated."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": "Not stated."
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": "'All other conditions held constant' is generic; no statement on background activity."
+  },
+  "I10": {
+   "code": 0,
+   "quotes": [],
+   "note": "Not stated."
+  },
+  "I11": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA rule I11: no quantized model is described."
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": "PyTorch used for predictor training; no LLM inference runtime version."
+  },
+  "I13": {
+   "code": 1,
+   "quotes": [
+    "assistant (Min and Jeong 2024) that processes 1.5K-",
+    "output length (128�640 tokens, Fig. 14)."
+   ],
+   "note": "Operational Energy Analysis."
+  }
+ }
+}

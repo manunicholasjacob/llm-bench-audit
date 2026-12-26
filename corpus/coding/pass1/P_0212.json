@@ -1,0 +1,97 @@
+{
+  "doc_id": "P_0212",
+  "stratum": "P",
+  "rank": 212,
+  "key": "W7226934003",
+  "title": "RS-Infer: A Fast and Secure LLM Inference System for Mobile Devices with Recallable Resource Isolation",
+  "year": 2026,
+  "venue_or_source": "Proceedings of the 2026 ACM SIGOPS Annual Technical Conference",
+  "fulltext_url": "https://arxiv.org/pdf/2603.09046v3",
+  "fulltext_version": "arxiv v3",
+  "fulltext_sha256": "d9d2241027805699cab21b7eae7de3d4bdc1e4b6c24066a44ceb6ae8da0bec0c",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "sbc",
+  "accelerator": "mixed",
+  "runtimes": "authors' FlexServe Framework (C/C++ TrustZone TA on OP-TEE 4.5.0) with reverse-engineered INT8 NPU matmul",
+  "doc_type": "method_eval",
+  "n_devices": 1,
+  "items": {
+    "I1": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: thread, core, -t, nthreads, num_threads, affinity, big cores (CPU/NPU pipelined GEMM and CPU-only Strawman reported; only hardware '8-core CPU' and '4 Cores' for model decryption stated)"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence ('dispatched randomly' refers to request routing within a model group, not run order)"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot (TTFT and response latency reported as single values)"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA rule I7: all performance numbers on a NanoPC-T6 development board (no battery, no power mode discussed); the OnePlus 12 is used only for a memory-usage observation"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, locked"
+    },
+    "I9": {
+      "code": 1,
+      "evidence": "By default, we use stress-ng [6] to generate background memory load, e.g., 8GB. It occupies memory without adding contention for CPU or memory bandwidth.",
+      "location": "Sec. 7.1"
+    },
+    "I10": {
+      "code": 1,
+      "evidence": "The model weights and KV caches are disabled to reveal the cold-start performance.",
+      "location": "Sec. 7.3"
+    },
+    "I11": {
+      "code": 1,
+      "evidence": "A Llama3.1 8B model with 8-bit quantization requires 7.5GB of memory for the model weights.",
+      "location": "Sec. 2.2 (INT8 for all models, Sec. 7.3)"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build (inference engine is the authors' own FlexServe Framework, no version; only Linux Kernel 6.1.57 and OP-TEE 4.5.0 versioned)"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, prefill, decode, output length, generated (prompt lengths 128/256/512 stated for TTFT; output length for decode throughput not stated)"
+    },
+    "I14": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: NanoPC-T6, SoC, RK3588, Rockchip, Cortex (board named with 'octa-core CPU' and '6TOPS NPU'; SoC/CPU model not named)"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement"
+    }
+  },
+  "coder_notes": "ACM gold OA PDF blocked by a Cloudflare challenge; coded arXiv 2603.09046v3 titled 'FlexServe: ... with Flexible Resource Isolation', same six authors and the same Recallable Resource Isolation mechanism, treated as the preprint of this paper (the venue version may differ). The I11 span (7.5GB for 8-bit Llama3.1 8B) is in the motivation section and the I9 span describes a controlled memory load rather than closed apps."
+}

@@ -1,0 +1,15 @@
+[
+ {
+  "doc_id": "A_0083",
+  "item": "I3",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SERVER",
+    "reason": "Out-of-scope part of the document (rule R1): a standalone matrix-multiplication microbenchmark, not language-model inference."
+   }
+  ]
+ }
+]

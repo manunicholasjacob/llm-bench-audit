@@ -1,0 +1,75 @@
+{
+ "doc_id": "G_0013",
+ "items": {
+  "I1": {
+   "code": 1,
+   "quotes": [
+    "./ggml-rpc-server -H 192.168.10.10 -p 50052 -t 16"
+   ],
+   "note": "README 4.5; thread flag appears only on the worker command of the dual-node cascade."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I3": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "TTFT reported; no percentile or distribution."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": "Ambient conditions mentioned only generically."
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": "Power profile marked as to be confirmed."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": "Background applications mentioned only as a possible influence."
+  },
+  "I10": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I11": {
+   "code": 1,
+   "quotes": [
+    "Qwen3.8-Flash-Next-UD-Q4_K_XL.gguf",
+    "(111.4 GB, the upper end of the 4-bit range in Section 1)"
+   ],
+   "note": "README 4.2."
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": "llama.cpp builds said to be recorded in archives; no build number written in this text."
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": "Input lengths given; output lengths said to be in archives but not written here."
+  }
+ }
+}

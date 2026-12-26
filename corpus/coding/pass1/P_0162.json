@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0162",
+  "stratum": "P",
+  "rank": 162,
+  "key": "W7222968606",
+  "title": "An effective scheduling method for SNN–LM collaborative inference in resource-constrained edge environment",
+  "year": 2026,
+  "venue_or_source": "Journal of Systems Architecture",
+  "fulltext_url": "",
+  "fulltext_version": "",
+  "fulltext_sha256": "",
+  "eligible": false,
+  "exclusion_reason": "C5: no free full text found (searched venue/DOI landing page, OpenAlex and Semantic Scholar OA fields, arXiv API by title, web search for author copy)",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "Elsevier Journal of Systems Architecture, closed (S2 and OpenAlex: CLOSED); no arXiv or author copy found by title or keyword search."
+}

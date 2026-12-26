@@ -1,0 +1,97 @@
+{
+  "doc_id": "G_0013",
+  "stratum": "G",
+  "rank": 13,
+  "key": "https://huggingface.co/blog/geekom-ai-admin/measured-not-claimed-72-local-llm-benchmark-record",
+  "title": "Measured, Not Claimed: 72 Local-LLM Benchmark Records from Two Strix Halo Mini PCs",
+  "year": 2026,
+  "venue_or_source": "Hugging Face community blog",
+  "fulltext_url": "https://huggingface.co/blog/geekom-ai-admin/measured-not-claimed-72-local-llm-benchmark-record",
+  "fulltext_version": "web page (blog via fetch_fulltext.py + linked repo README at 4658db7)",
+  "fulltext_sha256": "506a3b31a241aa5df04e020b62a37b1d49dc59880f9ca3a77298ba330e4c38ac",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "laptop_desktop",
+  "accelerator": "gpu",
+  "runtimes": "llama.cpp (ROCm 10.0.0, llama-server, ggml-rpc)",
+  "doc_type": "report",
+  "n_devices": 2,
+  "items": {
+    "I1": {
+      "code": 1,
+      "evidence": "./ggml-rpc-server -H 192.168.10.10 -p 50052 -t 16",
+      "location": "README 4.5 Reproduction commands, 388 dual-node cascade"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over (only \"separate runs with different generated-token counts\"; no repetition count)"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot (TTFT reported as single values)"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C (README only lists \"ambient conditions\" as a possible influence)"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, nvpmodel, MAXN, power saving, AC, performance mode (power profile explicitly \"to be confirmed\")"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, performance governor, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet (README only lists \"Background applications\" as a possible influence)"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": 1,
+      "evidence": "Qwen3.8-Flash-Next (UD-Q4_K_XL, 111.4 GB model file, with a 2.8 GB MTP draft model)",
+      "location": "Results, The Qwen family"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build, b followed by digits (llama.cpp named; builds said to be recorded in archives, none given; ROCm 10.0.0 is not the inference framework)"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, prefill, decode, output length, generated (input lengths 128 to 256K stated; generated-token counts not stated)"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "A9 Mega 395 — AMD Ryzen AI Max+ 395 (16 cores / 32 threads), Radeon 8060S graphics",
+      "location": "Test setup and method, Hardware"
+    },
+    "I15": {
+      "code": 1,
+      "evidence": "Dataset (CC BY 4.0) — all 72 records as CSV and parquet, with the full dataset card",
+      "location": "Reproduce it"
+    }
+  },
+  "coder_notes": "Strix Halo mini PCs with integrated Radeon 8060S counted as consumer desktop iGPU under C3. Repo README used at its last commit before the 24 Oct 2026 article; later README versions add a Strata engine and other text. I1 rests on the RPC worker -t 16 in one cascade command."
+}

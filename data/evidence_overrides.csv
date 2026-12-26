@@ -1,0 +1,7 @@
+doc_id,item,evidence,location
+A_0097,I14,approach on Jetson AGX Orin,Sec. 4.1
+P_0212,I14,on a OnePlus 12 running ColorOS 16.0.3,Sec. 7.1
+P_0212,I1,"Memory Decrypt (8GB, 4 Cores) 3265.34",Table 1
+P_0262,I3,during one inference run of Llama 70B across 26 quantized variants as measured on the M2 Ultra,Fig. 3 discussion
+A_0083,I7,We validate this experimentally by measuring current using a ... lab bench power supply,Sec. 6.3
+P_0067,I10,The results show that prefill overhead is mainly determined ... by the initial dense weight loading and the corresponding,Sec. 4.3.7

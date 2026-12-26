@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0072",
+  "stratum": "P",
+  "rank": 72,
+  "key": "W7239865229",
+  "title": "SAS-MPPO: Stage-Aware Reinforcement Learning Scheduling for Multimodal Large Language Model Inference on Heterogeneous Edge Devices",
+  "year": 2026,
+  "venue_or_source": "International Conference on Cloud Computing, Big Data Application and Software Engineering (CBASE)",
+  "fulltext_url": "",
+  "fulltext_version": "",
+  "fulltext_sha256": "",
+  "eligible": false,
+  "exclusion_reason": "C5: no free full text found (searched DOI landing page, Semantic Scholar and OpenAlex OA status: closed, arXiv API by title and abstract keywords, web search for author copy)",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "IEEE CBASE 2026 paper; no preprint or author copy located."
+}

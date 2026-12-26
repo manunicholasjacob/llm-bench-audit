@@ -1,0 +1,74 @@
+{
+ "doc_id": "P_0174",
+ "items": {
+  "I1": {
+   "code": 0,
+   "quotes": [],
+   "note": "Sec 3.2: CPU core composition of the board is listed, but threads or cores used are not stated."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": "Models evaluated sequentially; no randomisation or order check."
+  },
+  "I3": {
+   "code": 1,
+   "quotes": [
+    "The model was then evaluated on the 100-row stratified sample drawn from the test set."
+   ],
+   "note": "Sec 3.2; uncertain: 100 inferences per model read as trials behind latency; averaging not explicit."
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": "No dispersion for performance numbers."
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "Latency reported in Tables 2 and 4; no percentiles or distribution plot."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": "Only sampling temperature mentioned."
+  },
+  "I7": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA rule I7: single-board computer with no battery or selectable power mode discussed."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": "Sec 3.2: nominal core clocks given as hardware description; no setting or governor stated."
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": "Docker container mentioned; no control of other activity."
+  },
+  "I10": {
+   "code": 1,
+   "quotes": [
+    "A custom Python script executed the evaluation, starting with three warm-up inferences"
+   ],
+   "note": "Sec 3.2."
+  },
+  "I11": {
+   "code": 0,
+   "quotes": [],
+   "note": "Q4 and 4-bit medium stated; no model file size or bits per weight beyond nominal bit width. RAM usage is not model size."
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": "llama.cpp named without version."
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": "Output capped at 120 tokens (Sec 3.2); input length not stated."
+  }
+ }
+}

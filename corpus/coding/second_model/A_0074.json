@@ -1,0 +1,76 @@
+{
+ "doc_id": "A_0074",
+ "items": {
+  "I1": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA rule: reported numbers run on GPU (DGX Spark, Apple M4 GPU); no CPU compute stage reported."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I3": {
+   "code": 1,
+   "quotes": [
+    "median per-call latency across five runs."
+   ],
+   "note": "Appendix E."
+  },
+  "I4": {
+   "code": 1,
+   "quotes": [
+    "We report the mean and standard devia- tion of the median per-call latency across five runs."
+   ],
+   "note": "Appendix E, Table 10."
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "Latency reported; no percentile or latency distribution."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": "No power mode or charging state for DGX Spark or Apple M4."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": "Memory bandwidth given, not clocks."
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I10": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I11": {
+   "code": 0,
+   "quotes": [],
+   "note": "AWQ 4-bit weights (W4A16) stated; no model size. Nominal 4-bit treated as part of the scheme."
+  },
+  "I12": {
+   "code": 1,
+   "quotes": [
+    "vLLM (vLLM Team, 2026) 0.17.1 engine"
+   ],
+   "note": "Section 4.1. Note: DGX Spark treated as personal-device hardware."
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": "Context lengths given; output length not stated."
+  }
+ }
+}

@@ -1,0 +1,1328 @@
+[
+ {
+  "doc_id": "A_0016",
+  "item": "I6",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "DESIGN",
+    "reason": "Controller rule rationale; thermal throttling named as a risk, not a measured state."
+   },
+   {
+    "n": 2,
+    "decision": "VAGUE",
+    "reason": "Motivation: thermal headroom varies across devices; no thermal condition of the runs."
+   },
+   {
+    "n": 3,
+    "decision": "DESIGN",
+    "reason": "\"Throttle\" describes the controller policy, not device thermal throttling."
+   },
+   {
+    "n": 4,
+    "decision": "DESIGN",
+    "reason": "Cooldown gates depth transitions in the controller; not a thermal cool-down."
+   },
+   {
+    "n": 5,
+    "decision": "DESIGN",
+    "reason": "Cooldown is a decoding-step phase of the monitor, not thermal."
+   },
+   {
+    "n": 6,
+    "decision": "DESIGN",
+    "reason": "Cooldown step gate between depth changes in the controller."
+   },
+   {
+    "n": 7,
+    "decision": "DESIGN",
+    "reason": "Controller rule condition on step cooldown; not thermal."
+   },
+   {
+    "n": 8,
+    "decision": "DESIGN",
+    "reason": "Per-phase metric breakdown; cooldown is a decoding phase."
+   },
+   {
+    "n": 9,
+    "decision": "DESIGN",
+    "reason": "Cool down refers to the 180-step decoding phase, not device cooling."
+   },
+   {
+    "n": 10,
+    "decision": "DESIGN",
+    "reason": "Five-step cooldown period of the depth controller."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0031",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "\"Background blurring\" is a co-running workload task, not background-load control."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "Section heading \"Background and Motivation\"."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "Background blurring application in a garbled figure/text span."
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "Background blurring as a workload model."
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "Background blurring as a workload model."
+   },
+   {
+    "n": 6,
+    "decision": "SENSE",
+    "reason": "Background blurring as an application example."
+   },
+   {
+    "n": 7,
+    "decision": "SENSE",
+    "reason": "Workload table entry \"Background Blurring\"."
+   },
+   {
+    "n": 8,
+    "decision": "REF",
+    "reason": "Reference list entry on virtual meeting backgrounds."
+   },
+   {
+    "n": 9,
+    "decision": "REF",
+    "reason": "Reference list URL and author list."
+   },
+   {
+    "n": 10,
+    "decision": "REF",
+    "reason": "Reference entry \"Using blurred background - Zoom\"."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0044",
+  "item": "I7",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Survey/dataset attribute \"Battery consumption\"; not device power state."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0053",
+  "item": "I1",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SPEC",
+    "reason": "Table of nominal CPU core counts per device, not threads used."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0054",
+  "item": "I3",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Federated learning training rounds, not repeated measurement runs."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "Device mode adjusted every 20 training rounds; not repetitions."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "100 federated training rounds to reach pruning ratio; not measurement repetitions."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0057",
+  "item": "I6",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "VAGUE",
+    "reason": "Table cell listing \"thermal\" as a metric in compared works; no thermal condition stated."
+   },
+   {
+    "n": 2,
+    "decision": "OTHER-WORK",
+    "reason": "Describes thermal findings of a prior benchmark [18]."
+   },
+   {
+    "n": 3,
+    "decision": "VAGUE",
+    "reason": "Says metrics do not capture thermal throttling; no thermal state of runs."
+   },
+   {
+    "n": 4,
+    "decision": "VAGUE",
+    "reason": "Future work on sustained thermal effects."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0073",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Garbled text; no runtime version stated."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "\"A version without\" refers to an ablation variant."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "3.4.1 is a section number."
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "3.4.2 is a section number."
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "3.4.3 is a section number."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0074",
+  "item": "I10",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "DESIGN",
+    "reason": "KV loading time reduction by the proposed compression; not warm or cold state."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0083",
+  "item": "I7",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "REF",
+    "reason": "Reference entry: Roofline performance model title."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0089",
+  "item": "I2",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "OTHER-WORK",
+    "reason": "HedraRAG interleaved retrieval-generation scheduling; not run order."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0090",
+  "item": "I4",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Wilson CI on SQL accuracy/compliance rates, not on TPS or TTFT."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "Wilson CI on SQL accuracy/compliance rates, not on TPS or TTFT."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "Wilson CI on SQL accuracy/compliance rates, not on TPS or TTFT."
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "Wilson CI on SQL accuracy/compliance rates, not on TPS or TTFT."
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "Wilson CI on SQL accuracy/compliance rates, not on TPS or TTFT."
+   },
+   {
+    "n": 6,
+    "decision": "SENSE",
+    "reason": "Wilson CI on SQL accuracy/compliance rates, not on TPS or TTFT."
+   },
+   {
+    "n": 7,
+    "decision": "SENSE",
+    "reason": "Wilson CI on SQL accuracy/compliance rates, not on TPS or TTFT."
+   },
+   {
+    "n": 8,
+    "decision": "SENSE",
+    "reason": "Wilson CI on SQL accuracy/compliance rates, not on TPS or TTFT."
+   },
+   {
+    "n": 9,
+    "decision": "SENSE",
+    "reason": "Wilson CI on SQL accuracy/compliance rates, not on TPS or TTFT."
+   },
+   {
+    "n": 10,
+    "decision": "SENSE",
+    "reason": "Wilson CI on SQL accuracy/compliance rates, not on TPS or TTFT."
+   },
+   {
+    "n": 11,
+    "decision": "SENSE",
+    "reason": "Wilson CI on SQL accuracy/compliance rates, not on TPS or TTFT."
+   },
+   {
+    "n": 12,
+    "decision": "SENSE",
+    "reason": "Wilson CI on SQL accuracy/compliance rates, not on TPS or TTFT."
+   },
+   {
+    "n": 13,
+    "decision": "VAGUE",
+    "reason": "Future work: repeated trials would provide intervals; none reported."
+   },
+   {
+    "n": 14,
+    "decision": "SENSE",
+    "reason": "Wilson CI on SQL accuracy/compliance rates, not on TPS or TTFT."
+   },
+   {
+    "n": 15,
+    "decision": "SENSE",
+    "reason": "Wilson CI on SQL accuracy/compliance rates, not on TPS or TTFT."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0097",
+  "item": "I10",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "DESIGN",
+    "reason": "Warm-up of memory region reuse in the proposed method, not run warm-up."
+   },
+   {
+    "n": 2,
+    "decision": "DESIGN",
+    "reason": "Cold start of unconstructed memory regions in the method."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0099",
+  "item": "I3",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "\"10 times higher\" perplexity ratio, not repetitions."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0101",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "\"Background\" means context in a literature remark."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "Section roadmap: background and related work."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "Section heading \"Background and Related Work\"."
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "\"Without idle subtraction\" concerns power accounting, not idle-system control."
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "\"Without idle subtraction\" concerns power accounting, not idle-system control."
+   },
+   {
+    "n": 6,
+    "decision": "SENSE",
+    "reason": "Network-namespace isolation is a connectivity condition, not background-load control."
+   },
+   {
+    "n": 7,
+    "decision": "SENSE",
+    "reason": "Network-namespace isolation is a connectivity condition, not background-load control."
+   },
+   {
+    "n": 8,
+    "decision": "SENSE",
+    "reason": "Network-namespace isolation is a connectivity condition, not background-load control."
+   },
+   {
+    "n": 9,
+    "decision": "SENSE",
+    "reason": "Network-namespace isolation is a connectivity condition, not background-load control."
+   },
+   {
+    "n": 10,
+    "decision": "SENSE",
+    "reason": "Heading; paragraph covers network namespace and cooling, not background processes."
+   },
+   {
+    "n": 11,
+    "decision": "SENSE",
+    "reason": "\"Cache effects were not isolated\" is a causal caveat."
+   },
+   {
+    "n": 12,
+    "decision": "SENSE",
+    "reason": "Network-namespace isolation is a connectivity condition, not background-load control."
+   },
+   {
+    "n": 13,
+    "decision": "SENSE",
+    "reason": "\"Does not isolate this cause\" is a causal caveat."
+   },
+   {
+    "n": 14,
+    "decision": "SENSE",
+    "reason": "Prompt cache contribution not isolated; causal caveat."
+   },
+   {
+    "n": 15,
+    "decision": "SENSE",
+    "reason": "Network-namespace isolation is a connectivity condition, not background-load control."
+   },
+   {
+    "n": 16,
+    "decision": "SENSE",
+    "reason": "Network-namespace isolation is a connectivity condition, not background-load control."
+   },
+   {
+    "n": 17,
+    "decision": "SENSE",
+    "reason": "Artifact sentence naming the network-isolated benchmark."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0108",
+  "item": "I11",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "PARTIAL",
+    "reason": "Q8 format named; no model size in bytes or bits per weight."
+   },
+   {
+    "n": 2,
+    "decision": "SPEC",
+    "reason": "GPU memory range 8GB-24GB in a figure, not model size."
+   },
+   {
+    "n": 3,
+    "decision": "SPEC",
+    "reason": "Jetson memory range 8GB-16GB, not model size."
+   },
+   {
+    "n": 4,
+    "decision": "SPEC",
+    "reason": "GPU memory 48 GB / 24 GB specification."
+   },
+   {
+    "n": 5,
+    "decision": "SPEC",
+    "reason": "GPU memory 24 GB / 12 GB specification."
+   },
+   {
+    "n": 6,
+    "decision": "SPEC",
+    "reason": "Device memory 16 GB / 8 GB specification."
+   }
+  ]
+ },
+ {
+  "doc_id": "G_0013",
+  "item": "I13",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "VAGUE",
+    "reason": "Rhetorical remark on unknown context length in other claims."
+   },
+   {
+    "n": 2,
+    "decision": "PARTIAL",
+    "reason": "Says records include input length and generated tokens; no output length value stated."
+   },
+   {
+    "n": 3,
+    "decision": "PARTIAL",
+    "reason": "States input lengths only; no output length value in the document."
+   },
+   {
+    "n": 4,
+    "decision": "PARTIAL",
+    "reason": "States input lengths only; no output length value in the document."
+   },
+   {
+    "n": 5,
+    "decision": "VAGUE",
+    "reason": "Pointer to a later section about context lengths."
+   },
+   {
+    "n": 6,
+    "decision": "VAGUE",
+    "reason": "General remark that memory limits context length."
+   },
+   {
+    "n": 7,
+    "decision": "VAGUE",
+    "reason": "General remark that memory limits context length."
+   },
+   {
+    "n": 8,
+    "decision": "PARTIAL",
+    "reason": "Context -c 256000 and input to 128K stated; no output length."
+   },
+   {
+    "n": 9,
+    "decision": "PARTIAL",
+    "reason": "States input lengths only; no output length value in the document."
+   },
+   {
+    "n": 10,
+    "decision": "PARTIAL",
+    "reason": "States input lengths only; no output length value in the document."
+   },
+   {
+    "n": 11,
+    "decision": "VAGUE",
+    "reason": "Caveat that context length may change results."
+   },
+   {
+    "n": 12,
+    "decision": "PARTIAL",
+    "reason": "States input lengths only; no output length value in the document."
+   },
+   {
+    "n": 13,
+    "decision": "PARTIAL",
+    "reason": "States input lengths only; no output length value in the document."
+   },
+   {
+    "n": 14,
+    "decision": "PARTIAL",
+    "reason": "States input lengths only; no output length value in the document."
+   },
+   {
+    "n": 15,
+    "decision": "PARTIAL",
+    "reason": "States input lengths only; no output length value in the document."
+   },
+   {
+    "n": 16,
+    "decision": "PARTIAL",
+    "reason": "States input lengths only; no output length value in the document."
+   },
+   {
+    "n": 17,
+    "decision": "PARTIAL",
+    "reason": "States input lengths only; no output length value in the document."
+   },
+   {
+    "n": 18,
+    "decision": "PARTIAL",
+    "reason": "States input lengths only; no output length value in the document."
+   },
+   {
+    "n": 19,
+    "decision": "PARTIAL",
+    "reason": "Output length deferred to an external test archive; no value in the document."
+   }
+  ]
+ },
+ {
+  "doc_id": "G_0027",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "\"Idle\" names an idle-power measurement state, not background control for runs."
+   }
+  ]
+ },
+ {
+  "doc_id": "G_0037",
+  "item": "I11",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "PARTIAL",
+    "reason": "int4-mix format named; no model size in bytes or bits per weight."
+   },
+   {
+    "n": 2,
+    "decision": "PARTIAL",
+    "reason": "int4-gptq format named; no model size in bytes."
+   },
+   {
+    "n": 3,
+    "decision": "SERVER",
+    "reason": "Concurrency table for Gaudi/Xeon serving; out of scope."
+   },
+   {
+    "n": 4,
+    "decision": "SERVER",
+    "reason": "Gaudi 3 HBM capacity; server section."
+   },
+   {
+    "n": 5,
+    "decision": "SPEC",
+    "reason": "Laptop system memory 64GB, not model size."
+   },
+   {
+    "n": 6,
+    "decision": "SPEC",
+    "reason": "Laptop system memory 32GB, not model size."
+   },
+   {
+    "n": 7,
+    "decision": "SPEC",
+    "reason": "Desktop system memory 32GB, not model size."
+   },
+   {
+    "n": 8,
+    "decision": "SERVER",
+    "reason": "Xeon server memory 1536GB."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0041",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "\"Background on LLM inference\" means context."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "Section heading \"Background\"."
+   },
+   {
+    "n": 3,
+    "decision": "DESIGN",
+    "reason": "AIE array cores left idle by the baseline dataflow."
+   },
+   {
+    "n": 4,
+    "decision": "DESIGN",
+    "reason": "Design choice to isolate TileFuse benefit."
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "\"Isolating the benefit\" of NPU offload; comparison framing."
+   },
+   {
+    "n": 6,
+    "decision": "SENSE",
+    "reason": "\"Isolating NPU-side benefits\"; comparison framing."
+   },
+   {
+    "n": 7,
+    "decision": "SENSE",
+    "reason": "Figures isolate each optimization contribution; ablation."
+   },
+   {
+    "n": 8,
+    "decision": "SENSE",
+    "reason": "Cannot isolate exact cause; causal caveat."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0060",
+  "item": "I6",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "REF",
+    "reason": "Author name \"Fan, W.\" in reference list."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0065",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Idle power listed as a device metric, not background control."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0073",
+  "item": "I6",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "\"Thermal barrier coatings\" is dataset domain content."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "\"Thermal barrier coatings\" is dataset domain content."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0102",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "DESIGN",
+    "reason": "Leveraging idle computing resources is the system goal."
+   },
+   {
+    "n": 2,
+    "decision": "OTHER-WORK",
+    "reason": "Prior work gap on edge devices with idle resources."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "\"Isolates the effect of data placement\"; causal framing."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0147",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "\"This version\" refers to the anonymized paper copy."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0154",
+  "item": "I8",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "REF",
+    "reason": "\"Governorate\" in a cited DOI reference."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0157",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Section heading \"BACKGROUND\"."
+   },
+   {
+    "n": 2,
+    "decision": "DESIGN",
+    "reason": "OS evicting background apps as motivation for the cache design."
+   },
+   {
+    "n": 3,
+    "decision": "DESIGN",
+    "reason": "Low-Memory Killer terminating background processes; motivation."
+   },
+   {
+    "n": 4,
+    "decision": "DESIGN",
+    "reason": "LLM engine idle state in multitasking; system model."
+   },
+   {
+    "n": 5,
+    "decision": "DESIGN",
+    "reason": "OS evicts the idle LLM; system model."
+   },
+   {
+    "n": 6,
+    "decision": "DESIGN",
+    "reason": "Locked weights occupy RAM when service idle; motivation."
+   },
+   {
+    "n": 7,
+    "decision": "DESIGN",
+    "reason": "Idle phase in the proposed system figure."
+   },
+   {
+    "n": 8,
+    "decision": "DESIGN",
+    "reason": "Idle phase in the proposed system figure."
+   },
+   {
+    "n": 9,
+    "decision": "DESIGN",
+    "reason": "Idle and inference phases of mzCache."
+   },
+   {
+    "n": 10,
+    "decision": "DESIGN",
+    "reason": "Idle-phase eviction behaviour of mzCache."
+   },
+   {
+    "n": 11,
+    "decision": "DESIGN",
+    "reason": "Garbled design text about idle processors."
+   },
+   {
+    "n": 12,
+    "decision": "DESIGN",
+    "reason": "System returns to the idle phase after inference."
+   },
+   {
+    "n": 13,
+    "decision": "DESIGN",
+    "reason": "GPU left idle during restore; mechanism."
+   },
+   {
+    "n": 14,
+    "decision": "OTHER-WORK",
+    "reason": "Other systems do not manage idle periods."
+   },
+   {
+    "n": 15,
+    "decision": "MANIPULATION",
+    "reason": "Remaining-memory level is the varied variable; not background-load control."
+   },
+   {
+    "n": 16,
+    "decision": "DESIGN",
+    "reason": "Memory pinned by an accelerator; system constraint."
+   },
+   {
+    "n": 17,
+    "decision": "DESIGN",
+    "reason": "Users switch to other applications; usage motivation."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0170",
+  "item": "I7",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "VAGUE",
+    "reason": "Battery drain named as a metric; no charging state or power mode."
+   },
+   {
+    "n": 2,
+    "decision": "VAGUE",
+    "reason": "Limitation bullet on battery consumption; no device power state."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0186",
+  "item": "I4",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Training loss variance, not dispersion of a performance number."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0212",
+  "item": "I1",
+  "verdict": "becomes_1",
+  "evidence": "Memory Decrypt (8GB, 4 Cores) 3265.34",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "REPORTS",
+    "reason": "Table 1 reports Memory Decrypt latency with 4 cores used on the NanoPC-T6."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "\"-T6\" is part of the board name NanoPC-T6."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "\"-T6\" is part of the board name; octa-core is a spec."
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "\"-T6\" is part of the board name."
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "\"-T6\" in a URL."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0229",
+  "item": "I4",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SERVER",
+    "reason": "Error bars on cloud LLM service network latency, not edge measurements."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0239",
+  "item": "I3",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "\"2.2 times larger\" is a ratio."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "\"7 times larger\" is a ratio."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0244",
+  "item": "I7",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "REF",
+    "reason": "Reference to Ray-Ban Meta battery life news."
+   },
+   {
+    "n": 2,
+    "decision": "REF",
+    "reason": "Reference URL about battery life."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0262",
+  "item": "I4",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Variance in arithmetic intensity across stages, not dispersion statistic."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0268",
+  "item": "I7",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Garbled \"performance model\"; no power mode."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0308",
+  "item": "I10",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "DESIGN",
+    "reason": "20 warm-up Bayesian-optimization trials in the search, not runtime warm-up."
+   },
+   {
+    "n": 2,
+    "decision": "DESIGN",
+    "reason": "BO warm-up trials per candidate in the search method."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0313",
+  "item": "I7",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "VAGUE",
+    "reason": "Motivation about preserving battery life."
+   },
+   {
+    "n": 2,
+    "decision": "OTHER-WORK",
+    "reason": "Contrasts with dumpsys batterystats or external monitors."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "Battery temperature is a thermal reading, not charge state or power mode."
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "Battery temperature is a thermal reading, not charge state or power mode."
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "Battery temperature is a thermal reading, not charge state or power mode."
+   },
+   {
+    "n": 6,
+    "decision": "SENSE",
+    "reason": "Battery temperature is a thermal reading, not charge state or power mode."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0344",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "DESIGN",
+    "reason": "\"Conversion\"/\"version\" substring in cache design text."
+   },
+   {
+    "n": 2,
+    "decision": "DESIGN",
+    "reason": "\"Conversion\"/\"version\" substring in cache design text."
+   },
+   {
+    "n": 3,
+    "decision": "DESIGN",
+    "reason": "\"Conversion\"/\"version\" substring in cache design text."
+   },
+   {
+    "n": 4,
+    "decision": "DESIGN",
+    "reason": "\"Conversion\"/\"version\" substring in cache design text."
+   },
+   {
+    "n": 5,
+    "decision": "DESIGN",
+    "reason": "\"Conversion\"/\"version\" substring in cache design text."
+   },
+   {
+    "n": 6,
+    "decision": "DESIGN",
+    "reason": "\"Conversion\"/\"version\" substring in cache design text."
+   },
+   {
+    "n": 7,
+    "decision": "DESIGN",
+    "reason": "\"Conversion\"/\"version\" substring in cache design text."
+   },
+   {
+    "n": 8,
+    "decision": "DESIGN",
+    "reason": "\"Conversion\"/\"version\" substring in cache design text."
+   },
+   {
+    "n": 9,
+    "decision": "DESIGN",
+    "reason": "\"Conversion\"/\"version\" substring in cache design text."
+   },
+   {
+    "n": 10,
+    "decision": "DESIGN",
+    "reason": "\"Conversion\"/\"version\" substring in cache design text."
+   },
+   {
+    "n": 11,
+    "decision": "DESIGN",
+    "reason": "\"Conversion\"/\"version\" substring in cache design text."
+   },
+   {
+    "n": 12,
+    "decision": "DESIGN",
+    "reason": "\"Conversion\"/\"version\" substring in cache design text."
+   },
+   {
+    "n": 13,
+    "decision": "DESIGN",
+    "reason": "Cache conversion runs during idle periods; design text."
+   },
+   {
+    "n": 14,
+    "decision": "DESIGN",
+    "reason": "\"Conversion\"/\"version\" substring in cache design text."
+   },
+   {
+    "n": 15,
+    "decision": "DESIGN",
+    "reason": "\"Conversion\"/\"version\" substring in cache design text."
+   },
+   {
+    "n": 16,
+    "decision": "DESIGN",
+    "reason": "\"Conversion\"/\"version\" substring in cache design text."
+   },
+   {
+    "n": 17,
+    "decision": "DESIGN",
+    "reason": "\"Conversion\"/\"version\" substring in cache design text."
+   },
+   {
+    "n": 18,
+    "decision": "REF",
+    "reason": "rank_bm25 Version 0.2.2 in references; a BM25 library, not the inference framework."
+   },
+   {
+    "n": 19,
+    "decision": "SENSE",
+    "reason": "Section number, not a runtime version."
+   },
+   {
+    "n": 20,
+    "decision": "SENSE",
+    "reason": "Section number, not a runtime version."
+   },
+   {
+    "n": 21,
+    "decision": "SENSE",
+    "reason": "Section number, not a runtime version."
+   },
+   {
+    "n": 22,
+    "decision": "SENSE",
+    "reason": "Section number, not a runtime version."
+   },
+   {
+    "n": 23,
+    "decision": "SENSE",
+    "reason": "Section number, not a runtime version."
+   },
+   {
+    "n": 24,
+    "decision": "SENSE",
+    "reason": "Section number, not a runtime version."
+   },
+   {
+    "n": 25,
+    "decision": "SENSE",
+    "reason": "Section number, not a runtime version."
+   },
+   {
+    "n": 26,
+    "decision": "SENSE",
+    "reason": "Section number, not a runtime version."
+   },
+   {
+    "n": 27,
+    "decision": "SENSE",
+    "reason": "Section number, not a runtime version."
+   },
+   {
+    "n": 28,
+    "decision": "SENSE",
+    "reason": "Section number, not a runtime version."
+   },
+   {
+    "n": 29,
+    "decision": "SENSE",
+    "reason": "Section number, not a runtime version."
+   },
+   {
+    "n": 30,
+    "decision": "SENSE",
+    "reason": "Section number, not a runtime version."
+   },
+   {
+    "n": 31,
+    "decision": "SENSE",
+    "reason": "Section number, not a runtime version."
+   },
+   {
+    "n": 32,
+    "decision": "SENSE",
+    "reason": "Section number, not a runtime version."
+   },
+   {
+    "n": 33,
+    "decision": "SENSE",
+    "reason": "Section number, not a runtime version."
+   },
+   {
+    "n": 34,
+    "decision": "SENSE",
+    "reason": "Section number, not a runtime version."
+   },
+   {
+    "n": 35,
+    "decision": "SENSE",
+    "reason": "Section number, not a runtime version."
+   },
+   {
+    "n": 36,
+    "decision": "SENSE",
+    "reason": "Section number, not a runtime version."
+   },
+   {
+    "n": 37,
+    "decision": "SENSE",
+    "reason": "Section number, not a runtime version."
+   },
+   {
+    "n": 38,
+    "decision": "SENSE",
+    "reason": "Section number, not a runtime version."
+   },
+   {
+    "n": 39,
+    "decision": "SENSE",
+    "reason": "\"committee\" matched \"commit\"; dataset description."
+   },
+   {
+    "n": 40,
+    "decision": "SENSE",
+    "reason": "Memory \"released\" before inference; not a software release."
+   },
+   {
+    "n": 41,
+    "decision": "REF",
+    "reason": "Reference list release note."
+   },
+   {
+    "n": 42,
+    "decision": "REF",
+    "reason": "Reference list release date."
+   },
+   {
+    "n": 43,
+    "decision": "REF",
+    "reason": "Reference list release date."
+   }
+  ]
+ }
+]

@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0325",
+  "stratum": "P",
+  "rank": 325,
+  "key": "W4406261517",
+  "title": "LLMEdge: A Novel Framework for Localized LLM Inferencing at Resource Constrained Edge",
+  "year": 2024,
+  "venue_or_source": "International Conference on IoT Based Control Networks and Intelligent Systems (ICICNIS)",
+  "fulltext_url": "",
+  "fulltext_version": "",
+  "fulltext_sha256": "",
+  "eligible": false,
+  "exclusion_reason": "C5: no free full text found (searched IEEE Xplore DOI landing, Semantic Scholar: CLOSED, OpenAlex: closed, arXiv title search, web search)",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "IEEE conference paper with no open-access or author copy located."
+}

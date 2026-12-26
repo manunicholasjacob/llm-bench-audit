@@ -1,0 +1,21 @@
+{
+  "doc_id": "G_0033",
+  "stratum": "G",
+  "rank": 33,
+  "key": "https://github.com/ggml-org/llama.cpp/discussions/18104",
+  "title": "Performance inconsistency in llama-cli and llama-bench with my RVV llamafile SGEMM (BPI-F3)",
+  "year": 2025,
+  "venue_or_source": "llama.cpp discussions",
+  "fulltext_url": "https://github.com/ggml-org/llama.cpp/discussions/18104",
+  "fulltext_version": "web page",
+  "fulltext_sha256": "ec6f63885f4432eb55f9106dc1ac88d880f5fd844a758a125fd38d5d5b20d1e1",
+  "eligible": false,
+  "exclusion_reason": "C2/scope: question thread, not a report (Q&A category; asks why FP16 prefill speed fluctuates on BPI-F3)",
+  "device_class": "sbc",
+  "accelerator": "cpu",
+  "runtimes": "llama.cpp (llama-cli, llama-bench) with custom RVV llamafile SGEMM",
+  "doc_type": "report",
+  "n_devices": 1,
+  "items": {},
+  "coder_notes": "Borderline: the post does report own measurements (TinyLlama-1.1B, 8 threads, 10 runs, tok/s lists), but it is posted in Q&A as a support request about a performance inconsistency, so the grey question-thread rule was applied."
+}

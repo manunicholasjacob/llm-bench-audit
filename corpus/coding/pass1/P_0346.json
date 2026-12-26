@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0346",
+  "stratum": "P",
+  "rank": 346,
+  "key": "W7225782946",
+  "title": "Hero: Hybrid Edge Routing for In-Browser Small Language Models",
+  "year": 2026,
+  "venue_or_source": "IEEE International Conference on Autonomic Computing and Self-Organizing Systems (ACSOS)",
+  "fulltext_url": "",
+  "fulltext_version": "",
+  "fulltext_sha256": "",
+  "eligible": false,
+  "exclusion_reason": "C5: no free full text found (searched IEEE Xplore DOI landing, Semantic Scholar: CLOSED, OpenAlex: closed, arXiv title and author search, web search)",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "IEEE ACSOS paper with no open-access or author copy located."
+}

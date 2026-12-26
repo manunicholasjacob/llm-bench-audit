@@ -1,0 +1,77 @@
+{
+ "doc_id": "P_0233",
+ "items": {
+  "I1": {
+   "code": 1,
+   "quotes": [
+    "computations across all four cores."
+   ],
+   "note": "Sec V.B; text interleaved with Table I."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I3": {
+   "code": 1,
+   "quotes": [
+    "based on 1000 iterations for each test."
+   ],
+   "note": "Sec V.B."
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "Latency in ms/token; no percentile or distribution."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": "Phone used; no power state stated."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I10": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I11": {
+   "code": 1,
+   "quotes": [
+    "W8A8 (meaning 8-bit weight and 8-",
+    "we uniformly quantize the weights with"
+   ],
+   "note": "Sec I and VI.A: bit widths give bits per weight. Table IV with model sizes is referenced but not in the text."
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": "No input or output length found."
+  }
+ }
+}

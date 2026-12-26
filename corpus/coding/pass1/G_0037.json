@@ -1,0 +1,97 @@
+{
+  "doc_id": "G_0037",
+  "stratum": "G",
+  "rank": 37,
+  "key": "https://www.intel.com/content/www/us/en/developer/articles/technical/accelerate-qwen3-large-language-models.html",
+  "title": "Intel AI Solutions Accelerate Qwen3 Large Language Models",
+  "year": 2025,
+  "venue_or_source": "Intel developer article",
+  "fulltext_url": "https://www.intel.com/content/www/us/en/developer/articles/technical/accelerate-qwen3-large-language-models.html",
+  "fulltext_version": "web page",
+  "fulltext_sha256": "37fd7b6330dff1e43efc3cd2312d2a88e6483f73d9108fb0ecfe9dc7715cefdd",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "laptop_desktop",
+  "accelerator": "mixed",
+  "runtimes": "OpenVINO 2025.2.0-dev20250427 / OpenVINO GenAI (AI PC); vLLM fork (Gaudi 3); IPEX (Xeon)",
+  "doc_type": "report",
+  "n_devices": 5,
+  "items": {
+    "I1": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: thread, core, -t, nthreads, num_threads, affinity, big cores (Xeon config states 'HT On' only; no thread count)"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot (TTFT and TPOT reported as single values)"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": 1,
+      "evidence": "Power Plan: Balanced, Power Mode (Win 11 Feature): Best Performance",
+      "location": "Product and Performance Information, Core Ultra 9 285H and 7 258V configurations"
+    },
+    "I8": {
+      "code": 1,
+      "evidence": "2x Intel® Xeon® 6 6980P with P-cores, HT On, Turbo On",
+      "location": "Product and Performance Information, Xeon configuration"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet (configs state 'Defender: Running'; not coded as control of other activity)"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Q4, INT4, INT8, GGUF, quant, bits per weight, bpw, GB, MB, model size ('int4-mix precision type', 'int4-gptq precision', INT8/INT4 stated; no model size)"
+    },
+    "I12": {
+      "code": 1,
+      "evidence": "Key Software Version: OpenVINO 2025.2.0-dev20250427, Openvino-genai 2025.2.0.0-dev20250427",
+      "location": "Product and Performance Information, AI PC configurations"
+    },
+    "I13": {
+      "code": 1,
+      "evidence": "Input length | Output length",
+      "location": "Table 1 header (Gaudi 3; image text transcribed), rows 1024 to 10240 input / 1024 output"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "Laptop Model: Lenovo Yoga Air 15s ILL9, CPU: Intel® Core™  Ultra 7 258V processor",
+      "location": "Product and Performance Information, 258V configuration"
+    },
+    "I15": {
+      "code": 1,
+      "evidence": "Detail benchmarking steps can be found at https://github.com/intel/intel-extension-for-pytorch/blob/2.8-pre-qwen3/docs/index.md",
+      "location": "Product and Performance Information, Xeon configuration"
+    }
+  },
+  "coder_notes": "Mixed document: eligible AI PC numbers (285H iGPU, 258V iGPU and NPU, Arc B580 12 GB) plus Gaudi 3 and Xeon 6 server numbers; coded on the document as a whole per the codebook. I8, I13 and I15 rest only on server sections (edge figures state 'input size 1024, batch size = 1' but no output length; edge configs give memory MHz but no clock setting). Figure/table values are images; their text was transcribed into the saved file. Page saved from the built-in browser (403 to scripts); lastModified 2025-05-06, tested April 2025."
+}

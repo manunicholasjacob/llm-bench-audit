@@ -1,0 +1,97 @@
+{
+  "doc_id": "A_0073",
+  "stratum": "A",
+  "rank": 73,
+  "key": "W7171389993",
+  "title": "Transferable Latency Prediction for Fast LLM Screening on Heterogeneous Edge Devices",
+  "year": 2026,
+  "venue_or_source": "arXiv",
+  "fulltext_url": "https://arxiv.org/pdf/2607.21602",
+  "fulltext_version": "arxiv v1",
+  "fulltext_sha256": "367e76f89b0bfaa671abb747bfd1e95e45a6e0581a2591050d8da88826dadf6f",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "mixed",
+  "accelerator": "mixed",
+  "runtimes": "MLC-LLM (Orange Pi model); PyTorch/Hugging Face named as possible backends",
+  "doc_type": "method_eval",
+  "n_devices": 5,
+  "items": {
+    "I1": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: thread, core, -t, nthreads, num_threads, affinity, big cores"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence (only a random train/test split of requests found)"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over (Table 7 averages over request-level samples; no repetition count)"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C (temperature named only as a recorded telemetry feature, no value or control stated)"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, nvpmodel, MAXN, power saving, AC, performance mode"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, locked (frequency named only as a telemetry feature)"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Q4, INT4, INT8, GGUF, quant, bits per weight, bpw, GB, MB, model size (format q4f16_1 named, no size in bytes or bpw)"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, prefill, decode, output length, generated (token counts said to be recorded, values not stated)"
+    },
+    "I14": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Pixel, Tensor, Snapdragon, Cortex, RK3588, SoC, Jetson, RTX (device names given; SoC/CPU/GPU model not stated except 'RTX 3090-class')"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement, http"
+    }
+  },
+  "coder_notes": "Main latency data on Pixel 8/8 Pro; runtime and processor used on the Pixels not stated. Temperature and frequency are recorded as predictor telemetry features but no values or controls are stated, so I6 and I8 coded 0 (borderline)."
+}

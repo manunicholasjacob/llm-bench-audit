@@ -1,0 +1,97 @@
+{
+  "doc_id": "P_0268",
+  "stratum": "P",
+  "rank": 268,
+  "key": "W7128521036",
+  "title": "Vehicle-Scale LLMs: Integrating low-rank residuals and 4-bit quantization for in-vehicle AI",
+  "year": 2026,
+  "venue_or_source": "Array",
+  "fulltext_url": "https://anubhaparashar.github.io/files/4.%20Publication/2.%20journal/1/1-s2.0-S2590005626000329-main.pdf",
+  "fulltext_version": "author copy",
+  "fulltext_sha256": "44edb6b282cadd404826abf9567a23d4fd7ce994c2075f0f0c09f5be5fadcd13",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "embedded_gpu",
+  "accelerator": "gpu",
+  "runtimes": "TensorRT 8.0 (custom 4-bit matmul plugin), ONNX export from PyTorch",
+  "doc_type": "method_eval",
+  "n_devices": 1,
+  "items": {
+    "I1": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA: all reported latency and memory numbers run on the Jetson GPU through TensorRT; no CPU compute stage reported"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over ('averaged over 1000 tokens' is a token count; the 3 runs in Table 10 apply to accuracy metrics only)"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR (mean and std (Table 10) and 95% CIs (Fig. 2) apply to accuracy metrics, not to latency or memory)"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot (Table 3 gives average per-token latency only)"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, nvpmodel, MAXN, power saving, AC, performance mode (Jetson Xavier NX power mode (nvpmodel) not stated)"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, performance governor, locked (only the nominal CPU clock ('running at 1.4,GHz') is given, which does not count)"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet (memory split between AI and OS processes is stated, but no control or monitoring of background activity)"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": 1,
+      "evidence": "all linear projection weights in the main forward path are statically quantized to 4-bit integers (INT4)",
+      "location": "Sec. 3.7; weight storage in MB per method in Table 2 (e.g. 198 MB)"
+    },
+    "I12": {
+      "code": 1,
+      "evidence": "The software environment consists of Ubuntu 18.04, CUDA 10.2, and TensorRT 8.0.",
+      "location": "Sec. 4.1"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, prefill, decode, output length, generated (output length given as 'averaged over 1000 tokens' but input/prompt length behind the latency numbers not stated)"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "All experiments are conducted on a NVIDIA Jetson Xavier NX embedded module.",
+      "location": "Sec. 4.1"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement (Data availability statement reads 'No data was used for the research described in the article.')"
+    }
+  },
+  "coder_notes": "ScienceDirect OA PDF returned HTTP 403 (bot check); coded the publisher PDF hosted on the first author's site. I11 judged 1 on INT4 with per-row scales plus per-method weight storage in MB; some figure/table text is garbled in conversion."
+}

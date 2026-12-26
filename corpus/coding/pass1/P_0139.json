@@ -1,0 +1,21 @@
+{
+ "doc_id": "P_0139",
+ "stratum": "P",
+ "rank": 139,
+ "key": "W7220831962",
+ "title": "STEEL: Sparsity-Aware Fused Attention for Energy-Efficient Long-Sequence Inference on AMD’s XDNA™ NPU",
+ "year": 2026,
+ "venue_or_source": "IEEE International Conference on Omni-layer Intelligent Systems (COINS)",
+ "fulltext_url": "https://arxiv.org/pdf/2607.09385",
+ "fulltext_version": "arxiv v1",
+ "fulltext_sha256": "7ef275b10cee33cc066debb90233f1ff9f5816aeb8e949218cddbf7768de9fd3",
+ "eligible": false,
+ "exclusion_reason": "C2: only an attention operator (FlashAttention kernel with Llama3.1-1B or BERT dimensions) is measured; no inference number for a generative language model",
+ "device_class": "laptop_desktop",
+ "accelerator": "mixed",
+ "runtimes": "IRON/MLIR-AIE + XRT (NPU); PyTorch 2.1 ROCm 6.4 (CPU/GPU)",
+ "doc_type": "method_eval",
+ "n_devices": 2,
+ "items": {},
+ "coder_notes": "Uncertain C2 call: kernel-level latency and energy on AMD Ryzen AI 9 HX 370 (XDNA 2) and an XDNA 1 device; if kernel benchmarks with LLM dimensions are meant to count, this needs re-coding. Venue (IEEE COINS) version closed; arXiv v1 used."
+}

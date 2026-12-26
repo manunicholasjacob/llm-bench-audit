@@ -1,0 +1,97 @@
+{
+  "doc_id": "G_0040",
+  "stratum": "G",
+  "rank": 40,
+  "key": "https://github.com/ggml-org/llama.cpp/discussions/31486",
+  "title": "Distilled Qwen2-VL-2B for offline receipt extraction: mtmd on Android, GPU vs CPU numbers, and a thermal failure mode",
+  "year": 2026,
+  "venue_or_source": "llama.cpp discussions",
+  "fulltext_url": "https://github.com/ggml-org/llama.cpp/discussions/31486",
+  "fulltext_version": "web page",
+  "fulltext_sha256": "5a8d2089babff25b35ed3a1b451383de1e92fc655764eac9f9162809d3ddc7ea",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "phone_tablet",
+  "accelerator": "mixed",
+  "runtimes": "llama.cpp mtmd (OpenCL and CPU) in a React Native app",
+  "doc_type": "report",
+  "n_devices": 3,
+  "items": {
+    "I1": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: thread, core, -t, nthreads, num_threads, affinity, big cores"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over ('every run' and '8 straight runs' appear without a run count behind the timings)"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot"
+    },
+    "I6": {
+      "code": 1,
+      "evidence": "`dumpsys thermalservice` showed status SEVERE with GPU at 99.9 °C; battery temp looked fine and was a misleading proxy.",
+      "location": "Things I learned, item 2"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, nvpmodel, MAXN, power saving, AC, performance mode (battery temperature mentioned, not charging state or power mode)"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, performance governor, locked, turbo (DVFS mentioned only as a guess about mechanism)"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet"
+    },
+    "I10": {
+      "code": 1,
+      "evidence": "~19 s (31 s cold)",
+      "location": "On-device table, Nothing Phone (3) OpenCL row"
+    },
+    "I11": {
+      "code": 1,
+      "evidence": "exported to GGUF (Q4_K_M LLM + f16 mmproj, 2.3 GB total)",
+      "location": "What it is"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build, b followed by digits"
+    },
+    "I13": {
+      "code": 1,
+      "evidence": "prompt eval 674 s / 1351 tokens vs. generation 5.6 s / 53 tokens",
+      "location": "paragraph after the on-device table"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "Nothing Phone (3), SD 8s Gen 4",
+      "location": "On-device table"
+    },
+    "I15": {
+      "code": 1,
+      "evidence": "Code, eval harness, React Native app: https://github.com/iivek/LedgerLens",
+      "location": "What it is"
+    }
+  },
+  "coder_notes": "Model is a VLM (Qwen2-VL-2B) with a generative LM, so not vision-only. Coded on the opening post; the linked repo README says the on-device numbers are manual observations, so I15 rests on the linked app/eval code rather than a timing script."
+}

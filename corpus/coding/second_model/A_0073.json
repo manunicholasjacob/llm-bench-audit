@@ -1,0 +1,72 @@
+{
+ "doc_id": "A_0073",
+ "items": {
+  "I1": {
+   "code": 0,
+   "quotes": [],
+   "note": "No thread or core count."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": "Random train/test partition is not run order."
+  },
+  "I3": {
+   "code": 1,
+   "quotes": [
+    "Latency and throughput values are averaged over\nrequest-level samples."
+   ],
+   "note": "Table 7 gives request counts per row."
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": "MAE/RMSE are prediction errors."
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": "Temperature listed as recorded telemetry; no thermal state, value or cooling stated. Uncertain."
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": "Frequency listed as telemetry; no setting stated."
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I10": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I11": {
+   "code": 0,
+   "quotes": [],
+   "note": "Format q4f16_1 named (Table 7); no model size in bytes or bits per weight."
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": "Runtimes named without versions."
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": "Token counts recorded but values not reported."
+  }
+ }
+}

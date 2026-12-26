@@ -1,0 +1,97 @@
+{
+  "doc_id": "G_0008",
+  "stratum": "G",
+  "rank": 8,
+  "key": "https://developer.arm.com/ai/models/hugging-face/Arm/qwen3-5-2b-q4-k-m-ggml-llama-cpp-vivo-x300/qwen3.5-2b-q4_k_m-gguf",
+  "title": "Qwen3.5 2B Q4_K_M (model card)",
+  "year": 2026,
+  "venue_or_source": "Arm model card",
+  "fulltext_url": "https://developer.arm.com/ai/models/hugging-face/Arm/qwen3-5-2b-q4-k-m-ggml-llama-cpp-vivo-x300/qwen3.5-2b-q4_k_m-gguf",
+  "fulltext_version": "web page (browser-rendered text; direct fetch 403)",
+  "fulltext_sha256": "9e395d350dc223372a6bfbc0f9a362557e6ec3ee6cb0df3ec5c866b45c874bd8",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "phone_tablet",
+  "accelerator": "cpu",
+  "runtimes": "llama.cpp (CPU, ggml)",
+  "doc_type": "report",
+  "n_devices": 1,
+  "items": {
+    "I1": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: thread, core, -t, nthreads, num_threads, affinity, big cores (only \"vivo X300 (arm64, 8-core)\" / CPU Core Count 8, a device spec, not threads used)"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 1,
+      "evidence": "Runs / Warmup 20/5",
+      "location": "Configuration panel"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot (only \"End to end latency p50\")"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, nvpmodel, MAXN, power saving, AC, performance mode"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, performance governor, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet"
+    },
+    "I10": {
+      "code": 1,
+      "evidence": "Warmup runs 5",
+      "location": "Comparability table"
+    },
+    "I11": {
+      "code": 1,
+      "evidence": "TEXT GENERATION Q4_K_M QUANTIZED MOBILE CPU 1,274.4 MB",
+      "location": "Model details panel"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build, b followed by digits (runtime named \"llama.cpp\" without version)"
+    },
+    "I13": {
+      "code": 1,
+      "evidence": "Prompt length 128 Generation length 128",
+      "location": "Configuration panel"
+    },
+    "I14": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: device names, SoC, Snapdragon, Dimensity, Apple M, Cortex, Jetson, RTX (device vivo X300 named; SoC/CPU model not named, only arm64 8-core)"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement (links to model weights and a chat code example only)"
+    }
+  },
+  "coder_notes": "No date on the page; year from the linked Hugging Face repo createdAt 2026-09-02 (within window). Page text extracted in a browser because scripted fetch returned 403."
+}

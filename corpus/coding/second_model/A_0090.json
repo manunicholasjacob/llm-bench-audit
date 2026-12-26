@@ -1,0 +1,15 @@
+{"doc_id":"A_0090","items":{
+"I1":{"code":0,"quotes":[],"note":"Table 1 gives 6 cores / 12 threads of the CPU; threads used by the engine not stated."},
+"I2":{"code":0,"quotes":[],"note":"Question order fixed; models run sequentially."},
+"I3":{"code":1,"quotes":["Each model was run once per question; no repeated sampling"],"note":"Sec. 3.8; 60 questions per model."},
+"I4":{"code":0,"quotes":[],"note":"Confidence intervals are for compliance proportions, not performance numbers."},
+"I5":{"code":0,"quotes":[],"note":""},
+"I6":{"code":0,"quotes":[],"note":""},
+"I7":{"code":0,"quotes":[],"note":"Laptop; no power state or plan."},
+"I8":{"code":1,"quotes":["Intel Core i7-9750H @ 2.60 GHz (6 cores / 12 threads)","32 GB DDR4 @ 2667 MHz"],"note":"Table 1; nominal clock specifications."},
+"I9":{"code":0,"quotes":[],"note":""},
+"I10":{"code":0,"quotes":[],"note":""},
+"I11":{"code":1,"quotes":["Qwen 2.5 Coder 7B 7.6B Q4_K_M 32,768 4.7","Model Parameters Quantisation Context (tokens) Size (GB)"],"note":"Table 2."},
+"I12":{"code":0,"quotes":[],"note":"Ollama named without version."},
+"I13":{"code":0,"quotes":[],"note":"Approximate prompt length given (Sec. 5.1); output length not stated."}
+}}

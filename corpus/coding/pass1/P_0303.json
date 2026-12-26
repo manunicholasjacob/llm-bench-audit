@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0303",
+  "stratum": "P",
+  "rank": 303,
+  "key": "W4400728225",
+  "title": "Generative Inference of Large Language Models in Edge Computing: An Energy Efficient Approach",
+  "year": 2024,
+  "venue_or_source": "International Wireless Communications and Mobile Computing Conference (IWCMC)",
+  "fulltext_url": "",
+  "fulltext_version": "",
+  "fulltext_sha256": "",
+  "eligible": false,
+  "exclusion_reason": "C5: no free full text found (searched DOI landing page, OpenAlex and Semantic Scholar OA fields, arXiv API by title and abstract terms, web search for author copy)",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "IEEE IWCMC 2024; OpenAlex and Semantic Scholar both report closed access; no arXiv or author copy found."
+}

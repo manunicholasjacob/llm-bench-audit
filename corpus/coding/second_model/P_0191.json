@@ -1,0 +1,70 @@
+{
+ "doc_id": "P_0191",
+ "items": {
+  "I1": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA rule: edge-class (Jetson AGX Orin) inference; no CPU compute stage reported."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I3": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": "'statistical significance' of prompt length mentioned in text; no dispersion statistic described."
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "Delays vs prompt length (Fig. 5); no percentile or distribution plot described."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": "Jetson power mode not stated."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I10": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I11": {
+   "code": 0,
+   "quotes": [],
+   "note": "4-bit quantization stated; no exact scheme or model size."
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": "Prompt lengths varied (Fig. 5); output length not stated."
+  }
+ }
+}

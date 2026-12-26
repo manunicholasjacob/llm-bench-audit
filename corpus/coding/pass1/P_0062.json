@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0062",
+  "stratum": "P",
+  "rank": 62,
+  "key": "W7222921037",
+  "title": "MESO: Memory-Efficient Speculative Offloading for Large Language Model Inference",
+  "year": 2026,
+  "venue_or_source": "International Joint Conference on Neural Networks (IJCNN)",
+  "fulltext_url": "",
+  "fulltext_version": "",
+  "fulltext_sha256": "",
+  "eligible": false,
+  "exclusion_reason": "C5: no free full text found (searched DOI landing page, Semantic Scholar and OpenAlex OA status: closed, arXiv API by title and abstract keywords, web search for author copy)",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "IEEE IJCNN 2026 paper; arXiv search only returns SpecOffload (a different, cited prior work)."
+}

@@ -1,0 +1,21 @@
+{
+  "doc_id": "A_0106",
+  "stratum": "A",
+  "rank": 106,
+  "key": "W7166645750",
+  "title": "DuoMem: Towards Capable On-Device Memory Agents via Dual-Space Distillation",
+  "year": 2026,
+  "venue_or_source": "arXiv",
+  "fulltext_url": "https://arxiv.org/pdf/2606.29961",
+  "fulltext_version": "arxiv v1",
+  "fulltext_sha256": "718a4f34cd2c3ac92622bb732ef0e3236656e6d2db669cb62c4e6455b3cfc4c4",
+  "eligible": false,
+  "exclusion_reason": "C3/EXCL: only datacenter GPUs; all timings measured on 2×A100 (80GB) server GPUs, no edge-device run",
+  "device_class": "",
+  "accelerator": "gpu",
+  "runtimes": "not specified",
+  "doc_type": "method_eval",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "Limitations state: 'our efficiency analysis reports wall-clock times on 2×A100 (80GB) server GPUs, which we ran all our experiments with'; on-device deployment is motivation only."
+}

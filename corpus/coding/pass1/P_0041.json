@@ -1,0 +1,97 @@
+{
+  "doc_id": "P_0041",
+  "stratum": "P",
+  "rank": 41,
+  "key": "W7164149133",
+  "title": "TileFuse: Fused Mixed-Precision Kernels for Quantized LLM Inference on AMD XDNA2 NPUs",
+  "year": 2026,
+  "venue_or_source": "IEEE International Symposium on Field-Programmable Custom Computing Machines (FCCM)",
+  "fulltext_url": "https://arxiv.org/pdf/2606.11357",
+  "fulltext_version": "arxiv v2",
+  "fulltext_sha256": "3c9bedd4e4f1d7f7c8e4df32214f15fca3d2f5d5cbf631b9e87ae94594d31880",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "laptop_desktop",
+  "accelerator": "mixed",
+  "runtimes": "custom C++/libtorch framework with MLIR-AIE (IRON) NPU kernels; llama.cpp HIP iGPU baseline",
+  "doc_type": "method_eval",
+  "n_devices": 2,
+  "items": {
+    "I1": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: thread, core, -t, nthreads, num_threads, affinity, big cores (CPU llama.cpp GEMM/GEMV numbers in Fig. 5 and Table 1 have no thread count)"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, +/-, error bar, confidence, interval, variance, IQR"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot (prefill latency reported as single values)"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl (thermal mentioned only as a possible explanation, Sec. 6.3)"
+    },
+    "I7": {
+      "code": 1,
+      "evidence": "We measure platform current during LLM inference using a lab bench power supply",
+      "location": "Sec. 5.3 Power Measurements"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, other processes, quiet"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard (cache appears only as KV cache)"
+    },
+    "I11": {
+      "code": 1,
+      "evidence": "Q4_K stores weights at 4 bits per value using the K-quant layout with additional shared scale/offset metadata, while Q8_0 stores weights at 8 bits per value",
+      "location": "Sec. 5.1, footnote 3"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build (llama.cpp named only as of January 2026 after a recent update; no version or commit)"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, output length, generated (prompt lengths 256-8192 stated; generated length behind Fig. 8 throughput not stated)"
+    },
+    "I14": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: device names, Ryzen, laptop (processors Ryzen AI 7 350 and Ryzen AI 9 HX 370 named; laptop make/model not stated)"
+    },
+    "I15": {
+      "code": 1,
+      "evidence": "Source code: https://github.com/glassescrab/mlir-aie/tree/feature/update-mix-mmint4-verification",
+      "location": "Footnote 1, title page"
+    }
+  },
+  "coder_notes": "Venue version (FCCM, IEEE) is closed, so arXiv v2 (1 Jul 2026) was coded. I7 is borderline: it rests on the statement that platform current was measured with a lab bench power supply (external power for battery-capable laptops). I14 coded 0 because only the processors are named, not the laptop models. I11 rests on nominal bits per value stated for the llama.cpp Q4_K/Q8_0 baseline formats."
+}

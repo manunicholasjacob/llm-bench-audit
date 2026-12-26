@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0085",
+  "stratum": "P",
+  "rank": 85,
+  "key": "W7160703365",
+  "title": "RVLLM-Bench: A Comprehensive Benchmark for Large Language Model Inference with RISC-V Vector Extension",
+  "year": 2026,
+  "venue_or_source": "Lecture notes in computer science",
+  "fulltext_url": "",
+  "fulltext_version": "",
+  "fulltext_sha256": "",
+  "eligible": false,
+  "exclusion_reason": "C5: no free full text found (searched venue DOI landing, Semantic Scholar openAccessPdf=closed, OpenAlex oa_status=closed, arXiv title and author queries, web search)",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "Venue version paywalled; no arXiv or author copy found on 24 Dec 2026."
+}

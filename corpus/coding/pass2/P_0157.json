@@ -1,0 +1,97 @@
+{
+  "doc_id": "P_0157",
+  "stratum": "P",
+  "rank": 157,
+  "key": "W7206176683",
+  "title": "mzCache: On-Device LLM Memory Management under Multitasking",
+  "year": 2026,
+  "venue_or_source": "ACM Annual International Conference on Mobile Computing and Networking (MobiCom)",
+  "fulltext_url": "https://arxiv.org/abs/2609.01338v1",
+  "fulltext_version": "arxiv v1",
+  "fulltext_sha256": "a6237ddfbe25e88e1c088fde009d6a2a81b58f24f586bae13ebb7571b6956797",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "phone_tablet",
+  "accelerator": "mixed",
+  "runtimes": "llama.cpp (OpenCL backend, modified)",
+  "doc_type": "method_eval",
+  "n_devices": 2,
+  "items": {
+    "I1": {
+      "code": 1,
+      "evidence": "On OnePlus 12 [40], we distribute work- loads across the six higher-performance cores, excluding the two little cores.",
+      "location": "Sec. 6.1 Devices"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence; 'random-out' is an eviction policy, not run order"
+    },
+    "I3": {
+      "code": 1,
+      "evidence": "LRU-based eviction, and random-out, averaged over 10 runs.",
+      "location": "Sec. 6.3, Impact of eviction ordering"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR; only qualitative 'large variance' for OS Paging, no statistic"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C; thermal throttling mentioned only as a hypothetical limitation in Sec. 7"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, nvpmodel, MAXN, power saving, AC, performance mode; battery current/voltage used for power, charging state not stated"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, performance governor, locked; CPU frequency mentioned only as future work in Sec. 7"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet; memory pressure is the controlled variable (dummy process), no isolation of other activity stated"
+    },
+    "I10": {
+      "code": 1,
+      "evidence": "Remaining in memory denotes the percentage of weights and KV cache that stays resident in memory after eviction.",
+      "location": "Sec. 6.2"
+    },
+    "I11": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA: model weights are not stated as quantized (sizes imply FP16); 8-bit quantization applies to KV-cache compression only"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build, b followed by digits; llama.cpp named without version or commit"
+    },
+    "I13": {
+      "code": 1,
+      "evidence": "We fix the input sequence length to 8 tokens to model a short follow-up query against the accumulated context.",
+      "location": "Sec. 6.1 Number of tokens (context 8k/16k/32k; metric is TTFT, defined as time to the first output token)"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "OnePlus 12       2�Cortex-A520      Adreno 750",
+      "location": "Table 3 (Galaxy S25+: Oryon CPUs, Adreno 830)"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement"
+    }
+  },
+  "coder_notes": "I13 coded 1: input 8 tokens and context lengths stated; output length is one token by the TTFT definition rather than a separately stated number; borderline. I11 NA because only the KV cache is quantized; a coder treating KV quantization as model quantization would code 0 (no bits/bytes per format for weights). sha256 follows fetch_fulltext.py (LF text); raw CRLF file bytes hash to c26a5bc452d11b0e5fd5a93d425455d6a9499608b1572ce1845520b0d49f8707. fulltext_url inferred from the saved text (DOI or arXiv stamp); evidence pieces joined across two-column line breaks."
+}

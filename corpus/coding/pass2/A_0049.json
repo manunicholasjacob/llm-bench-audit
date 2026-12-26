@@ -1,0 +1,97 @@
+{
+  "doc_id": "A_0049",
+  "stratum": "A",
+  "rank": 49,
+  "key": "W7161697739",
+  "title": "Lever: Speculative LLM Inference on Smartphones",
+  "year": 2026,
+  "venue_or_source": "arXiv",
+  "fulltext_url": "https://arxiv.org/abs/2605.16786",
+  "fulltext_version": "arxiv v1",
+  "fulltext_sha256": "2fe06a648f82e5b9dc67cb47ff8c0e8786557f7efd39eb94a0b3dc8261dfdd36",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "phone_tablet",
+  "accelerator": "mixed",
+  "runtimes": "authors' system (CPU-NPU); runtime not named",
+  "doc_type": "method_eval",
+  "n_devices": 4,
+  "items": {
+    "I1": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: thread, core, -t, nthreads, num_threads, affinity, big cores"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, nvpmodel, MAXN, power saving, AC, performance mode"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, performance governor, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet"
+    },
+    "I10": {
+      "code": 1,
+      "evidence": "A budget of % means that the first % of target layers remain resident, while the rest are streamed from flash during each verification step.",
+      "location": "Sec. 5.4 Sensitivity Analysis, DRAM budget (Table 6)"
+    },
+    "I11": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Q4, INT4, INT8, GGUF, quant, bits per weight, bpw, GB, MB, model size"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build, b followed by digits"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, prefill, decode, output length, generated"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "OnePlus 12  Snapdragon 8 Gen 3 UFS 4.0",
+      "location": "Table 3 Hardware Configuration"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement"
+    }
+  },
+  "coder_notes": "n_devices 4 = three phones (OnePlus 12, Honor 500 Pro, Honor Magic V5) plus an RTX 3090 used only in the Fig. 4 motivation measurement. I3 0: '50 samples' per dataset are distinct prompts, not stated repetitions. I10 coded 1 on the stated DRAM residency of target-model layers (model preload state); no warm-up or page-cache statement. I11 0: Q4_0 stated but no model size in bytes or bits per weight. I13 0: max output 128 tokens stated, input length not stated. Latencies reported in Table 1 and Figs. 4, 13, 14, so I5 is applicable. Coded from saved corpus/fulltext/A_0049.txt."
+}

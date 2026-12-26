@@ -1,0 +1,74 @@
+{
+ "doc_id": "A_0097",
+ "items": {
+  "I1": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA rule: eligible Jetson AGX Orin runs report no CPU compute stage."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I3": {
+   "code": 1,
+   "quotes": [
+    "rails sampled every 0.1 s, and is averaged over the ten sam-"
+   ],
+   "note": "Appendix B.2, On-device evaluation; counts samples, not repeats of the same run."
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I7": {
+   "code": 1,
+   "quotes": [
+    "We additionally evaluate on Jet- Async w/o PA\nson AGX Orin in 50 W mode"
+   ],
+   "note": "On-device evaluation; column text interleaved."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I10": {
+   "code": 0,
+   "quotes": [],
+   "note": "KV-cache reuse is part of the method, not a stated warm or cold state."
+  },
+  "I11": {
+   "code": 0,
+   "quotes": [],
+   "note": "INT4 AWQ named; no model size in bytes or separate bits per weight."
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": "TensorRT-Edge-LLM without version; the vLLM version belongs to the RTX 4090 runs (R1)."
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": "Only cumulative token costs."
+  }
+ }
+}

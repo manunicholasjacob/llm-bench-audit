@@ -1,0 +1,97 @@
+{
+  "doc_id": "P_0060",
+  "stratum": "P",
+  "rank": 60,
+  "key": "W4409356606",
+  "title": "Imp: Highly Capable Large Multimodal Models for Mobile Devices",
+  "year": 2025,
+  "venue_or_source": "IEEE Transactions on Multimedia",
+  "fulltext_url": "https://arxiv.org/abs/2405.12107v2",
+  "fulltext_version": "arxiv v2",
+  "fulltext_sha256": "e5a4fdc3501738d921587fc38761bf56b7f477cbe4b29dfcd54b1dfa3b352e44",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "phone_tablet",
+  "accelerator": "cpu",
+  "runtimes": "llama.cpp (latency); MLC LLM (ImpChat-Mobile app)",
+  "doc_type": "method_eval",
+  "n_devices": 3,
+  "items": {
+    "I1": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: thread, core, -t, nthreads, num_threads, affinity, big cores"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, power saving, AC, performance mode"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet"
+    },
+    "I10": {
+      "code": 1,
+      "evidence": "Note that the model loading time is not counted in the total time.",
+      "location": "Sec. 5.2"
+    },
+    "I11": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Q4, INT4, INT8, GGUF, quant, bits per weight, bpw, GB, MB, model size (16/8/4-bit and Size (GB) given, but no exact llama.cpp format)"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build (llama.cpp linked without version or commit)"
+    },
+    "I13": {
+      "code": 1,
+      "evidence": "all models are fed with the same text prompt (41 tokens) and generate the response with the same length (stops at the 64th token)",
+      "location": "Sec. 5.2"
+    },
+    "I14": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Snapdragon, device names, SoC (two mobile phones named only by chip: Snapdragon 8Gen3 and Snapdragon 888)"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement (model code/weights repo github.com/MILVLG/imp linked, not stated to contain the latency scripts or data; llama.cpp and MLC are general frameworks)"
+    }
+  },
+  "coder_notes": "Coded from arXiv v2 (May 2024); venue version (IEEE TMM 2025) not used and may differ. Borderline: I10 coded 1 because load time is stated as excluded (model preloaded); I11 coded 0 because only bit width (not an exact llama.cpp format) is given although sizes in GB are; I15 coded 0 because the linked repo is described as model code and weights, not measurement scripts."
+}

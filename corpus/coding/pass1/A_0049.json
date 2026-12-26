@@ -1,0 +1,97 @@
+{
+  "doc_id": "A_0049",
+  "stratum": "A",
+  "rank": 49,
+  "key": "W7161697739",
+  "title": "Lever: Speculative LLM Inference on Smartphones",
+  "year": 2026,
+  "venue_or_source": "arXiv",
+  "fulltext_url": "https://arxiv.org/pdf/2605.16786",
+  "fulltext_version": "arxiv v1",
+  "fulltext_sha256": "2fe06a648f82e5b9dc67cb47ff8c0e8786557f7efd39eb94a0b3dc8261dfdd36",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "phone_tablet",
+  "accelerator": "mixed",
+  "runtimes": "custom system (no framework named); CPU and NPU",
+  "doc_type": "method_eval",
+  "n_devices": 3,
+  "items": {
+    "I1": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: thread, core, -t, nthreads, num_threads, affinity, big cores (CPU executes draft nodes and output projection)"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence (\"randomly select 50 samples\" concerns prompt selection, not run order)"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over (50 samples per dataset, no repeated-run count)"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot (verification and draft latencies reported as single values)"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C (thermal headroom mentioned only as motivation)"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, power saving, performance mode"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps"
+    },
+    "I10": {
+      "code": 1,
+      "evidence": "Unless otherwise specified, target-model [...] weights are stored in flash and streamed layer by layer during decoding.",
+      "location": "Sec. 5.1 (Table 6 varies DRAM-resident fraction)"
+    },
+    "I11": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Q4, INT4, INT8, GGUF, quant, bits per weight, bpw, GB, MB, model size (Q4_0 stated, no model size in bytes)"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build (no inference framework named)"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, prefill, decode, output length, generated (maximum output 128 tokens stated; prompt length not stated)"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "Device SoC Flash Storage OnePlus 12 Snapdragon 8 Gen 3 UFS 4.0",
+      "location": "Table 3"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement"
+    }
+  },
+  "coder_notes": "I10 coded 1 on the stated model residency (weights streamed from flash, DRAM-resident fraction varied in Table 6); no warm-up or OS page-cache statement, so this is a borderline call. Decode-only throughput; prefill excluded."
+}

@@ -1,0 +1,75 @@
+{
+ "doc_id": "P_0154",
+ "items": {
+  "I1": {
+   "code": 0,
+   "quotes": [],
+   "note": "Quad-core CPU named as hardware; threads or cores used not stated."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I3": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": "Dispersion and tests concern ET values, not performance."
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "Latency of 1-2 s reported; no percentile or distribution."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I7": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA rule: Raspberry Pi, no battery or selectable power mode discussed."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I10": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I11": {
+   "code": 1,
+   "quotes": [
+    "quantization level (Q8_0)",
+    "granite3.1moe1b (1.4GB)"
+   ],
+   "note": "Results and Software tools; text elsewhere says 4-bit, Q8_0 shown for one model."
+  },
+  "I12": {
+   "code": 1,
+   "quotes": [
+    "inference engine (v0.9.0)"
+   ],
+   "note": "Software tools; Ollama."
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  }
+ }
+}

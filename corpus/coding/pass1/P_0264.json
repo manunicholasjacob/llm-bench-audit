@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0264",
+  "stratum": "P",
+  "rank": 264,
+  "key": "W7171358217",
+  "title": "WISP: Waste- and Interference-Suppressed Distributed Speculative LLM Serving at the Edge via Dynamic Drafting and SLO-Aware Batching",
+  "year": 2026,
+  "venue_or_source": "ACM SIGMETRICS Performance Evaluation Review",
+  "fulltext_url": "https://arxiv.org/pdf/2601.11652",
+  "fulltext_version": "arxiv v2",
+  "fulltext_sha256": "3bd69813213990f3ce2c76859d1f564b441ed64f76f92adf6b2c709b3f512af5",
+  "eligible": false,
+  "exclusion_reason": "C3: LLM performance numbers measured only on an NVIDIA A100 server GPU; edge drafting devices are emulated by a workload simulator",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "ACM PER PDF returned HTTP 403 (bot check); coded arXiv v2, which carries the POMACS Vol. 10 No. 2 Article 55 header. The only edge-device measurements (Raspberry Pi 5/4B, Table 11) are latencies of XGBoost/LightGBM/RandomForest/MLP acceptance predictors, not a generative LM."
+}

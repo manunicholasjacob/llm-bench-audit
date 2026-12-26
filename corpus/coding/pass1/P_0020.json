@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0020",
+  "stratum": "P",
+  "rank": 20,
+  "key": "W7213032849",
+  "title": "Green Conversational AI at the Edge: Energy-Aware Optimization and Adaptive Quantization for Sustainable LLM Inference",
+  "year": 2026,
+  "venue_or_source": "Lecture notes in networks and systems",
+  "fulltext_url": "",
+  "fulltext_version": "",
+  "fulltext_sha256": "",
+  "eligible": false,
+  "exclusion_reason": "C5: no free full text found (searched venue/DOI landing page, OpenAlex and Semantic Scholar OA fields, arXiv API by title, web search for author copy)",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "Springer LNNS chapter, closed; Semantic Scholar has no record by DOI; no arXiv or author copy found."
+}

@@ -1,0 +1,97 @@
+{
+  "doc_id": "P_0356",
+  "stratum": "P",
+  "rank": 356,
+  "key": "W7171436938",
+  "title": "Real-Time Anomaly Detection on Edge Devices via VLM Prompt Optimization",
+  "year": 2026,
+  "venue_or_source": "Electronics",
+  "fulltext_url": "https://www.mdpi.com/2079-9292/15/15/3305/pdf?version=1785140471",
+  "fulltext_version": "venue",
+  "fulltext_sha256": "6b31a17c3a58ed5b46cd43b11cd32106ed11d688cd8d5eda7dc5e46dc0c63236",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "embedded_gpu",
+  "accelerator": "gpu",
+  "runtimes": "TensorRT-LLM v0.10 C++ runtime (INT4 AWQ); PyTorch 2.2 FP16 baseline",
+  "doc_type": "method_eval",
+  "n_devices": 1,
+  "items": {
+    "I1": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA rule I1: reported latencies come from TensorRT-LLM (GPU engine) on the Jetson Orin NX and a PyTorch baseline; no CPU compute stage reported"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 1,
+      "evidence": "Measured end-to-end under W1 + verbalized (mean over five 290-video streaming passes, 12 h each):",
+      "location": "Sec. 4.4.3"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot"
+    },
+    "I6": {
+      "code": 1,
+      "evidence": "12 h per pass, confirming sustained operation without thermal throttling.",
+      "location": "Sec. 5.1"
+    },
+    "I7": {
+      "code": 1,
+      "evidence": "Power mode MAXN_25W (25 W used)",
+      "location": "Appendix C, Table A3"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, performance governor, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": 1,
+      "evidence": "The on-disk weight size shrank from 4.5 GB (FP16) to 1.2 GB",
+      "location": "Sec. 4.4.1 (scheme: 'quantized to INT4 with group size 128' AWQ)"
+    },
+    "I12": {
+      "code": 1,
+      "evidence": "TensorRT-LLM v0.10 (C++ runtime)",
+      "location": "Appendix C, Table A3"
+    },
+    "I13": {
+      "code": 1,
+      "evidence": "forbids any output beyond a single classification token (Table 2)",
+      "location": "Sec. 4.2.2; full prompt text in Table 2, single 320x240 frame input (W1, Table A3)"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "Device NVIDIA Jetson Orin NX (16 GB)",
+      "location": "Appendix C, Table A3"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement"
+    }
+  },
+  "coder_notes": "MDPI open-access venue PDF coded; VLM (Qwen3-VL-2B) with a generative LM backbone, eligible by the VLM precedent. Standard deviations reported are for AUC only, so I4 is 0. I13 coded 1 on the fully quoted prompt plus single-token output, though input length is not given as a token count (borderline, follows the quoted-prompt precedent). I1 NA rests on TensorRT-LLM being a GPU engine; the PyTorch baseline's compute unit is not stated."
+}

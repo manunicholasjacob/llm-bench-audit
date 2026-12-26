@@ -1,0 +1,21 @@
+{
+  "doc_id": "G_0038",
+  "stratum": "G",
+  "rank": 38,
+  "key": "https://github.com/ggml-org/llama.cpp/discussions/34180",
+  "title": "RX 7900 XTX benchmarking: Qwen4 Q4/Q6/Q8, ROCm vs Vulkan, KV cache and real-document workloads up to 1M context",
+  "year": 2026,
+  "venue_or_source": "llama.cpp discussions",
+  "fulltext_url": "https://github.com/ggml-org/llama.cpp/discussions/34180",
+  "fulltext_version": "web page",
+  "fulltext_sha256": "6e79c81c72e7c5111c69535764c201e509691a7ac1dbc93c8eefa9e81718c2c7",
+  "eligible": false,
+  "exclusion_reason": "C3: only an AMD Radeon RX 7900 XTX 24 GB GPU (exceeds the 16 GB consumer GPU cap); single workstation",
+  "device_class": "laptop_desktop",
+  "accelerator": "gpu",
+  "runtimes": "llama.cpp (Vulkan, ROCm), Ollama",
+  "doc_type": "report",
+  "n_devices": 1,
+  "items": {},
+  "coder_notes": "Hardware block lists RX 7900 XTX 24 GB VRAM with Ryzen 9 7900X and 64 GB DDR5; all reported runs use the GPU."
+}

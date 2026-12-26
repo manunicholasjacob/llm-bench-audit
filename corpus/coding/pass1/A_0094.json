@@ -1,0 +1,21 @@
+{
+  "doc_id": "A_0094",
+  "stratum": "A",
+  "rank": 94,
+  "key": "W7117766421",
+  "title": "Viability and Performance of a Private LLM Server for SMBs: A Benchmark Analysis of Qwen3-30B on Consumer-Grade Hardware",
+  "year": 2025,
+  "venue_or_source": "arXiv",
+  "fulltext_url": "https://arxiv.org/pdf/2512.23029",
+  "fulltext_version": "arxiv v1",
+  "fulltext_sha256": "14de934557bda8ef04ff5e1a3ea76591ba98c388ce40ff264e674655865439be",
+  "eligible": false,
+  "exclusion_reason": "C3: only an NVIDIA RTX 5090 (32 GB) desktop GPU, above the 16 GB consumer-GPU limit",
+  "device_class": "laptop_desktop",
+  "accelerator": "gpu",
+  "runtimes": "llama.cpp (commit 29c8fbe)",
+  "doc_type": "benchmark_study",
+  "n_devices": 1,
+  "items": {},
+  "coder_notes": "Single device: desktop with RTX 5090 32 GB and Core i3-12100F; all LLM serving runs on the GPU, so the 16 GB cap in C3 is decisive."
+}

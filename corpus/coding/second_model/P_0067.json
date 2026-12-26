@@ -1,0 +1,81 @@
+{
+ "doc_id": "P_0067",
+ "items": {
+  "I1": {
+   "code": 0,
+   "quotes": [],
+   "note": "No thread or core count stated; CPU does prediction and I/O."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": "No order statement."
+  },
+  "I3": {
+   "code": 0,
+   "quotes": [],
+   "note": "20 samples per configuration refer to offline controller profiling, not reported performance."
+  },
+  "I4": {
+   "code": 1,
+   "quotes": [
+    "DNN 1.41 � 0.03 ms 1.18 � 0.03 ms 1.49 � 0.04 ms"
+   ],
+   "note": "Table 6 predictor latency; the ± sign is garbled in text extraction."
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "No latency percentile or latency distribution plot."
+  },
+  "I6": {
+   "code": 1,
+   "quotes": [
+    "None of the evaluated systems experiences ther-"
+   ],
+   "note": "Section 4.3.8, Table 7."
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": "No Jetson power mode or phone battery state stated."
+  },
+  "I8": {
+   "code": 1,
+   "quotes": [
+    "GPU frequencies at 2201 MHz and 713 MHz, respectively, for"
+   ],
+   "note": "Section 4.3.8."
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": "No control of other activity stated."
+  },
+  "I10": {
+   "code": 1,
+   "quotes": [
+    "by the initial dense weight loading and the corresponding"
+   ],
+   "note": "Section 4.3.7; uncertain: read as saying load is part of reported latency."
+  },
+  "I11": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA: no quantized generative model is stated as measured."
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": "No framework version or commit."
+  },
+  "I13": {
+   "code": 1,
+   "quotes": [
+    "Impact of various input prefill lengths on\ntotal inference latency",
+    "fixed output of 256 tokens."
+   ],
+   "note": "Figure 13; input lengths 64, 128, 256."
+  }
+ }
+}

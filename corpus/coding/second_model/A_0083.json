@@ -1,0 +1,82 @@
+{
+ "doc_id": "A_0083",
+ "items": {
+  "I1": {
+   "code": 1,
+   "quotes": [
+    "AMD RyzenTM AI 9 HX 370 use two work-dispatch threads, while"
+   ],
+   "note": "Sec. 5.2.1; CPU work-dispatch threads"
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I3": {
+   "code": 1,
+   "quotes": [
+    "Each point is averaged over 1024 GEMM runs, with error"
+   ],
+   "note": "Sec. 6.1; applies to GEMM microbenchmarks; uncertain whether these count as model inference"
+  },
+  "I4": {
+   "code": 1,
+   "quotes": [
+    "bars indicating variation across those repeated runs."
+   ],
+   "note": "Sec. 6.1; GEMM microbenchmarks only"
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "No percentile or distribution plot"
+  },
+  "I6": {
+   "code": 1,
+   "quotes": [
+    "can move between a transient turbo/high-power state and a",
+    "sustained TDP-limited state."
+   ],
+   "note": "Sec. 6.1; sustained-run thermal/power behaviour"
+  },
+  "I7": {
+   "code": 1,
+   "quotes": [
+    "We validate this experimentally by measuring current using a",
+    " lab bench power supply [60] at a sampling rate of 10 Hz."
+   ],
+   "note": "Sec. 6.3; power source for current measurement; uncertain; no power mode stated"
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": "DVFS discussed; no clock or governor setting stated"
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I10": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I11": {
+   "code": 0,
+   "quotes": [],
+   "note": "AWQ W4A16 and Q4_K_S named; model size in bytes not stated"
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": "llama.cpp 'commits from March 2026' gives no specific version or commit; uncertain"
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": "Prompt lengths stated; decode output length not stated"
+  }
+ }
+}

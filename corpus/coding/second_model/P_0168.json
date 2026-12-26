@@ -1,0 +1,15 @@
+{"doc_id":"P_0168","items":{
+"I1":{"code":0,"quotes":[],"note":"Quad-core processor described; threads or cores used not stated."},
+"I2":{"code":0,"quotes":[],"note":""},
+"I3":{"code":1,"quotes":["three trials conducted per level, resulting in nine observations per model configuration."],"note":"Sec. 2.3."},
+"I4":{"code":0,"quotes":[],"note":"Averages only."},
+"I5":{"code":0,"quotes":[],"note":"Average latency only."},
+"I6":{"code":1,"quotes":["setup included a 512 GB NVMe SSD and active cooling"],"note":"Sec. 2.2; peak temperature also reported."},
+"I7":{"code":"NA","quotes":[],"note":"NA rule I7: Raspberry Pi 5, no battery or power mode discussed."},
+"I8":{"code":1,"quotes":["Arm Cortex-A76 processor operating at 2.4 GHz."],"note":"Sec. 2.2; reads as processor specification, uncertain."},
+"I9":{"code":0,"quotes":[],"note":""},
+"I10":{"code":0,"quotes":[],"note":""},
+"I11":{"code":0,"quotes":[],"note":"Only Q3/Q4 levels; no exact scheme, size or bits per weight."},
+"I12":{"code":0,"quotes":[],"note":"llama.cpp named without version."},
+"I13":{"code":0,"quotes":[],"note":"Prompt categories with illustrative prompts; no token lengths."}
+}}

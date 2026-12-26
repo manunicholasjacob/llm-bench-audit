@@ -1,0 +1,97 @@
+{
+  "doc_id": "P_0186",
+  "stratum": "P",
+  "rank": 186,
+  "key": "W7160530215",
+  "title": "EdgeDistill: A Knowledge Distillation Approach for Deploying Large Language Models on Resource-Constrained Edge Devices in Industrial IoT",
+  "year": 2026,
+  "venue_or_source": "Ingegneria Sismica",
+  "fulltext_url": "https://ingegneriasismica.com/articles/2026/IS-E079.pdf",
+  "fulltext_version": "venue",
+  "fulltext_sha256": "77cb246958895238814d629738280c392dc212cfea774857588e840a2f82b241",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "mixed",
+  "accelerator": "mixed",
+  "runtimes": "PyTorch 2.1.0 + CUDA 12.1 (as listed for training and evaluation)",
+  "doc_type": "method_eval",
+  "n_devices": 3,
+  "items": {
+    "I1": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: thread, core, -t, nthreads, num_threads, affinity, big cores (Raspberry Pi 4 CPU latency reported without thread count)"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over (latency is an average per test sample; number of samples or repeated runs not stated)"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR (variance mentioned only for training loss)"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot (average latency only)"
+    },
+    "I6": {
+      "code": 1,
+      "evidence": "measured after 100 warm-up iterations to stabilize thermal conditions.",
+      "location": "Sec. 3.3 (also Sec. 2.4: warm-up phase to account for thermal throttling)"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, nvpmodel, MAXN, power saving (Jetson power mode not stated)"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, locked (frequency appears only in the FALS method)"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, other processes, quiet"
+    },
+    "I10": {
+      "code": 1,
+      "evidence": "Average end-to-end inference time per sample on each edge device, measured after 100 warm-up iterations",
+      "location": "Sec. 3.3"
+    },
+    "I11": {
+      "code": 1,
+      "evidence": "Teacher LLaMA-2-7B (GPTQ 4-bit, 3.4 GB)",
+      "location": "Table 6 (student: 264 MB, INT4/INT8 mixed)"
+    },
+    "I12": {
+      "code": 1,
+      "evidence": "Deep Learning Framework PyTorch 2.1.0 + CUDA 12.1",
+      "location": "Table 1"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, output length, generated (only a training maximum sequence length in Table 2)"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "Edge Device 1 NVIDIA Jetson Nano (4 GB) Edge Device 2 Raspberry Pi 4 Model B (8 GB)",
+      "location": "Table 1"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement"
+    }
+  },
+  "coder_notes": "Open-access venue PDF (Ingegneria Sismica journal site) coded; OpenAlex lists it as closed but the article PDF is free on the journal page. I12 rests on PyTorch 2.1.0 listed in the configuration used for all training and evaluation; the edge inference runtime is not named separately. I14 follows the convention that a Jetson module name identifies its SoC; SoC/CPU models are not written out."
+}

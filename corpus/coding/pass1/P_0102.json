@@ -1,0 +1,97 @@
+{
+  "doc_id": "P_0102",
+  "stratum": "P",
+  "rank": 102,
+  "key": "W7172523753",
+  "title": "From Cloud to Crowd: Democratizing LLM Service With Decentralized Edge Collaboration for RAG",
+  "year": 2026,
+  "venue_or_source": "IEEE Transactions on Mobile Computing",
+  "fulltext_url": "https://arxiv.org/pdf/2608.00922",
+  "fulltext_version": "arxiv v1",
+  "fulltext_sha256": "509271dbbdae1d3c70e1f43fa097fca4d9cc1c7cb872e9b187e01fcc0b975468",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "mixed",
+  "accelerator": "mixed",
+  "runtimes": "llama.cpp, Ollama",
+  "doc_type": "method_eval",
+  "n_devices": 5,
+  "items": {
+    "I1": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: thread, core, -t, nthreads, num_threads, affinity, big cores"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence ('paired runs with the same queries' and 'Random Exploration' refer to query pairing and the bandit algorithm, not run order)"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over (500 queries per setting; '10 iterations per dataset' refers to optimizer convergence, not repeated performance runs)"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR (shaded areas are cumulative minus moving averages)"
+    },
+    "I5": {
+      "code": 1,
+      "evidence": "Mean P95",
+      "location": "Fig. 11(b) latency panel legend"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, nvpmodel, MAXN, power saving, AC, performance mode (Jetson boards and Galaxy S25 Ultra measured)"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, quiet"
+    },
+    "I10": {
+      "code": 1,
+      "evidence": "Cold loading takes 2.16 s on low-power edge routes, 4.92 s on embedded edge routes",
+      "location": "Sec. V-D, Fig. 10(a) text"
+    },
+    "I11": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Q4, INT4, INT8, GGUF, quant, bits per weight, bpw, GB, MB, model size (INT4/INT8/FP16 via llama.cpp with GB sizes in Table I, but the exact llama.cpp quant type is not named)"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build (llama.cpp and Ollama named without version)"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, prefill, decode, output length, generated"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "Galaxy S25 Ultra (Snapdragon 8 Elite), RTX 4090, and RTX 5090",
+      "location": "Sec. II-A"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement (only llama.cpp and Ollama links in references)"
+    }
+  },
+  "coder_notes": "Five distinct device models measured (S25 Ultra, Jetson Orin Nano, Jetson AGX Orin, RTX 4090, RTX 5090). I11 coded 0 because 'INT4/4-bit via llama.cpp' does not name the exact quant scheme though GB sizes are given; a looser reading would give 1. I5 rests on a P95 label in Fig. 11."
+}

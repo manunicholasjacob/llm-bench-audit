@@ -1,0 +1,97 @@
+{
+  "doc_id": "P_0168",
+  "stratum": "P",
+  "rank": 168,
+  "key": "W7224879143",
+  "title": "Using edge computing and Large Language Models (LLM) for constructing a local agent",
+  "year": 2026,
+  "venue_or_source": "JURNAL ELTEK",
+  "fulltext_url": "https://jurnal.polinema.ac.id/index.php/eltek/article/download/11288/6047",
+  "fulltext_version": "venue",
+  "fulltext_sha256": "30d3a5bc514e78658d976d0021fb4a5e0346cfda80c23d6876f1d0eff8d5f17a",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "sbc",
+  "accelerator": "cpu",
+  "runtimes": "llama.cpp",
+  "doc_type": "method_eval",
+  "n_devices": 1,
+  "items": {
+    "I1": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: thread, core, -t, nthreads, num_threads, affinity, big cores (only 'quad-core' processor spec; threads used not stated)"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 1,
+      "evidence": "with three trials conducted per level, resulting in nine observations per model configuration.",
+      "location": "Sec. 2.3"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR (averages only)"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot (total latency and TTFT reported as averages)"
+    },
+    "I6": {
+      "code": 1,
+      "evidence": "Cooling Active cooling fan",
+      "location": "Table 1 (peak temperature per trial also reported, Sec. 3.3)"
+    },
+    "I7": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA: Raspberry Pi 5 has no battery and no selectable power mode is discussed"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, locked (only nominal 2.4 GHz processor spec)"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, other processes, quiet"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Q3, Q4, INT4, GGUF, quant, bits per weight, bpw, GB, MB, model size (only 'Q3'/'Q4' levels named; exact format and model file size not stated; MB values are peak RAM)"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build (llama.cpp named without version)"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, output length, generated (prompt categories described qualitatively; no token counts for input or output)"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "Edge device Raspberry Pi 5 Processor Broadcom BCM2712, quad-core Arm Cortex-A76, 2.4 GHz",
+      "location": "Table 1"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement"
+    }
+  },
+  "coder_notes": "Open-access venue PDF (Jurnal ELTEK, CC BY-SA) coded. doc_type set to method_eval because the contribution is a local agent architecture with an inference benchmark of quantized SLMs; I8 coded 0 following the convention that a nominal processor clock spec is not a clock setting."
+}

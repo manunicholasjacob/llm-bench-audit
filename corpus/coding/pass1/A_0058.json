@@ -1,0 +1,21 @@
+{
+  "doc_id": "A_0058",
+  "stratum": "A",
+  "rank": 58,
+  "key": "W7160905788",
+  "title": "GELATO: Generative Entropy- and Lyapunov-based Adaptive Token Offloading for Device-Edge Speculative LLM Inference",
+  "year": 2026,
+  "venue_or_source": "arXiv",
+  "fulltext_url": "https://arxiv.org/pdf/2605.10124",
+  "fulltext_version": "arxiv v1",
+  "fulltext_sha256": "a4b92af21acafe1722bae5e54c26ce256448defe5e5080f280bf36391707f2d4",
+  "eligible": false,
+  "exclusion_reason": "EXCL: simulation only (throughput and energy come from a simulated device-edge system averaged over 1000 simulation rounds; only acceptance rates are profiled)",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "Section IV is titled Simulation Results; device GPU frequency and power are simulation parameters in Table I."
+}

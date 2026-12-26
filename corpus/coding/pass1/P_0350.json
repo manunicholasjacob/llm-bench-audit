@@ -1,0 +1,97 @@
+{
+  "doc_id": "P_0350",
+  "stratum": "P",
+  "rank": 350,
+  "key": "W7166565922",
+  "title": "A Novel Hat-Shaped Device-Cloud Collaborative Inference Framework for Large Language Models",
+  "year": 2026,
+  "venue_or_source": "IEEE Conference on Computer Communications (INFOCOM)",
+  "fulltext_url": "https://arxiv.org/pdf/2503.18989",
+  "fulltext_version": "arxiv (latest at retrieval)",
+  "fulltext_sha256": "f986daa5380d95a76f6d2f3ef2df0a4488d79feb56d6c70adaf2c7e4fde37148",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "embedded_gpu",
+  "accelerator": "not stated (PyTorch on Jetson; device compute unit not named)",
+  "runtimes": "PyTorch, Docker Swarm, MPI; FlashAttention/FlashInfer and NCCL on the cloud server",
+  "doc_type": "method_eval",
+  "n_devices": 2,
+  "items": {
+    "I1": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: thread, core, -t, nthreads, num_threads, affinity, big cores"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over"
+    },
+    "I4": {
+      "code": 1,
+      "evidence": "Fig. 8: Computation Delay with Standard Deviation.",
+      "location": "Fig. 8 caption and Sec. 4.2 (std of in-cloud computation delay)"
+    },
+    "I5": {
+      "code": 1,
+      "evidence": "by Figure 10(b), 90% of requests in HAT meet a",
+      "location": "Sec. 4.2 (decode SLA met by 90% of requests; SLA compliance curves Figs. 9-10)"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": 1,
+      "evidence": "the AGX Orin with the highest performance mode",
+      "location": "Sec. 4.1, Setting of System Heterogeneity"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, performance governor, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": "NA",
+      "evidence": "",
+      "location": "No quantized model is measured (no quantization or reduced precision stated)."
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build, b followed by digits"
+    },
+    "I13": {
+      "code": 1,
+      "evidence": "maximum generation lengths for all datasets are set to 128",
+      "location": "Sec. 4.1 Experimental Parameters; prompt token lengths (avg, P90, std) in Table 3"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "we specify 30 NVIDIA Jetson kits, including 20 Jetson AGX Xavier and 10 Jetson AGX Orin as devices",
+      "location": "Sec. 4.1 System Deployment"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement"
+    }
+  },
+  "coder_notes": "Venue (INFOCOM) version closed; arXiv version coded. Device-cloud split system: first 2-3 Vicuna layers plus heads/adapter on physical Jetsons, middle layers on an 8x A6000 server; eligibility follows the edge-cloud precedent (Jetson is part of the measured TTFT/TBT). I2 coded 0: Jetson modes are randomly changed every 5 requests to simulate time-varying resources, not to randomize run order across compared methods (borderline). I8 coded 0: modes are said to set CPU count and CPU/GPU frequency but no clock values are given. I4 dispersion is for the cloud-side computation delay. I1 coded 0 because the device-side compute unit (CPU or GPU) for the PyTorch inference is not stated."
+}

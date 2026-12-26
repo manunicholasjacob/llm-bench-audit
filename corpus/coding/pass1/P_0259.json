@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0259",
+  "stratum": "P",
+  "rank": 259,
+  "key": "W4395704222",
+  "title": "An Empirical Analysis and Resource Footprint Study of Deploying Large Language Models on Edge Devices",
+  "year": 2024,
+  "venue_or_source": "ACM Southeast Regional Conference (ACMSE)",
+  "fulltext_url": "",
+  "fulltext_version": "",
+  "fulltext_sha256": "",
+  "eligible": false,
+  "exclusion_reason": "C5-blocked: open access but automated retrieval blocked by a bot check",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "ACM hybrid OA PDF at dl.acm.org/doi/pdf/10.1145/3603287.3651205 returned a Cloudflare challenge (HTTP 403); no arXiv copy found by title search; Semantic Scholar lists no arXiv ID."
+}

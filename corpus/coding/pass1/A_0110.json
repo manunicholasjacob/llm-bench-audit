@@ -1,0 +1,97 @@
+{
+  "doc_id": "A_0110",
+  "stratum": "A",
+  "rank": 110,
+  "key": "W4416184575",
+  "title": "An Evaluation of LLMs Inference on Popular Single-board Computers",
+  "year": 2025,
+  "venue_or_source": "arXiv",
+  "fulltext_url": "https://arxiv.org/pdf/2511.07425",
+  "fulltext_version": "arxiv v1",
+  "fulltext_sha256": "e27e39b6bd19f6b853cf65be68cee58797a8bfc57af826b386278e0294bdbbb6",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "sbc",
+  "accelerator": "cpu",
+  "runtimes": "Ollama, Llamafile",
+  "doc_type": "benchmark_study",
+  "n_devices": 3,
+  "items": {
+    "I1": {
+      "code": 1,
+      "evidence": "with varying CPU core configurations (4, 6, and 8 cores)",
+      "location": "Sec. 4.2 (per-core-count results in Fig. 2 and Table 3)"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 1,
+      "evidence": "Each prompt was executed four times per model-device combination to mitigate runto-run variance",
+      "location": "Sec. 3 Evaluation Metrics"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+    },
+    "I5": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA: no latency metric reported (tokens/s, peak RAM, and peak power only)"
+    },
+    "I6": {
+      "code": 1,
+      "evidence": "active thermal throttling was monitored in realtime to ensure consistent thermal conditions across trials",
+      "location": "Sec. 3 Inference Software and Configuration"
+    },
+    "I7": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA: Raspberry Pi 4/5 and Orange Pi 5 Pro have no battery and no selectable power mode is discussed (fixed-performance CPU scaling is coded under I8)"
+    },
+    "I8": {
+      "code": 1,
+      "evidence": "CPU frequency scaling was manually configured to operate in fixed-performance mode to prevent dynamic clock adjustments during inference.",
+      "location": "Sec. 3 Inference Software and Configuration"
+    },
+    "I9": {
+      "code": 1,
+      "evidence": "Background services and unnecessary system processes were disabled to minimize noise in measurement.",
+      "location": "Sec. 3 Inference Software and Configuration"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard ('reduces startup latency' describes Llamafile in general; no warm-up or cold/warm reporting)"
+    },
+    "I11": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Q4, INT4, INT8, GGUF, quant, bits per weight, bpw, GB, MB, model size (scheme stated ('q4 k m quantization scheme') but model size in bytes or bits per weight not stated)"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build, b followed by digits (Ollama and Llamafile named without version)"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, prefill, decode, output length, generated (three prompts quoted verbatim but input token length and output/generated length not stated)"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "The Raspberry Pi 4 served as the baseline entry-level device. It features a quad-core Cortex-A72 (64-bit ARMv8) CPU",
+      "location": "Sec. 3 Hardware Platforms (also Pi 5 Cortex-A76, Orange Pi 5 Pro RK3588S)"
+    },
+    "I15": {
+      "code": 1,
+      "evidence": "The complete setup, benchmarking code, and results are accessible at [1].",
+      "location": "Sec. 4 intro; ref [1] https://github.com/BillulloNex/lemonadebenchmark"
+    }
+  },
+  "coder_notes": "No journal-ref or DOI for a venue on the arXiv record. I15 coded 1 on the stated link, but the URL as printed returned 404 on 24 Dec 2026 (a similarly named public repo BillulloNex/lemonade-benchmark holds Ollama benchmark code and CSVs); that repo was not used to code other items."
+}

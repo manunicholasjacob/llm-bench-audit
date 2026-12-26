@@ -1,0 +1,97 @@
+{
+  "doc_id": "P_0117",
+  "stratum": "P",
+  "rank": 117,
+  "key": "W7169804291",
+  "title": "MemoGuard: An Adaptive Runtime for Guarding Against Memory Traps in Communication-Limited Robot Navigation",
+  "year": 2026,
+  "venue_or_source": "IEEE Embedded Systems Letters",
+  "fulltext_url": "https://arxiv.org/pdf/2607.15589",
+  "fulltext_version": "arxiv v1",
+  "fulltext_sha256": "076f40e1fd54e3a6936b899e371d469ab534f3345fcdef539d4de606e030af67",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "embedded_gpu",
+  "accelerator": "mixed",
+  "runtimes": "not named (model tag llama3.2:3b)",
+  "doc_type": "method_eval",
+  "n_devices": 1,
+  "items": {
+    "I1": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: thread, core, -t, nthreads, num_threads, affinity, big cores"
+    },
+    "I2": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA rule: only one configuration measured on device (llama3.2:3b fallback call on Jetson in MODE_30W_ALL)"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over (trials refer to simulator trials, not device measurement)"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": 1,
+      "evidence": "On Jetson AGX Xavier in MODE_30W_ALL, local",
+      "location": "Sec. IV (C), p. 4"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, other processes, quiet"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA rule: no quantized model is stated as measured (llama3.2:3b with no format given)"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build, ollama, llama.cpp"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, prefill, decode, output length, generated"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "On an NVIDIA Jetson AGX Xavier with local llama3.2:3b fallback reasoning",
+      "location": "Abstract"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement (github.com/hetheiin/memoguard is linked but holds the simulator only; no Jetson measurement scripts or data in repo listing/README)"
+    }
+  },
+  "coder_notes": "Only one measured on-device number pair (0.922 s, 9.288 J per llama3.2:3b call on Jetson AGX Xavier); the rest is simulation. Accelerator not stated (coded mixed); I1 coded 0 not NA because GPU use is not stated. I14 coded 1 on 'Jetson AGX Xavier' naming the module and SoC. I15 coded 0: linked repo has simulator code but no measurement scripts for the Jetson numbers."
+}

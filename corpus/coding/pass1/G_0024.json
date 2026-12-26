@@ -1,0 +1,97 @@
+{
+  "doc_id": "G_0024",
+  "stratum": "G",
+  "rank": 24,
+  "key": "https://www.qualcomm.com/developer/blog/2025/02/harnessing-qualcomm-adreno-gpu-generative-ai-open-source-approach",
+  "title": "Qualcomm Adreno GPU for AI",
+  "year": 2025,
+  "venue_or_source": "Qualcomm blog",
+  "fulltext_url": "https://www.qualcomm.com/developer/blog/2025/02/harnessing-qualcomm-adreno-gpu-generative-ai-open-source-approach",
+  "fulltext_version": "web page (page content JSON <url>.model.json, HTML stripped)",
+  "fulltext_sha256": "a0b14a1359221711fd7d9f684679e143406d6f2a5eb0df845a481db1ff67af38",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "mixed",
+  "accelerator": "gpu",
+  "runtimes": "MLC-LLM / TVM (OpenCL, Adreno)",
+  "doc_type": "report",
+  "n_devices": 3,
+  "items": {
+    "I1": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA: all reported numbers run on the Adreno GPU (OpenCL); no CPU compute stage reported"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot (TTFT as single values)"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, nvpmodel, MAXN, power saving, AC, performance mode (phones and Windows laptops; no power state)"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, performance governor, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Q4, INT4, INT8, GGUF, quant, bits per weight, bpw, GB, MB, model size (q4f16_0 named in compile example; no model size)"
+    },
+    "I12": {
+      "code": 1,
+      "evidence": "pip install mlc_llm_adreno_cpu-0.1.dev0-cp38-cp38-manylinux_2_28_x86_64.whl",
+      "location": "Getting Started, Linux SDK Installation"
+    },
+    "I13": {
+      "code": 1,
+      "evidence": "Decode (toks/sec) for 100 | Encode for 256 prompt",
+      "location": "Model Coverage table header (adjacent cells)"
+    },
+    "I14": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: device names, SoC, Snapdragon, Dimensity, Apple M, Cortex, Jetson, RTX (SoCs Snapdragon 8 Gen 3 / X Elite / 8 Elite named; no device model)"
+    },
+    "I15": {
+      "code": 1,
+      "evidence": "Open-Source: All the optimizations, additional tools and documentation is made available through MLC public repository as well as Qualcomm Technologies hosted and tested public repositories.",
+      "location": "What we offer"
+    }
+  },
+  "coder_notes": "Direct fetch returned a JS shell; text taken from the page's own content JSON. Uncertain: I12 (version is of the host SDK wheel, not stated as the build behind the table), I15 (links are the authors' released runtime fork and binaries, not benchmark scripts or data)."
+}

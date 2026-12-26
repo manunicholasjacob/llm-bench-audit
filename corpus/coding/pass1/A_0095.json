@@ -1,0 +1,21 @@
+{
+  "doc_id": "A_0095",
+  "stratum": "A",
+  "rank": 95,
+  "key": "W7172378618",
+  "title": "Device-First Feedback: Toward Mobile-Native LLM-Driven Neural Architecture Search",
+  "year": 2026,
+  "venue_or_source": "arXiv",
+  "fulltext_url": "https://arxiv.org/pdf/2608.00078",
+  "fulltext_version": "arxiv v1",
+  "fulltext_sha256": "87961b118c727794e75d9feee90707819670d618387aa23a08576dd655efc0ed",
+  "eligible": false,
+  "exclusion_reason": "EXCL: vision-only; on-device latency is measured only for LLM-generated INT8 CNN classifiers (TFLite), the LLM itself runs on a workstation GPU",
+  "device_class": "phone_tablet",
+  "accelerator": "mixed",
+  "runtimes": "TensorFlow Lite (CPU, GPU, NNAPI delegates)",
+  "doc_type": "method_eval",
+  "n_devices": 1,
+  "items": {},
+  "coder_notes": "Device is a Samsung Galaxy Tab SM-P613; QLoRA fine-tuning and LLM generation run on a Linux GPU workstation, so no generative-LM performance number on edge hardware (also fails C2/C3 for the LLM)."
+}

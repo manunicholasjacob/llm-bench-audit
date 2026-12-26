@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0209",
+  "stratum": "P",
+  "rank": 209,
+  "key": "W7160658489",
+  "title": "LUMI: An On-Device LLM Framework for Secure and Cloud-Free Smart Home Automation",
+  "year": 2026,
+  "venue_or_source": "International Conference on Computational Intelligence and Networks (CINE)",
+  "fulltext_url": "",
+  "fulltext_version": "",
+  "fulltext_sha256": "",
+  "eligible": false,
+  "exclusion_reason": "C5: no free full text found (searched venue/DOI landing page, OpenAlex and Semantic Scholar OA fields, arXiv API by title, web search for author copy)",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "IEEE CINE proceedings, closed (S2 and OpenAlex: closed); no arXiv or author copy found by title."
+}

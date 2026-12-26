@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0322",
+  "stratum": "P",
+  "rank": 322,
+  "key": "W4409671481",
+  "title": "Division-of-Thoughts: Harnessing Hybrid Language Model Synergy for Efficient On-Device Agents",
+  "year": 2025,
+  "venue_or_source": "International World Wide Web Conference (WWW)",
+  "fulltext_url": "https://arxiv.org/pdf/2502.04392",
+  "fulltext_version": "arxiv v1",
+  "fulltext_sha256": "549559fb25531b3f9fcc1bfcb088a965f7a860e85b2f7a0d34aceaf72313ae31",
+  "eligible": false,
+  "exclusion_reason": "C3: the 'on-device' Llama 3-8B runs only on a local A100 GPU (plus cloud GPT-4o API); no edge-class hardware",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "ACM venue PDF is behind a bot check; arXiv v1 coded for eligibility. Sec. 5: 'The Llama 3-8B model is deployed on a local A100 GPU'; time cost is reported in seconds but only for A100 and cloud runs."
+}

@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0196",
+  "stratum": "P",
+  "rank": 196,
+  "key": "W7242597191",
+  "title": "Design of Embedded AI System Based on Qwen2.5-0.5B Lightweight Large Model for RK3588",
+  "year": 2026,
+  "venue_or_source": "International Conference on Electronic Information Engineering and Computer Science (EIECS)",
+  "fulltext_url": "",
+  "fulltext_version": "",
+  "fulltext_sha256": "",
+  "eligible": false,
+  "exclusion_reason": "C5: no free full text found (searched venue/DOI landing page, OpenAlex and Semantic Scholar OA fields, arXiv API by title, web search for author copy)",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "IEEE EIECS proceedings, closed (S2 and OpenAlex: closed); no arXiv or author copy found by title."
+}

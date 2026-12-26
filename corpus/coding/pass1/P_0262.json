@@ -1,0 +1,97 @@
+{
+  "doc_id": "P_0262",
+  "stratum": "P",
+  "rank": 262,
+  "key": "W4416927394",
+  "title": "Benchmarking and Characterization of Large Language Model Inference on Apple Silicon",
+  "year": 2025,
+  "venue_or_source": "ACM SIGMETRICS Performance Evaluation Review",
+  "fulltext_url": "https://arxiv.org/pdf/2508.08531",
+  "fulltext_version": "arxiv v1",
+  "fulltext_sha256": "a48fd28b5838b70b514653a6b88f17e1d88bbc3c0f7d8531fb0d0f54f4a6fd45",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "laptop_desktop",
+  "accelerator": "gpu",
+  "runtimes": "llama.cpp (Metal; CUDA on the A6000 comparison)",
+  "doc_type": "benchmark_study",
+  "n_devices": 4,
+  "items": {
+    "I1": {
+      "code": 1,
+      "evidence": "By default, the benchmark uses all available CPU cores - on the M2 Ultra, dispatching 16 threads at a time yields the best performance.",
+      "location": "Sec. 5.4.6"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence ('We alternate between the two' refers to choice of metric, not run order)"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over (no count of repeated runs behind the reported latencies)"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot (per-token latencies reported as single values; Fig. 2 is a per-block time breakdown, not a latency distribution)"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, nvpmodel, MAXN, power saving, AC, performance mode (MacBook Pro (M4 Pro) power source and power mode not stated)"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, performance governor, locked ('operations per clock cycle' is not a clock setting)"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard ('cache' hits refer to hardware caches and KV cache only)"
+    },
+    "I11": {
+      "code": 1,
+      "evidence": "the prefix \"Q\" followed by a digit (e.g. Q2_K) indicates the bit-width used for quantization (e.g., 2.62 bits)",
+      "location": "Sec. 3 (Quantization Scheme); per-variant sizes in GB in Fig. 3"
+    },
+    "I12": {
+      "code": 1,
+      "evidence": "For our LLM serving framework we employ llama.cpp [27] [build d6d2c2ab].",
+      "location": "Sec. 3 (Software setup)"
+    },
+    "I13": {
+      "code": 1,
+      "evidence": "for context length 2048 and token generation length of 4096",
+      "location": "Fig. 3 caption"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "Mac Studio equipped with M2 Ultra is a small form-factor workstation from Apple with 24 CPU Cores",
+      "location": "Sec. 3 (Hardware Platform)"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement (no repository or data link for this work)"
+    }
+  },
+  "coder_notes": "Record is the ACM SIGMETRICS PER version (dl.acm.org returned HTTP 403, bot check); OpenAlex lists arXiv 2508.08531 (titled 'Profiling Large Language Model Inference on Apple Silicon: A Quantization Perspective') as a location of the same work, coded as full text. I1 coded 1 on the 'all available CPU cores' statement although most numbers run on the Metal GPU; RTX A6000 workstation numbers are out of scope but the Apple machines qualify."
+}

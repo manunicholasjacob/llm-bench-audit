@@ -1,0 +1,15 @@
+{"doc_id":"A_0053","items":{
+"I1":{"code":"NA","quotes":[],"note":"NA rule I1: eligible-device numbers run on GPU (TensorRT-LLM, MLX); CPU offload rows are RTX 5090 only, out of scope."},
+"I2":{"code":0,"quotes":[],"note":"No order statement."},
+"I3":{"code":1,"quotes":["We report the average of three consecutive timed runs"],"note":"Sec. 3.3."},
+"I4":{"code":0,"quotes":[],"note":""},
+"I5":{"code":0,"quotes":[],"note":"TTFT reported without percentiles or distribution."},
+"I6":{"code":1,"quotes":["Comparing the pas-\nsively cooled 16GB M2 Air against the actively cooled 8GB M2 Pro"],"note":"Table 2 and Sec. 4.1."},
+"I7":{"code":0,"quotes":[],"note":"Laptops included; no charging state or power mode."},
+"I8":{"code":0,"quotes":[],"note":"Warm-up said to stabilize GPU clocks; no clock setting or governor stated. Uncertain."},
+"I9":{"code":0,"quotes":[],"note":"General mention of system noise; no control of other activity stated."},
+"I10":{"code":1,"quotes":["each benchmark run was preceded by a \"warm-\nup\" phase consisting of two untimed generation cycles."],"note":"Sec. 3.3."},
+"I11":{"code":0,"quotes":[],"note":"Eligible quantized runs are MLX 4-bit; no model size in bytes and no bits per weight beyond the scheme name. Uncertain."},
+"I12":{"code":1,"quotes":["we utilized TensorRT-LLM v1.1.0 [9] on\nthe Nvidia platform and MLX v0.30.6 [6] on Apple Silicon."],"note":"Sec. 3.1."},
+"I13":{"code":1,"quotes":["Short (16 tokens), Medium (300 tokens), and Long (496 to-\nkens).","produce a fixed output length of 256 tokens using greedy decoding."],"note":"Sec. 3.3."}
+}}

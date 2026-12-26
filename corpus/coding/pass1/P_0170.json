@@ -1,0 +1,97 @@
+{
+  "doc_id": "P_0170",
+  "stratum": "P",
+  "rank": 170,
+  "key": "W7154687302",
+  "title": "Praxis: A Hybrid Mobile AI Application with Offline LLM Inference and Cloud API Integration",
+  "year": 2026,
+  "venue_or_source": "Iconic Research and Engineering Journals",
+  "fulltext_url": "https://www.irejournals.com/formatedpaper/1714023.pdf",
+  "fulltext_version": "venue",
+  "fulltext_sha256": "8a06fea610c40c6baaf8b00969e587bb6070eeeca8165f43901670cb9b652ea5",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "phone_tablet",
+  "accelerator": "",
+  "runtimes": "not named (GGUF/ONNX model formats in a React Native/Expo app)",
+  "doc_type": "method_eval",
+  "n_devices": 2,
+  "items": {
+    "I1": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: thread, core, -t, nthreads, num_threads, affinity, big cores"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR (TTFT given as a 250-400 ms range across small models, not a dispersion statistic)"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, power saving, performance mode (battery drain named as a metric; charging state or battery level not stated)"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Q4, Q8, INT4, GGUF, quant, bits per weight, bpw, GB, MB, model size (TinyLlama-1.1B (Q4) and Phi-2-2.7B (Q8) named; exact scheme and model size not stated)"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build (no inference runtime named with a version; only GGUF/ONNX formats and React Native/Expo stack)"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, output length, generated"
+    },
+    "I14": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: device names, SoC, Snapdragon, Dimensity (SoCs Snapdragon 888 and Dimensity 1200 named; device models given only as 'Android Device 1/2')"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement"
+    }
+  },
+  "coder_notes": "Open-access venue PDF coded (journal issue dated Feb 2026; order file date 16 Apr 2026). Eligibility rests on one measured on-device result, TTFT of 250-400 ms for small local models on two Android phones (Sec. V.C); accelerator left blank because the compute unit is not stated."
+}

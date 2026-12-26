@@ -1,0 +1,75 @@
+{
+ "doc_id": "A_0057",
+ "items": {
+  "I1": {
+   "code": 0,
+   "quotes": [],
+   "note": "Table 2 lists hardware core counts; threads or cores used are not stated."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": "No order statement."
+  },
+  "I3": {
+   "code": 1,
+   "quotes": [
+    "Each configuration was executed for n = 5 runs, with the mean reported and per-run values retained."
+   ],
+   "note": "Sec. 3.5."
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": "Means only."
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "TTFT reported as means; no percentile or distribution."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": "Thermal behaviour is only named as not captured."
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": "'Orin Nano Super' is a product name; no power mode stated."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": "Table 2 clock figures are hardware specifications, not settings. Uncertain."
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": "No background control stated; idle power note is not isolation."
+  },
+  "I10": {
+   "code": 1,
+   "quotes": [
+    "a warmup request is issued to ensure the model is loaded into memory before timed\nruns begin.",
+    "characterise warm-state inference and exclude model loading, runtime initialisation, and\ncold-start latency."
+   ],
+   "note": "Secs. 3.3 and 3.5."
+  },
+  "I11": {
+   "code": 0,
+   "quotes": [],
+   "note": "Q4_K_M 4-bit given; no model size in bytes or measured bits per weight. Uncertain."
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": "Ollama and StackFlow named without version."
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": "Output capped at 100 tokens and the prompt text is quoted, but no input length is given. Uncertain."
+  }
+ }
+}

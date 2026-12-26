@@ -1,0 +1,507 @@
+[
+ {
+  "doc_id": "A_0073",
+  "item": "I3",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "VAGUE",
+    "reason": "Says values are averaged over request-level samples; no number of repeated runs is given."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0093",
+  "item": "I2",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "DESIGN",
+    "reason": "Interleaving is a request scheduling method in the evaluated system, not a measurement order."
+   },
+   {
+    "n": 2,
+    "decision": "OTHER-WORK",
+    "reason": "Describes how Orca interleaves requests."
+   },
+   {
+    "n": 3,
+    "decision": "DESIGN",
+    "reason": "Interleaving is a request scheduling method in the evaluated system, not a measurement order."
+   },
+   {
+    "n": 4,
+    "decision": "DESIGN",
+    "reason": "Interleaving is a request scheduling method in the evaluated system, not a measurement order."
+   },
+   {
+    "n": 5,
+    "decision": "DESIGN",
+    "reason": "Interleaving is a request scheduling method in the evaluated system, not a measurement order."
+   },
+   {
+    "n": 6,
+    "decision": "DESIGN",
+    "reason": "Interleaving is a request scheduling method in the evaluated system, not a measurement order."
+   },
+   {
+    "n": 7,
+    "decision": "DESIGN",
+    "reason": "Interleaving is a request scheduling method in the evaluated system, not a measurement order."
+   },
+   {
+    "n": 8,
+    "decision": "DESIGN",
+    "reason": "Interleaving is a request scheduling method in the evaluated system, not a measurement order."
+   },
+   {
+    "n": 9,
+    "decision": "DESIGN",
+    "reason": "Interleaving is one of the compared schedulers, not a measurement order."
+   },
+   {
+    "n": 10,
+    "decision": "DESIGN",
+    "reason": "Interleaving is one of the compared schedulers, not a measurement order."
+   },
+   {
+    "n": 11,
+    "decision": "DESIGN",
+    "reason": "Interleaving is one of the compared schedulers, not a measurement order."
+   },
+   {
+    "n": 12,
+    "decision": "DESIGN",
+    "reason": "Interleaving is one of the compared schedulers, not a measurement order."
+   },
+   {
+    "n": 13,
+    "decision": "DESIGN",
+    "reason": "Interleaving is one of the compared schedulers, not a measurement order."
+   },
+   {
+    "n": 14,
+    "decision": "DESIGN",
+    "reason": "Interleaving is one of the compared schedulers, not a measurement order."
+   },
+   {
+    "n": 15,
+    "decision": "SENSE",
+    "reason": "Table header mixed into a reference; names a compared scheduler."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0093",
+  "item": "I3",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SERVER",
+    "reason": "Trial count of the multi-edge testbed, which runs on one multi-GPU server."
+   },
+   {
+    "n": 2,
+    "decision": "SERVER",
+    "reason": "Trial count of the multi-edge testbed, which runs on one multi-GPU server."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0093",
+  "item": "I4",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SERVER",
+    "reason": "Standard deviations of the multi-edge testbed, which runs on one multi-GPU server."
+   },
+   {
+    "n": 2,
+    "decision": "SERVER",
+    "reason": "Standard deviations of the multi-edge testbed, which runs on one multi-GPU server."
+   },
+   {
+    "n": 3,
+    "decision": "SERVER",
+    "reason": "Idle-gap replay latency on the RTX A6000."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0093",
+  "item": "I5",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SERVER",
+    "reason": "Percentile band of the idle-gap replay on the RTX A6000."
+   }
+  ]
+ },
+ {
+  "doc_id": "G_0009",
+  "item": "I3",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Counts completed tasks in a quality check, not runs behind a performance number."
+   }
+  ]
+ },
+ {
+  "doc_id": "G_0009",
+  "item": "I11",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "PARTIAL",
+    "reason": "Names a format without the file size of that generative model."
+   },
+   {
+    "n": 2,
+    "decision": "PARTIAL",
+    "reason": "Names a format without the file size of that generative model."
+   },
+   {
+    "n": 3,
+    "decision": "PARTIAL",
+    "reason": "Format of an embedding model, not a generative language model."
+   },
+   {
+    "n": 4,
+    "decision": "PARTIAL",
+    "reason": "Format of an embedding model, not a generative language model."
+   },
+   {
+    "n": 5,
+    "decision": "PARTIAL",
+    "reason": "Format of an embedding model, not a generative language model."
+   },
+   {
+    "n": 6,
+    "decision": "PARTIAL",
+    "reason": "Names a format without the file size of that generative model."
+   },
+   {
+    "n": 7,
+    "decision": "PARTIAL",
+    "reason": "Names a format without the file size of that generative model."
+   },
+   {
+    "n": 8,
+    "decision": "PARTIAL",
+    "reason": "Names a format without the file size of that generative model."
+   },
+   {
+    "n": 9,
+    "decision": "PARTIAL",
+    "reason": "Names a format without the file size of that generative model."
+   },
+   {
+    "n": 10,
+    "decision": "PARTIAL",
+    "reason": "Names a format without the file size of that generative model."
+   },
+   {
+    "n": 11,
+    "decision": "SENSE",
+    "reason": "Format of a speech recognition model, not a generative language model."
+   },
+   {
+    "n": 12,
+    "decision": "SENSE",
+    "reason": "Names the file format in an acknowledgement."
+   },
+   {
+    "n": 13,
+    "decision": "SPEC",
+    "reason": "Memory capacity of the machine."
+   },
+   {
+    "n": 14,
+    "decision": "SENSE",
+    "reason": "Memory use at run time, not the size of the model file."
+   },
+   {
+    "n": 15,
+    "decision": "SENSE",
+    "reason": "Memory use at run time, not the size of the model file."
+   },
+   {
+    "n": 16,
+    "decision": "SPEC",
+    "reason": "Memory capacity of the machine."
+   },
+   {
+    "n": 17,
+    "decision": "SPEC",
+    "reason": "Memory capacity of the machine."
+   },
+   {
+    "n": 18,
+    "decision": "PARTIAL",
+    "reason": "Download size and server memory of an embedding model, not a generative language model."
+   },
+   {
+    "n": 19,
+    "decision": "PARTIAL",
+    "reason": "Download size and server memory of an embedding model, not a generative language model."
+   },
+   {
+    "n": 20,
+    "decision": "SENSE",
+    "reason": "Memory use at run time, not the size of the model file."
+   },
+   {
+    "n": 21,
+    "decision": "SENSE",
+    "reason": "Memory use at run time, not the size of the model file."
+   },
+   {
+    "n": 22,
+    "decision": "SENSE",
+    "reason": "Memory use at run time, not the size of the model file."
+   },
+   {
+    "n": 23,
+    "decision": "SENSE",
+    "reason": "Memory use at run time, not the size of the model file."
+   },
+   {
+    "n": 24,
+    "decision": "SENSE",
+    "reason": "Memory use at run time, not the size of the model file."
+   },
+   {
+    "n": 25,
+    "decision": "SENSE",
+    "reason": "Download size of a speech recognition model."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0212",
+  "item": "I11",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "PARTIAL",
+    "reason": "States INT8 without the exact quantization scheme."
+   },
+   {
+    "n": 2,
+    "decision": "PARTIAL",
+    "reason": "States INT8 without the exact quantization scheme."
+   },
+   {
+    "n": 3,
+    "decision": "PARTIAL",
+    "reason": "States 8-bit quantization without the exact scheme."
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "Size of a memory allocation, cache or background load, not of the model."
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "Size of a memory allocation, cache or background load, not of the model."
+   },
+   {
+    "n": 6,
+    "decision": "PARTIAL",
+    "reason": "Gives the weight size; the format is stated only as 8-bit."
+   },
+   {
+    "n": 7,
+    "decision": "SENSE",
+    "reason": "Size of a memory allocation, cache or background load, not of the model."
+   },
+   {
+    "n": 8,
+    "decision": "SENSE",
+    "reason": "Size of a memory allocation, cache or background load, not of the model."
+   },
+   {
+    "n": 9,
+    "decision": "SPEC",
+    "reason": "Memory capacity or storage bandwidth of the board or phone."
+   },
+   {
+    "n": 10,
+    "decision": "SENSE",
+    "reason": "Size of a memory allocation, cache or background load, not of the model."
+   },
+   {
+    "n": 11,
+    "decision": "SENSE",
+    "reason": "Size of a memory allocation, cache or background load, not of the model."
+   },
+   {
+    "n": 12,
+    "decision": "SPEC",
+    "reason": "Memory capacity or storage bandwidth of the board or phone."
+   },
+   {
+    "n": 13,
+    "decision": "SPEC",
+    "reason": "Memory capacity or storage bandwidth of the board or phone."
+   },
+   {
+    "n": 14,
+    "decision": "SENSE",
+    "reason": "Size of a memory allocation, cache or background load, not of the model."
+   },
+   {
+    "n": 15,
+    "decision": "SENSE",
+    "reason": "Size of a memory allocation, cache or background load, not of the model."
+   },
+   {
+    "n": 16,
+    "decision": "SENSE",
+    "reason": "Size of a memory allocation, cache or background load, not of the model."
+   },
+   {
+    "n": 17,
+    "decision": "SENSE",
+    "reason": "Size of a memory allocation, cache or background load, not of the model."
+   },
+   {
+    "n": 18,
+    "decision": "SENSE",
+    "reason": "Size of a memory allocation, cache or background load, not of the model."
+   },
+   {
+    "n": 19,
+    "decision": "SENSE",
+    "reason": "Size of a memory allocation, cache or background load, not of the model."
+   },
+   {
+    "n": 20,
+    "decision": "SENSE",
+    "reason": "Size of a memory allocation, cache or background load, not of the model."
+   },
+   {
+    "n": 21,
+    "decision": "SENSE",
+    "reason": "Size of a memory allocation, cache or background load, not of the model."
+   },
+   {
+    "n": 22,
+    "decision": "SENSE",
+    "reason": "Size of a memory allocation, cache or background load, not of the model."
+   },
+   {
+    "n": 23,
+    "decision": "SENSE",
+    "reason": "Size of the memory region loaded or decrypted; no model size with its format."
+   },
+   {
+    "n": 24,
+    "decision": "SENSE",
+    "reason": "Size of the memory region loaded or decrypted; no model size with its format."
+   },
+   {
+    "n": 25,
+    "decision": "SPEC",
+    "reason": "Memory capacity or storage bandwidth of the board or phone."
+   },
+   {
+    "n": 26,
+    "decision": "SPEC",
+    "reason": "Memory capacity or storage bandwidth of the board or phone."
+   },
+   {
+    "n": 27,
+    "decision": "SENSE",
+    "reason": "Size of a memory allocation, cache or background load, not of the model."
+   },
+   {
+    "n": 28,
+    "decision": "SENSE",
+    "reason": "Size of a memory allocation, cache or background load, not of the model."
+   },
+   {
+    "n": 29,
+    "decision": "SENSE",
+    "reason": "Size of a memory allocation, cache or background load, not of the model."
+   },
+   {
+    "n": 30,
+    "decision": "SENSE",
+    "reason": "Size of a memory allocation, cache or background load, not of the model."
+   },
+   {
+    "n": 31,
+    "decision": "SENSE",
+    "reason": "Size of a memory allocation, cache or background load, not of the model."
+   },
+   {
+    "n": 32,
+    "decision": "SENSE",
+    "reason": "Size of a memory allocation, cache or background load, not of the model."
+   },
+   {
+    "n": 33,
+    "decision": "SENSE",
+    "reason": "Size of a memory allocation, cache or background load, not of the model."
+   },
+   {
+    "n": 34,
+    "decision": "SENSE",
+    "reason": "Size of a memory allocation, cache or background load, not of the model."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0307",
+  "item": "I3",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "\"75 times\" is an energy ratio."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "\"75 times\" is an energy ratio."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0344",
+  "item": "I3",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "VAGUE",
+    "reason": "Averages over distinct queries; no number of repeated runs is given."
+   }
+  ]
+ }
+]

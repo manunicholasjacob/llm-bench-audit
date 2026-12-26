@@ -1,0 +1,97 @@
+{
+  "doc_id": "A_0108",
+  "stratum": "A",
+  "rank": 108,
+  "key": "W4392489977",
+  "title": "MedAide: Leveraging Large Language Models for On-Premise Medical Assistance on Edge Devices",
+  "year": 2024,
+  "venue_or_source": "arXiv",
+  "fulltext_url": "https://arxiv.org/pdf/2403.00830",
+  "fulltext_version": "arxiv v1",
+  "fulltext_sha256": "48c8d1b8b5e8a2968ef8859a6d729fe89786e2d09d5139eca2a6aa1012268b6e",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "mixed",
+  "accelerator": "gpu",
+  "runtimes": "PyTorch 2.0.1, transformers 4.33.2, bitsandbytes 0.41.1, LangChain/FAISS",
+  "doc_type": "method_eval",
+  "n_devices": 6,
+  "items": {
+    "I1": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA: all latency numbers are GPU runs ('Latency comparison on GPUs architectures', Fig. 10); no CPU compute stage reported"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot (bar chart of single latency values per model and device)"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, nvpmodel, MAXN, power saving, AC, performance mode (Jetson AGX Xavier power mode and Tensorbook laptop power state not stated)"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, performance governor, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Q4, INT4, INT8, GGUF, quant, bits per weight, bpw, GB, MB, model size (formats given only as 'Q4, Q8, and F16' (no exact scheme); model file size not stated, Fig. 9 shows runtime memory only)"
+    },
+    "I12": {
+      "code": 1,
+      "evidence": "-Lightning 2.0.9 -transformers 4.33.2 -bitsandbytes 0.41.1",
+      "location": "Figure 8 (also PyTorch 2.0.1, CUDA 11.8)"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, prefill, decode, output length, generated"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "RTX 3080-Ti-m* 16 GB, 29.7 TFLOPs",
+      "location": "Figure 8 (asterisk = '*Lambda Tensorbook'; also Jetson AGX Xavier, RTX 3080/3090/4090/6000 Ada)"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement (URLs in the paper point to datasets only)"
+    }
+  },
+  "coder_notes": "Latency values appear only in the Fig. 10 bar chart (checked as an image); qualifying devices are Jetson AGX Xavier, RTX 3080 12 GB and RTX 3080 Ti mobile (Lambda Tensorbook); some Jetson bars are marked 'Projected Score'. No journal-ref on arXiv; arXiv comment says 'ACM conference paper' without naming a venue."
+}

@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0341",
+  "stratum": "P",
+  "rank": 341,
+  "key": "W7117813581",
+  "title": "HybridFlow: Resource-Adaptive Subtask Routing for Efficient Edge-Cloud LLM Inference",
+  "year": 2026,
+  "venue_or_source": "International Conference on Machine Learning",
+  "fulltext_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/dong26g/dong26g.pdf",
+  "fulltext_version": "venue",
+  "fulltext_sha256": "7a6057751bacd5635baa432714341f982601c37118b1c5d0cc7bd0030792958e",
+  "eligible": false,
+  "exclusion_reason": "C3: all edge-side computation runs on a single NVIDIA RTX 3090 (24 GB), above the 16 GB consumer GPU limit; cloud side is GPT-4.1 API",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "PMLR (ICML 2026) open-access PDF coded. Text: 'All edge-side computation (planning, local execution, and embedding) runs on a single NVIDIA RTX 3090 GPU.' No other device named."
+}

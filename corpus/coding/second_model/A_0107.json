@@ -1,0 +1,75 @@
+{
+ "doc_id": "A_0107",
+ "items": {
+  "I1": {
+   "code": 0,
+   "quotes": [],
+   "note": "Phones run on CPU; thread or core count not stated."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I3": {
+   "code": 0,
+   "quotes": [],
+   "note": "No run or repetition count."
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "Latency reported; no percentile or distribution."
+  },
+  "I6": {
+   "code": 1,
+   "quotes": [
+    "Tests are conducted at 10-second intervals to mitigate potential thermal throttling issues."
+   ],
+   "note": "Section 4 setup; Section 4.2.2 also discusses throttling and cooling."
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": "No charging state or power mode; 60-second intervals only."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": "DVFS mentioned only as an explanation of rising latency; no setting or default-scaling statement."
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I10": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I11": {
+   "code": 0,
+   "quotes": [],
+   "note": "4-bit and Q4_K_M etc. named; no model size in bytes (memory footprint ranges are runtime memory)."
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": "llama.cpp named without version."
+  },
+  "I13": {
+   "code": 1,
+   "quotes": [
+    "We set a standard prompt length of 50 and a token generation length of 50 unless specified otherwise.",
+    "We set a standard prompt length of 50 and a token generation length of 50 unless specified otherwise."
+   ],
+   "note": "Section 4 setup."
+  }
+ }
+}

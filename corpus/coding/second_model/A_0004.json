@@ -1,0 +1,70 @@
+{
+ "doc_id": "A_0004",
+ "items": {
+  "I1": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA rule I1: edge model runs on Jetson GPU (CUDA); no CPU compute stage reported."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": "Sec V; no run order statement."
+  },
+  "I3": {
+   "code": 0,
+   "quotes": [],
+   "note": "No repetition count."
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": "No dispersion for performance numbers."
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "TTFT in Table II; no percentiles or distribution plot."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": "No thermal information."
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": "Jetson AGX Orin; no power mode stated."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": "No clock or governor statement."
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": "Network bandwidth shaping only; no control of other activity."
+  },
+  "I10": {
+   "code": 0,
+   "quotes": [],
+   "note": "No warm-up or cold-start statement."
+  },
+  "I11": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA rule I11: no quantized model measured."
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": "PyTorch named without version."
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": "Input and output lengths not stated."
+  }
+ }
+}

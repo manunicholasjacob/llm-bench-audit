@@ -1,0 +1,97 @@
+{
+  "doc_id": "P_0344",
+  "stratum": "P",
+  "rank": 344,
+  "key": "W7123265616",
+  "title": "PerCache: Predictive Hierarchical Cache for RAG Applications on Mobile Devices",
+  "year": 2026,
+  "venue_or_source": "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies",
+  "fulltext_url": "https://arxiv.org/pdf/2601.11553",
+  "fulltext_version": "arxiv (latest at retrieval)",
+  "fulltext_sha256": "a283acadf7e53ecbe37951996f7ae63c2052c833a42dee3b1cfe223d274de4fd",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "phone_tablet",
+  "accelerator": "not stated (mllm on phone; compute unit not named)",
+  "runtimes": "mllm (Termux), Ollama for embeddings",
+  "doc_type": "method_eval",
+  "n_devices": 4,
+  "items": {
+    "I1": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: thread, core, -t, nthreads, num_threads, affinity, big cores"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 1,
+      "evidence": "Figure 22 shows that 51 cache-population processes consume 10% battery capacity, corresponding to approximately 0.196% per predicted query.",
+      "location": "Sec. 5.8"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, nvpmodel, MAXN, power saving, AC, performance mode"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, performance governor, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": "NA",
+      "evidence": "",
+      "location": "No quantized model is stated as measured (no quantization format named)."
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build, b followed by digits"
+    },
+    "I13": {
+      "code": 1,
+      "evidence": "using a query from Dialog0 of MISeD (349 input tokens and 136 output tokens)",
+      "location": "Sec. 5.8"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "Unless otherwise specified, all on-device experiments are conducted on Google Pixel 7",
+      "location": "Sec. 5.1"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement"
+    }
+  },
+  "coder_notes": "Venue OA PDF on dl.acm.org returned HTTP 403 to scripted retrieval; arXiv version coded. Compute unit (CPU/GPU/NPU) is not stated, so the I1 NA rule does not apply and I1 is 0. Battery-drain measurement repeats 51 population runs on OnePlus Ace 6; charging state for that run is not stated, so I7 is 0. Model precision/quantization is not stated, so I11 is NA. A server RTX A6000 appears only in a motivation figure."
+}

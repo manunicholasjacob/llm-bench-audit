@@ -1,0 +1,97 @@
+{
+ "doc_id": "P_0147",
+ "stratum": "P",
+ "rank": 147,
+ "key": "W7163032186",
+ "title": "SLICE: S LO-Driven Scheduling for L LM I nference on E dge Computing Devices",
+ "year": 2026,
+ "venue_or_source": "IEEE Transactions on Services Computing",
+ "fulltext_url": "https://arxiv.org/pdf/2510.18544",
+ "fulltext_version": "arxiv v3",
+ "fulltext_sha256": "ff97a8fc8e0738a30f34da350bcf233b2822ac065c9288c9a4182f809488a43e",
+ "eligible": true,
+ "exclusion_reason": "",
+ "device_class": "laptop_desktop",
+ "accelerator": "gpu",
+ "runtimes": "FastLLM (modified with SLICE scheduler)",
+ "doc_type": "method_eval",
+ "n_devices": 1,
+ "items": {
+  "I1": {
+   "code": "NA",
+   "evidence": "",
+   "location": "NA: all reported numbers are GPU inference (RTX 4060Ti); no CPU compute stage reported"
+  },
+  "I2": {
+   "code": 0,
+   "evidence": "",
+   "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+  },
+  "I3": {
+   "code": 0,
+   "evidence": "",
+   "location": "searched: runs, repeat, trials, times, iterations, averaged over"
+  },
+  "I4": {
+   "code": 0,
+   "evidence": "",
+   "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+  },
+  "I5": {
+   "code": 0,
+   "evidence": "",
+   "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot (Fig. 6 'TPOT Statistics' not described as a distribution plot)"
+  },
+  "I6": {
+   "code": 0,
+   "evidence": "",
+   "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+  },
+  "I7": {
+   "code": "NA",
+   "evidence": "",
+   "location": "NA: desktop GPU test platform, no battery and no selectable power mode discussed"
+  },
+  "I8": {
+   "code": 0,
+   "evidence": "",
+   "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, locked"
+  },
+  "I9": {
+   "code": 0,
+   "evidence": "",
+   "location": "searched: background, idle, isolat, pinn, taskset, other processes, quiet"
+  },
+  "I10": {
+   "code": 0,
+   "evidence": "",
+   "location": "searched: warm, cold, first run, load time, cache, preload, discard (cache hits refer to KV cache only)"
+  },
+  "I11": {
+   "code": 0,
+   "evidence": "",
+   "location": "searched: Q4, INT4, INT8, GGUF, quant, bits per weight, bpw, GB, MB, model size ('ChatGLM2-6B-INT4' and '6GB GPU memory' only; no exact scheme or model byte size)"
+  },
+  "I12": {
+   "code": 0,
+   "evidence": "",
+   "location": "searched: version, v0., commit, release, build (FastLLM named without version)"
+  },
+  "I13": {
+   "code": 0,
+   "evidence": "",
+   "location": "searched: prompt, input length, context, tokens, prefill, decode, output length, generated"
+  },
+  "I14": {
+   "code": 1,
+   "evidence": "equipped with an NVIDIA RTX 4060Ti (16GB GDDR6), ... configured with 22GB of system memory and an Intel Xeon E5-2690 v4 processor.",
+   "location": "Sec. VI-A Testbed"
+  },
+  "I15": {
+   "code": 0,
+   "evidence": "",
+   "location": "searched: github, code, artifact, available, zenodo, supplement (only third-party fastllm/FasterTransformer links)"
+  }
+ },
+ "coder_notes": "Venue (IEEE TSC) version closed; arXiv v3 coded. Testbed is a consumer RTX 4060Ti 16GB on a host with a Xeon E5-2690 v4 server CPU; judged eligible under C3 since the accelerator is a consumer GPU <=16 GB. I14 span elides text between the GPU and CPU clauses. I11 coded 0: 'INT4' without scheme detail and only a GPU memory requirement, no model byte size."
+}

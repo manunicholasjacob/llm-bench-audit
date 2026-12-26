@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0230",
+  "stratum": "P",
+  "rank": 230,
+  "key": "W7163146325",
+  "title": "Edge-LLM-Bench: Characterising LLM Inference on Raspberry Pi 5 with Hailo-10H NPU Acceleration",
+  "year": 2026,
+  "venue_or_source": "International Conference on Mobile Systems, Applications, and Services",
+  "fulltext_url": "",
+  "fulltext_version": "",
+  "fulltext_sha256": "",
+  "eligible": false,
+  "exclusion_reason": "C5-blocked: open access but automated retrieval blocked by a bot check",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "ACM hybrid OA (CC BY) PDF at dl.acm.org/doi/pdf/10.1145/3812836.3814998 returned a Cloudflare challenge (HTTP 403); no arXiv copy found by title or by 'Hailo-10H' abstract search; Semantic Scholar lists no arXiv ID."
+}

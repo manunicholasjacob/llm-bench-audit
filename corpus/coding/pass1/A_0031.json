@@ -1,0 +1,97 @@
+{
+  "doc_id": "A_0031",
+  "stratum": "A",
+  "rank": 31,
+  "key": "arXiv:2507.14715",
+  "title": "Exploring the Dynamic Scheduling Space of Real-Time Generative AI Applications on Emerging Heterogeneous Systems",
+  "year": 2025,
+  "venue_or_source": "arXiv",
+  "fulltext_url": "https://arxiv.org/pdf/2507.14715",
+  "fulltext_version": "arxiv v1",
+  "fulltext_sha256": "23dad4312d572ddaa0cae3eee6b8512e0ea977cfb759611a44637bd9091368e2",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "laptop_desktop",
+  "accelerator": "mixed",
+  "runtimes": "AMD RyzenAI SW: ONNX Runtime GenAI (OGA), ONNX Runtime with VitisAI and DirectML execution providers",
+  "doc_type": "benchmark_study",
+  "n_devices": 1,
+  "items": {
+    "I1": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: thread, core, -t, nthreads, num_threads, affinity (CPU is one of the profiled backends in Fig. 4 and Fig. 5)"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over (latencies given \"on average\" without a run count)"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, power plan, AC, performance mode (Ryzen AI 9 365 mobile platform)"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, other processes"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Q4, INT4, INT8, GGUF, quant, bits per weight, bpw, GB, MB, model size (AWQ INT4 format stated, no model size in bytes)"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build (RyzenAI SW, ONNX Runtime, OGA named without versions)"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, prefill, decode, output length, generated (input lengths 16 to 4096 stated; output length of profiled runs not stated; 32 decode iterations appear only for the simulated scenario in Fig. 7)"
+    },
+    "I14": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: device names, SoC, Ryzen, laptop, Radeon (processor AMD Ryzen AI 9 365 with Radeon 880M stated; host device model not named)"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement"
+    }
+  },
+  "coder_notes": "Physical profiling of Llama3-1B (AWQ INT4) prefill/decode latency on NPU, GPU and CPU of one Ryzen AI 9 365 system; scheduling results (Tables 5-6, Figs. 6-7) are simulated from that latency database. I14 coded 0 because only the processor, not the host device model, is named; I13 judged on the measured profiles."
+}

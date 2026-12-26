@@ -1,0 +1,97 @@
+{
+  "doc_id": "A_0101",
+  "stratum": "A",
+  "rank": 101,
+  "key": "W7223851011",
+  "title": "Trust Mechanisms for Offline Generative AI at the Edge: A Connectivity-Regime Framework and an Empirical Study on a Raspberry Pi 5",
+  "year": 2026,
+  "venue_or_source": "arXiv",
+  "fulltext_url": "https://arxiv.org/pdf/2610.33732",
+  "fulltext_version": "arxiv v1",
+  "fulltext_sha256": "6af833c3cf2dc1a220534c3255c5bcbf034a03936f8599d0d81a0af1cbdc7470",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "sbc",
+  "accelerator": "cpu",
+  "runtimes": "llama.cpp (commit 098ce52); sentence-transformers 6.1.0; hnswlib 0.8.0; PyTorch 2.14.1",
+  "doc_type": "method_eval",
+  "n_devices": 1,
+  "items": {
+    "I1": {
+      "code": 1,
+      "evidence": "llama.cpp commit 098ce52, temperature 0, seed 42, a 4,096-token context, one server slot, and four threads",
+      "location": "Sec. 4, Reproducibility"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence (configurations ran sequentially in a fixed order; order named as a confounder but not checked)"
+    },
+    "I3": {
+      "code": 1,
+      "evidence": "each question was asked once per configuration, and cache effects were not isolated.",
+      "location": "Sec. 4, Timing and energy"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, IQR, SD (SD and bootstrap intervals only for retrieval scores and accuracy, not latency/energy)"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot (median latency only)"
+    },
+    "I6": {
+      "code": 1,
+      "evidence": "16 GB RAM, 64-bit Raspberry Pi OS, and active cooling. ... no configuration recorded thermal throttling.",
+      "location": "Sec. 4, Hardware and isolation"
+    },
+    "I7": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA rule: Raspberry Pi 5, no battery and no selectable power mode discussed"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, overclock, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, quiet (loopback-only network namespace for the pipeline; other system activity not described)"
+    },
+    "I10": {
+      "code": 1,
+      "evidence": "with the model server restarted for each and its default in-memory prompt cache enabled ... No warm-up queries were run.",
+      "location": "Sec. 4, Timing and energy"
+    },
+    "I11": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Q4, INT4, GGUF, quant, bits per weight, bpw, GB, GiB, model size (Q4_K_M stated; model file size not stated, only resident memory)"
+    },
+    "I12": {
+      "code": 1,
+      "evidence": "We used the official Qwen2.5-Instruct GGUF files (Q4_K_M), llama.cpp commit 098ce52",
+      "location": "Sec. 4, Reproducibility; also Code availability"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, prefill, decode, output length, generated (output capped at 64 tokens; prompt length in tokens not stated, only k passages and a 4,096-token context window)"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "All measurements used a Raspberry Pi 5 with a Broadcom BCM2712 (four Cortex-A76 cores), 16 GB RAM",
+      "location": "Sec. 4, Hardware and isolation"
+    },
+    "I15": {
+      "code": 1,
+      "evidence": "The code used to build the knowledge pack, run the network-isolated benchmark, and analyze the results is available at https://doi.org/10.5281/zenodo.23620709.",
+      "location": "Code availability"
+    }
+  },
+  "coder_notes": "I13 coded 0: output cap (64 tokens) stated but prompt length only described as k retrieved passages. I9 coded 0: network namespace isolation is a security control for the pipeline, not a statement about other system activity."
+}

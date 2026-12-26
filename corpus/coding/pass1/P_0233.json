@@ -1,0 +1,97 @@
+{
+  "doc_id": "P_0233",
+  "stratum": "P",
+  "rank": 233,
+  "key": "W4416429839",
+  "title": "Squat: Quant Small Language Models on the Edge",
+  "year": 2025,
+  "venue_or_source": "",
+  "fulltext_url": "https://arxiv.org/pdf/2402.10787",
+  "fulltext_version": "arxiv v2",
+  "fulltext_sha256": "6e2f46e594920b506e7f09564de2614e9b36206c8aa74769d1544e2c56151c6e",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "mixed",
+  "accelerator": "cpu",
+  "runtimes": "custom SIMD MKMP kernel (no framework named)",
+  "doc_type": "method_eval",
+  "n_devices": 2,
+  "items": {
+    "I1": {
+      "code": 1,
+      "evidence": "we deploy our quantized model and distribute the computations across all four cores",
+      "location": "Sec. V-B Hardware Deployment (phone: all available cores)"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 1,
+      "evidence": "Latency is reported based on 1000 iterations for each test.",
+      "location": "Sec. V-B"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot (mean ms/token only)"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C ('temperature' appears only as the distillation hyperparameter)"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, nvpmodel, MAXN, power saving, AC, performance mode (OnePlus 11 charging state, battery level, or performance mode not stated)"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, performance governor, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": 1,
+      "evidence": "we uniformly quantize the weights with 4 bits or 8 bits, and adaptively quantize the activations with 4 bits or 8 bits",
+      "location": "Sec. I; scheme in Sec. IV-A (layer-wise symmetric); model size in MB per W/A setting in Table IV (e.g. INT4 27.7 MB, INT8 55.3 MB for LLaMA-58M)"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build, b followed by digits (custom SIMD kernel; no inference framework named)"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, prefill, decode, output length, generated (input length stated ('128 input sequence length', Table IV caption); output length not stated)"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "on the Raspberry Pi 5 with its BCM2712 quad-core Arm Cortex A76",
+      "location": "Sec. V-B (also OnePlus 11 with Snapdragon 8 Gen 2)"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement (linked repo github.com/shawnricecake/squant holds QAT training and accuracy-evaluation scripts only; no on-device latency code or data)"
+    }
+  },
+  "coder_notes": "Venue version (ICCAD 2025) paywalled; coded arXiv v2. Eligibility rests on GPT2-97M counting as 'about 100 million' parameters (LLaMA-58M is below); latency is full-model ms/token on phone and Pi CPU, not kernel-only."
+}

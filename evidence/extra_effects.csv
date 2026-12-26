@@ -1,0 +1,31 @@
+id,value,description,source
+H2_rand_t18_min,50.7221,"randomized decode cells at t=18, minimum tok/s",edge-decode-thread-scaling/data/randomized_sweep.jsonl
+H2_rand_t18_max,122.094,"randomized decode cells at t=18, maximum tok/s",edge-decode-thread-scaling/data/randomized_sweep.jsonl
+H2_rand_t18_n,5,number of randomized passes at t=18,edge-decode-thread-scaling/data/randomized_sweep.jsonl
+H2_order_med_all,17.750017064201828,"median |descending/ascending - 1| over all shared thread counts, %",edge-decode-thread-scaling/data/order_control.jsonl
+H2_order_n_all,15,shared thread counts,edge-decode-thread-scaling/data/order_control.jsonl
+H2_order_med_le12,15.845915205529248,"median over t<=12, %",edge-decode-thread-scaling/data/order_control.jsonl
+H2_order_max_le12,28.791073260975033,"max over t<=12, %",edge-decode-thread-scaling/data/order_control.jsonl
+H2_order_n_le12,11,shared thread counts with t<=12,edge-decode-thread-scaling/data/order_control.jsonl
+H7_ondemand_worst_pct,23.701786960438564,"ondemand vs pinned, worst cell, % latency increase",edge-breakeven-speedup/later_runs/76_P15_duty_governor/results/duty_gov.jsonl
+H7_ondemand_median_pct,4.555419787153969,"ondemand vs pinned, median over cells, %",edge-breakeven-speedup/later_runs/76_P15_duty_governor/results/duty_gov.jsonl
+H7_ondemand_cells,24,ondemand cells,edge-breakeven-speedup/later_runs/76_P15_duty_governor/results/duty_gov.jsonl
+H7_schedutil_worst_pct,49.17353009121332,"schedutil vs pinned, worst cell, % latency increase",edge-breakeven-speedup/later_runs/76_P15_duty_governor/results/duty_gov.jsonl
+H7_schedutil_median_pct,2.059091674664737,"schedutil vs pinned, median over cells, %",edge-breakeven-speedup/later_runs/76_P15_duty_governor/results/duty_gov.jsonl
+H7_schedutil_cells,24,schedutil cells,edge-breakeven-speedup/later_runs/76_P15_duty_governor/results/duty_gov.jsonl
+H8c_idle_tps,27.042741499999998,"idle board, default spin policy, decode tok/s (mean of reps)",barrier-spin-crossover/data/pi-cortex-a76/default-comparison/
+H8c_hog_default_tps,4.312507,"two hogs, default spin policy, tok/s",barrier-spin-crossover/data/pi-cortex-a76/default-comparison/
+H8c_hog_sc0_tps,20.6151635,"two hogs, GOMP_SPINCOUNT=0, tok/s",barrier-spin-crossover/data/pi-cortex-a76/default-comparison/
+H8c_hog_sc0_loss_pct,23.76821891375176,"loss with hogs when spin-wait is off, %",barrier-spin-crossover/data/pi-cortex-a76/default-comparison/
+H11a_sm60_min,0.32141657042907595,"sm60: force_mmq/selected at batch 8, minimum over tables",llama-cpp-mmvq-crossover-data/raw
+H11a_sm60_max,0.48996326354228714,"sm60: force_mmq/selected at batch 8, maximum over tables",llama-cpp-mmvq-crossover-data/raw
+H11a_sm75_min,1.0739684712788244,"sm75: force_mmq/selected at batch 8, minimum over tables",llama-cpp-mmvq-crossover-data/raw
+H11a_sm75_max,1.485261191551994,"sm75: force_mmq/selected at batch 8, maximum over tables",llama-cpp-mmvq-crossover-data/raw
+H11a_sm80_min,0.8639581061877831,"sm80: force_mmq/selected at batch 8, minimum over tables",llama-cpp-mmvq-crossover-data/raw
+H11a_sm80_max,0.9870057419128544,"sm80: force_mmq/selected at batch 8, maximum over tables",llama-cpp-mmvq-crossover-data/raw
+H11a_sm86_min,1.4323878268899983,"sm86: force_mmq/selected at batch 8, minimum over tables",llama-cpp-mmvq-crossover-data/raw
+H11a_sm86_max,1.6066989848916957,"sm86: force_mmq/selected at batch 8, maximum over tables",llama-cpp-mmvq-crossover-data/raw
+H11a_sm89_min,0.9157070334091043,"sm89: force_mmq/selected at batch 8, minimum over tables",llama-cpp-mmvq-crossover-data/raw
+H11a_sm89_max,1.16054113558771,"sm89: force_mmq/selected at batch 8, maximum over tables",llama-cpp-mmvq-crossover-data/raw
+H11a_dc_min,0.32141657042907595,"four datacenter GPUs, minimum",llama-cpp-mmvq-crossover-data/raw
+H11a_dc_max,1.485261191551994,"four datacenter GPUs, maximum",llama-cpp-mmvq-crossover-data/raw

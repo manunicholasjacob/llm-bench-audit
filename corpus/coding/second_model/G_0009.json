@@ -1,0 +1,83 @@
+{
+ "doc_id": "G_0009",
+ "items": {
+  "I1": {
+   "code": 0,
+   "quotes": [],
+   "note": "No thread or core count."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": "No run-order statement; option order swap is a classifier input test."
+  },
+  "I3": {
+   "code": 1,
+   "quotes": [
+    "Headless keystroke benchmark across 788 word positions on Apple Silicon: **56 ms median** latency"
+   ],
+   "note": "Sec. 1; trials are distinct inputs, not repeated runs. Uncertain."
+  },
+  "I4": {
+   "code": 1,
+   "quotes": [
+    "91-minute meeting in 71.5–74.2 s."
+   ],
+   "note": "Linked README table; ranges read as min and max. Uncertain."
+  },
+  "I5": {
+   "code": 1,
+   "quotes": [
+    "Per keystroke: 56/102 ms vs 26/76 ms median/p95."
+   ],
+   "note": "Linked README, autocomplete row."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": "No thermal statement."
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": "No charging or power mode stated."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": "No clock or governor statement."
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": "Network block in one test is not performance isolation."
+  },
+  "I10": {
+   "code": 1,
+   "quotes": [
+    "26-minute meeting in 33.4 s warm and 59.8 s cold"
+   ],
+   "note": "Linked README, summaries row."
+  },
+  "I11": {
+   "code": 1,
+   "quotes": [
+    "EmbeddingGemma 2 `Q8_0`",
+    "half the download (0.31 vs 0.64 GB)"
+   ],
+   "note": "Linked README, semantic search row."
+  },
+  "I12": {
+   "code": 1,
+   "quotes": [
+    "About 85 tok/s decode on llama.cpp b10173."
+   ],
+   "note": "Linked README."
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": "Some input sizes given (about 20K tokens), but output length in tokens is not."
+  }
+ }
+}

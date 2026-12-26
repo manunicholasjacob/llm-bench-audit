@@ -1,0 +1,97 @@
+{
+  "doc_id": "A_0093",
+  "stratum": "A",
+  "rank": 93,
+  "key": "W7221054667",
+  "title": "DySCo: Dynamic Sharding for Collaborative Edge-Cloud LLM Inference with Depth-Synchronized Batching",
+  "year": 2026,
+  "venue_or_source": "arXiv",
+  "fulltext_url": "https://arxiv.org/pdf/2610.08268",
+  "fulltext_version": "arxiv v1",
+  "fulltext_sha256": "3413c3bc61296d01c4ab52b77ea586419640ca3fd94b4a95e73889c69da1af56",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "embedded_gpu",
+  "accelerator": "gpu",
+  "runtimes": "custom split-inference runtime (dyForward) over gRPC; framework not named",
+  "doc_type": "method_eval",
+  "n_devices": 6,
+  "items": {
+    "I1": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA rule: all model execution is on GPUs (Jetson Orin GPU, RTX GPUs) in bfloat16; no CPU compute stage reported (server threads are scheduler threads)"
+    },
+    "I2": {
+      "code": 1,
+      "evidence": "The order of conditions within each measurement point and the order of points within each sweep are randomized",
+      "location": "Sec. V-B2, Measurement protocol"
+    },
+    "I3": {
+      "code": 1,
+      "evidence": "error bars show one standard deviation over six trials.",
+      "location": "Fig. 10 caption; also Tables III-VII (6, 15, 30 trials)"
+    },
+    "I4": {
+      "code": 1,
+      "evidence": "Values are mean ± standard deviation; gain is relative to exact-match batching.",
+      "location": "Table VI caption"
+    },
+    "I5": {
+      "code": 1,
+      "evidence": "Lines show the median over 31 prompts; shaded regions span the 25th–75th percentiles.",
+      "location": "Fig. 9 caption"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, nvpmodel, MAXN, power saving, performance mode (Jetson Orin power mode not stated)"
+    },
+    "I8": {
+      "code": 1,
+      "evidence": "Clock locking may improve measurement consistency [31], but our A6000 test did not eliminate the effect",
+      "location": "Sec. V-C Discussion"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, other processes, quiet (only 'same containerized environment' and isolation from WAN variation)"
+    },
+    "I10": {
+      "code": 1,
+      "evidence": "we execute 80 short and 10 long inputs and exclude the first input of each group after a cut change as warm-up.",
+      "location": "Sec. V-B1, Latency decomposition"
+    },
+    "I11": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA rule: no quantized model measured (bfloat16 inference)"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build, PyTorch, transformers, CUDA, JetPack"
+    },
+    "I13": {
+      "code": 1,
+      "evidence": "supplies short prompts (16–128 tokens) for single-edge decode ... Single-edge requests generate exactly 64 tokens",
+      "location": "Sec. V-A, Models and workloads; Execution protocol"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "Device Jetson Orin RTX A2 RTX A5000 RTX A6000 GPU mem. Shared 16 GB 24 GB 48 GB CPU Cortex-A78AE",
+      "location": "Table II"
+    },
+    "I15": {
+      "code": 1,
+      "evidence": "The artifact repository for this work is publicly available at https://github.c om/Large-scale-Sustainable-Computing-LSC/dysco-artifact.",
+      "location": "Abstract"
+    }
+  },
+  "coder_notes": "Eligibility borderline: the only edge-class device is a Jetson Orin (variant not stated) running a 4-layer front shard of Qwen3.5-9B in edge-cloud split inference; other edges are workstation/datacenter RTX GPUs. I5 coded 1 on 25th-75th percentile band (not a tail percentile); I8 coded 1 on a clock-locking test on the A6000 cloud GPU."
+}

@@ -1,0 +1,18 @@
+{
+ "_note": "Published search patterns (Python regular expressions, case-insensitive) for the mechanical check of 'not stated' codes. A 0 code is confirmed when no pattern for the item matches the saved full text. I11 and I13 need two parts (format and size; input and output length); a 0 is confirmed when either part has no match. Patterns aim at the form of a qualifying statement (a term next to a value), so a match is a candidate statement, not proof of one.",
+ "I1": ["\\b(\\d+|one|two|three|four|six|eight|twelve|sixteen)\\s+(cpu\\s+)?(threads?|cores?)\\b", "threads?\\s*(=|:)\\s*\\d+", "-t\\s*\\d+\\b", "n_?threads", "num_threads", "set_num_threads", "taskset", "affinity"],
+ "I2": ["random(ly|ized|ised)?\\s+(order|orders|ordering|sequence)", "interleav", "counterbalanc", "shuffl\\w*\\s+(the\\s+)?(order|runs|configurations)", "order\\s+(effect|effects|of\\s+(the\\s+)?(runs|execution|experiments|measurements))", "alternat\\w*\\s+(between\\s+)?(runs|configurations)"],
+ "I3": ["\\b(\\d+|two|three|five|ten|twenty|fifty|hundred)\\s+(independent\\s+|repeated\\s+)?(runs|repetitions|trials|times|iterations|rounds|measurements)\\b", "averaged\\s+over", "repeated\\s+(\\d+|\\w+)\\s+times", "mean\\s+of\\s+\\d+"],
+ "I4": ["standard\\s+deviation", "\\bstd\\b", "\u00b1", "\\+/-", "error\\s+bars?", "confidence\\s+interval", "\\b95\\s*%", "interquartile", "\\biqr\\b", "variance", "min(imum)?\\s*(/|and)\\s*max"],
+ "I5": ["\\bp9[059]\\b", "\\bp99\\b", "percentile", "tail\\s+latenc", "\\bcdf\\b", "box\\s*plot", "violin", "histogram", "distribution\\s+of\\s+(the\\s+)?latenc"],
+ "I6": ["thermal", "throttl", "\u00b0\\s*c\\b", "degrees?\\s+celsius", "\\bcooling\\b", "heat\\s*sink", "\\bfan\\b", "cool[- ]?down"],
+ "I7": ["battery", "charg(ing|er|ed)\\b", "plugged", "power\\s+mode", "nvpmodel", "\\bmaxn\\b", "power[- ]saving", "low[- ]power\\s+mode", "\\bac\\s+power", "performance\\s+mode", "power\\s+plan"],
+ "I8": ["governor", "\\bdvfs\\b", "frequency\\s+scaling", "clock\\s+(speed|frequency|lock|locking)", "locked\\s+clocks?", "jetson_clocks", "\\bmhz\\b", "\\bghz\\b"],
+ "I9": ["background", "\\bidle\\b", "isolat", "pinn(ed|ing)", "taskset", "airplane", "other\\s+(processes|applications|apps)", "closed\\s+(all\\s+)?(apps|applications)", "quiescent"],
+ "I10": ["warm[- ]?up", "cold[- ]?start", "cold\\s+(cache|run)", "first\\s+(run|inference|token\\s+latency)", "load(ing)?\\s+time", "page\\s+cache", "preload", "discard\\w*\\s+(the\\s+)?first"],
+ "I11_format": ["\\bq[2-8]_[01k]", "\\biq[1-4]_", "\\bint[48]\\b", "\\b[2-8]-bit\\b", "\\bawq\\b", "\\bgptq\\b", "\\bw[48]a(8|16)\\b", "\\bnf4\\b", "\\bgguf\\b"],
+ "I11_size": ["\\b\\d+(\\.\\d+)?\\s*(gb|gib|mb|mib)\\b", "bits?\\s+per\\s+weight", "\\bbpw\\b"],
+ "I12": ["version", "\\bv\\d+\\.\\d+", "\\b\\d+\\.\\d+\\.\\d+\\b", "commit", "release", "\\bb\\d{4,5}\\b"],
+ "I13_input": ["(prompt|input|context|prefill)\\s+(length|size|lengths|sizes)", "\\d+\\s*(input|prompt)\\s+tokens", "context\\s+(length|window|size)", "\\bn_prompt\\b|\\b-p\\s*\\d+"],
+ "I13_output": ["(output|generation|decode|response)\\s+(length|lengths)", "\\d+\\s*(output|generated|new)\\s+tokens", "max_new_tokens", "n_predict", "\\b-n\\s*\\d+", "generat\\w+\\s+\\d+\\s+tokens"]
+}

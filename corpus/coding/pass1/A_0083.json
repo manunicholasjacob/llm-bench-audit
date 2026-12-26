@@ -1,0 +1,97 @@
+{
+  "doc_id": "A_0083",
+  "stratum": "A",
+  "rank": 83,
+  "key": "W7168414276",
+  "title": "HeteroMosaic: Exposing and Exploiting Heterogeneous Execution Opportunities for Energy-Efficient Edge LLM Inference",
+  "year": 2026,
+  "venue_or_source": "arXiv",
+  "fulltext_url": "https://arxiv.org/pdf/2607.12839",
+  "fulltext_version": "arxiv v4",
+  "fulltext_sha256": "df23bf27388f1177d50bc20c218b056824b1be3c46ca1aeede6ba12c6451640f",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "laptop_desktop",
+  "accelerator": "mixed",
+  "runtimes": "HeteroMosaic (PyTorch C++ + ROCm/HIP iGPU kernels + IRON NPU kernels); llama.cpp ROCm; FastFlowLM; Ryzen ONNX Hybrid Runtime (OGA)",
+  "doc_type": "method_eval",
+  "n_devices": 3,
+  "items": {
+    "I1": {
+      "code": 1,
+      "evidence": "AMD Ryzen™ AI 9 HX 370 use two work-dispatch threads, while the larger AMD Ryzen™ AI Max+ 395 uses three.",
+      "location": "Sec. 5.2.1"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 1,
+      "evidence": "Each point is averaged over 1024 GEMM runs, with error bars indicating variation across those repeated runs.",
+      "location": "Sec. 6.1, Fig. 7 (GEMM microbenchmarks)"
+    },
+    "I4": {
+      "code": 1,
+      "evidence": "Each point is averaged over 1024 GEMM runs, with error bars indicating variation across those repeated runs.",
+      "location": "Sec. 6.1, Fig. 7"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot, violin, histogram"
+    },
+    "I6": {
+      "code": 1,
+      "evidence": "the sustained-power regime, where the SoC has moved past short-lived turbo behavior and settles into a lower steady-state throughput under thermal and power",
+      "location": "Sec. 6.2.2 (decode results)"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, power saving, AC, performance mode, TDP (current measured 'using a lab bench power supply'; device power source/mode not stated explicitly)"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, locked (turbo/sustained DVFS behaviour described; no clock setting or explicit default-governor statement)"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, other processes, quiet"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Q4, INT4, W4A16, AWQ, GGUF, quant, bits per weight, bpw, GB, model size (AWQ W4A16 and Q4_K_S named; model size in bytes not stated)"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build (only 'llama.cpp commits from March 2026', no specific commit or version)"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, prefill, decode, output length, generated (prompt lengths 1024-16384 stated; decode output length not stated)"
+    },
+    "I14": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Ryzen, SoC, laptop, device names (processors AMD Ryzen AI 7 350 / 9 HX 370 / Max+ 395 named; host device models not stated)"
+    },
+    "I15": {
+      "code": 1,
+      "evidence": "The source code for HeteroMosaic is available at https://github. com/UIUC-ChenLab/heteroMosaic.",
+      "location": "Code Availability (before References)"
+    }
+  },
+  "coder_notes": "arXiv comment states accepted at MICRO 2026 (no journal-ref or DOI listed): has venue version: MICRO 2026 (per arXiv comment). I1 coded 1 on CPU work-dispatch thread count (compute on iGPU/NPU); I3/I4 rest on GEMM microbenchmarks; I12 coded 0 because only 'commits from March 2026' is given."
+}

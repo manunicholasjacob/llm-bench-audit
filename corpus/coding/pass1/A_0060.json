@@ -1,0 +1,97 @@
+{
+  "doc_id": "A_0060",
+  "stratum": "A",
+  "rank": 60,
+  "key": "arXiv:2605.20706",
+  "title": "Llamas on the Web: Memory-Efficient, Performance-Portable, and Multi-Precision LLM Inference with WebGPU",
+  "year": 2026,
+  "venue_or_source": "arXiv",
+  "fulltext_url": "https://arxiv.org/pdf/2605.20706",
+  "fulltext_version": "arxiv v1",
+  "fulltext_sha256": "9d2bb925e41db073ea154eb6d74c7acb766a606d651a2780593cc2dd5f3c10aa",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "mixed",
+  "accelerator": "gpu",
+  "runtimes": "llama.cpp WebGPU backend in browser (wllama, Chrome/Dawn, Safari); native llama.cpp CUDA/HIP/SYCL/Metal/Vulkan; WebLLM; Transformers.js",
+  "doc_type": "method_eval",
+  "n_devices": 16,
+  "items": {
+    "I1": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA rule I1: all reported numbers run on GPUs (WebGPU in the browser, native CUDA/HIP/SYCL/Metal/Vulkan); no CPU compute stage reported"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 1,
+      "evidence": "Each experiment is repeated 5 times and we report averaged results.",
+      "location": "Sec. 4"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR (medians across models per cluster only)"
+    },
+    "I5": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA rule I5: no latency metric reported; results are prefill/decode throughput (tok/s) and memory"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, low power mode, power saving (phones and laptops among the 16 devices)"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, other tabs, other processes, closed apps (fresh browser instance used for memory measurements only)"
+    },
+    "I10": {
+      "code": 1,
+      "evidence": "automates model loading, warmup runs, repeated execution, and collection of throughput statistics",
+      "location": "Sec. 4"
+    },
+    "I11": {
+      "code": 1,
+      "evidence": "Model Short Name Type Weights Filesize (GB) [...] q4_k_m q1_0 q4_k_m",
+      "location": "Table 3 (formats and file sizes per model)"
+    },
+    "I12": {
+      "code": 1,
+      "evidence": "At evaluation time these examples had not been updated to Transformers.js 4.0, so we manually updated them",
+      "location": "Sec. 5 footnote 6"
+    },
+    "I13": {
+      "code": 1,
+      "evidence": "Prefill measurements use an input prompt length of 512 tokens, while decode measurements generate 128 output tokens.",
+      "location": "Sec. 4"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "iPhone 17 Pro Max Snapdragon X Elite Galaxy S24 (Xclipse)",
+      "location": "Table 4 (Example Hardware)"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement (text says code is open source and merged into llama.cpp via pull requests; no repository, harness or data link given)"
+    }
+  },
+  "coder_notes": "16 GPUs across desktops, laptops and phones; RX 7900 XT (20 GB) exceeds the 16 GB bound but most devices qualify. I12 rests on the Transformers.js 4.0 version for the comparison framework; llama.cpp and browser versions not given. I14 judged on Table 4 examples (Galaxy S24 with Xclipse GPU); most devices are listed by GPU only."
+}

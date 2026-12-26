@@ -1,0 +1,97 @@
+{
+  "doc_id": "P_0073",
+  "stratum": "P",
+  "rank": 73,
+  "key": "W7223807052",
+  "title": "A retrieval-augmented generation system for Serbian military technical documentation using local language models",
+  "year": 2026,
+  "venue_or_source": "OTEH 2026 (12th International Scientific Conference on Defensive Technologies), Proceedings",
+  "fulltext_url": "https://doi.org/10.5937/oteh26090v",
+  "fulltext_version": "venue",
+  "fulltext_sha256": "9465ee73524c9a5ea4ed54127c4e650b957d03d2bafec81b38b2da3178b72cfb",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "laptop_desktop",
+  "accelerator": "gpu",
+  "runtimes": "Ollama (Metal backend)",
+  "doc_type": "method_eval",
+  "n_devices": 1,
+  "items": {
+    "I1": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA: LLM generation runs on the Apple M2 integrated GPU via Metal; no CPU compute stage for LLM inference reported (BM25 index build time is not LLM inference)"
+    },
+    "I2": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA: only one configuration (Gemma 3 4B on Apple M2) is measured"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over; mean is over 90 distinct queries, no repeated runs per condition stated"
+    },
+    "I4": {
+      "code": 1,
+      "evidence": "Generation time averages 44.7 � 31.8 seconds per query",
+      "location": "Sec. 4.3; Table 2"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot; only mean, SD and median reported"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, nvpmodel, MAXN, power saving, AC, performance mode; device type (laptop or desktop) not stated, no power mode stated"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, performance governor, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet; 'without internet connectivity' is not a background-load control"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA: no quantized model is stated as measured (no quantization format given; Discussion names quantization as future work); model size 3.3 GB stated"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build, b followed by digits; Ollama named without version"
+    },
+    "I13": {
+      "code": 1,
+      "evidence": "the top-k chunks (k = 5) are selected as context for answer generation",
+      "location": "Sec. 3.2 (input: k=5 chunks, avg 1,247 characters, Sec. 3.1); output: 'Answers average 621 characters in length', Sec. 4.3"
+    },
+    "I14": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: device names, SoC, Snapdragon, Dimensity, Apple M, Cortex, Jetson, RTX; 'Apple M2, 16 GB RAM' names the processor without a device model"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement; contribution 3 claims a publicly available benchmark but no link is given"
+    }
+  },
+  "coder_notes": "I13 coded 1 on lengths stated in characters (5 chunks of avg 1,247 chars in; avg 621 chars out), not tokens; borderline. I3 coded 0 because the 44.7 s mean is over 90 different queries, not repeated runs; borderline. sha256 follows fetch_fulltext.py (LF text); raw CRLF file bytes hash to af464a6fcefe6f54b0a7707d86cc3214aaa260dc2cc01d5e352ece0ee3a8fe49. fulltext_url inferred from the saved text (DOI or arXiv stamp); evidence pieces joined across two-column line breaks."
+}

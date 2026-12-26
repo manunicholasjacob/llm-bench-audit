@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0241",
+  "stratum": "P",
+  "rank": 241,
+  "key": "W7204221741",
+  "title": "HLIPIA:Efficient LLM On-Device Deployment Optimization with Hybrid Layer-Importance Pruning and Improved Adaptive Low Rank Adaptation",
+  "year": 2026,
+  "venue_or_source": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+  "fulltext_url": "",
+  "fulltext_version": "",
+  "fulltext_sha256": "",
+  "eligible": false,
+  "exclusion_reason": "C5: no free full text found (searched venue, arXiv, Semantic Scholar, OpenAlex)",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "IEEE TCAD article; OpenAlex and Semantic Scholar mark it closed; arXiv searches for HLIPIA and title words returned nothing."
+}

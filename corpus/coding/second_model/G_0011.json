@@ -1,0 +1,78 @@
+{
+ "doc_id": "G_0011",
+ "items": {
+  "I1": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA rule I1: all reported numbers run on GPU (-ngl 99); no CPU compute stage reported."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": "No run order statement."
+  },
+  "I3": {
+   "code": 0,
+   "quotes": [],
+   "note": "No repetition count written."
+  },
+  "I4": {
+   "code": 1,
+   "quotes": [
+    "| RTX 5080 | 16 GB / GDDR7 / 256 bit | 8297.36 ± 9.50 | 181.99 ± 0.42 |"
+   ],
+   "note": "Scoreboard tables."
+  },
+  "I5": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA rule I5: only throughput (t/s) reported, no latency metric."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": "No thermal information."
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": "Jetson and laptop GPUs listed; no power mode or charging state."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": "No clock or governor statement."
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": "No background load statement."
+  },
+  "I10": {
+   "code": 0,
+   "quotes": [],
+   "note": "No warm-up or cache state statement."
+  },
+  "I11": {
+   "code": 0,
+   "quotes": [],
+   "note": "Q4_0 format stated; model size in bytes or bits per weight not stated."
+  },
+  "I12": {
+   "code": 1,
+   "quotes": [
+    "| Chip | Memory | pp512 t/s | tg128 t/s | Commit | Thanks to |",
+    "| Jetson AGX Orin | 64 GB / LPDDR5 / 256 bit | 991.31 ± 1.15 | 33.58 ± 0.14 | c1b1876 |"
+   ],
+   "note": "llama.cpp with commit hash per row."
+  },
+  "I13": {
+   "code": 1,
+   "quotes": [
+    "| Chip | Memory | pp512 t/s | tg128 t/s | Commit | Thanks to |",
+    "| Chip | Memory | pp512 t/s | tg128 t/s | Commit | Thanks to |"
+   ],
+   "note": "pp512 = prompt 512, tg128 = 128 generated."
+  }
+ }
+}

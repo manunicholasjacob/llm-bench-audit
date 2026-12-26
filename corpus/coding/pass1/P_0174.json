@@ -1,0 +1,97 @@
+{
+  "doc_id": "P_0174",
+  "stratum": "P",
+  "rank": 174,
+  "key": "W7236677619",
+  "title": "Evaluating Lightweight SLMs for Cloud-Free Edge Sensing",
+  "year": 2026,
+  "venue_or_source": "Proceedings of the International Conference on AI Research",
+  "fulltext_url": "https://papers.academic-conferences.org/index.php/icair/article/download/5548/5180",
+  "fulltext_version": "venue",
+  "fulltext_sha256": "5c19c9fa3004d2b468940bdb3f2de267d6c851c0aa3c1ce269c2f966c27b19a1",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "sbc",
+  "accelerator": "cpu",
+  "runtimes": "llama.cpp (server, CPU Docker image)",
+  "doc_type": "benchmark_study",
+  "n_devices": 1,
+  "items": {
+    "I1": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: thread, core, -t, nthreads, num_threads, affinity, big cores (core counts given only as hardware spec; threads used not stated)"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence (models 'evaluated sequentially'; no randomization or order check)"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over (100 different test rows per model; no repeated runs or averaging statement for latency)"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR (standard deviation appears only for sensor data)"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot (latency reported as single values per model)"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl (temperature refers only to sampling temperature and sensor data)"
+    },
+    "I7": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA: Radxa Cubie A7A single-board computer has no battery and no selectable power mode is discussed"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, locked (only nominal core clocks 2.0/1.8 GHz in the hardware description)"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, other processes, quiet (a 'high-load period' is offered as a possible RAM artefact; no control stated)"
+    },
+    "I10": {
+      "code": 1,
+      "evidence": "starting with three warm-up inferences for the model to load data structures into CPU cache, allocate memory and initialise internal states.",
+      "location": "Sec. 3.2"
+    },
+    "I11": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Q4, INT4, GGUF, quant, K-quant, bits per weight, bpw, GB, MB, model size (Q4 / K-quant / 4-bit medium GGUF named; model file size or bpw not stated; MB values are RAM usage)"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build (llama.cpp CPU Docker image named without version or tag)"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, output length, generated (output capped at 120 tokens; input length in tokens not stated)"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "on the Radxa Cubie A7A. The board's CPU consists of a combination of two Cortex-A76 @ 2.0GHz performance cores and six Cortex-A55",
+      "location": "Sec. 3.2"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement (only the third-party dataset is public)"
+    }
+  },
+  "coder_notes": "Open-access venue PDF (ICAIR 2026 proceedings, CC BY-NC-ND) coded. I3 coded 0 because latency comes from 100 different test rows with no statement of repeated runs or averaging; I13 coded 0 because only the 120-token output cap is stated."
+}

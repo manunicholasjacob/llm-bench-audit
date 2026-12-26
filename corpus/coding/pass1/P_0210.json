@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0210",
+  "stratum": "P",
+  "rank": 210,
+  "key": "W4417109158",
+  "title": "TruScamBuster: Federated Latent-Thought Models for Zero-Shot Scam SMS Detection on Mobile Devices with Lightweight LLMs",
+  "year": 2025,
+  "venue_or_source": "Proceedings of the 2025 International Conference on Artificial Intelligence and its Applications (ACM)",
+  "fulltext_url": "",
+  "fulltext_version": "",
+  "fulltext_sha256": "",
+  "eligible": false,
+  "exclusion_reason": "C5-blocked: open access but automated retrieval blocked by a bot check",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "ACM gold OA (CC BY) per Semantic Scholar; dl.acm.org PDF returned a Cloudflare challenge (HTTP 403); no arXiv or author copy found."
+}

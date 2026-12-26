@@ -1,0 +1,82 @@
+{
+ "doc_id": "P_0262",
+ "items": {
+  "I1": {
+   "code": 1,
+   "quotes": [
+    "By default, the benchmark uses all available CPU cores"
+   ],
+   "note": "Section 5.4.6; M2 Ultra core count given in Section 3. Uncertain: inference is mainly on GPU."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I3": {
+   "code": 1,
+   "quotes": [
+    "during one inference run of Llama 70B across 26 quantized variants as measured on the M2 Ultra."
+   ],
+   "note": "Section 4.2; stated count is one run."
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "Latency reported; no percentile or distribution."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": "No charging state or power mode for the MacBook Pro or Macs."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I10": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I11": {
+   "code": 1,
+   "quotes": [
+    "models quantized at 2.625 bpw (Q2_K)",
+    "IQ1_M at 15.59 GB"
+   ],
+   "note": "Finding #2; Figure 3."
+  },
+  "I12": {
+   "code": 1,
+   "quotes": [
+    "we employ llama.cpp [27] [build d6d2c2ab]."
+   ],
+   "note": "Software setup."
+  },
+  "I13": {
+   "code": 1,
+   "quotes": [
+    "at context length 64 and token generation length of 10",
+    "at context length 64 and token generation length of 10"
+   ],
+   "note": "Figure 13 caption; Figure 3 caption also gives 2048 / 4096."
+  }
+ }
+}

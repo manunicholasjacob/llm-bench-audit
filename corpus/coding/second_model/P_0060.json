@@ -1,0 +1,75 @@
+{
+ "doc_id": "P_0060",
+ "items": {
+  "I1": {
+   "code": 0,
+   "quotes": [],
+   "note": "No thread or core count."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": "No order statement."
+  },
+  "I3": {
+   "code": 0,
+   "quotes": [],
+   "note": "No repetition count; 'repetitively' is used in the sense of respectively."
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": "No dispersion statistic."
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "Latency reported as single values."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": "No thermal statement."
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": "Phones; no charging or power mode stated."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": "No clock or governor statement."
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": "No background control stated."
+  },
+  "I10": {
+   "code": 1,
+   "quotes": [
+    "Note that the model loading time is not counted in the total time."
+   ],
+   "note": "Sec. 5.2 (R3)."
+  },
+  "I11": {
+   "code": 0,
+   "quotes": [],
+   "note": "Table 4 gives sizes in GB but only 16/8/4-bit precision, no exact quantization scheme. Uncertain."
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": "llama.cpp named without version or commit."
+  },
+  "I13": {
+   "code": 1,
+   "quotes": [
+    "all models are fed with the same\ntext prompt (41 tokens)",
+    "generate the response with the same length (stops at the 64th\ntoken)"
+   ],
+   "note": "Sec. 5.2."
+  }
+ }
+}

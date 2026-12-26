@@ -1,0 +1,97 @@
+{
+  "doc_id": "G_0027",
+  "stratum": "G",
+  "rank": 27,
+  "key": "https://edc.intel.com/content/www/kr/ko/products/performance/benchmarks/intel-core-ultra-processors-series-2_2/",
+  "title": "Intel Core Ultra Processors (Series 2) benchmarks",
+  "year": 2026,
+  "venue_or_source": "Intel benchmark page (Performance Index)",
+  "fulltext_url": "https://edc.intel.com/content/www/kr/ko/products/performance/benchmarks/intel-core-ultra-processors-series-2_2/",
+  "fulltext_version": "web page",
+  "fulltext_sha256": "22a8aa37fa7399334633b6c385457087c7bc0f4b4c8496364607c9a815d4eb79",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "laptop_desktop",
+  "accelerator": "mixed",
+  "runtimes": "OpenVINO GenAI LLM Bench 2025.4.1; UL Procyon 2.10.1523 with OpenVINO 2024.5; MLPerf Client 0.5.0",
+  "doc_type": "report",
+  "n_devices": 9,
+  "items": {
+    "I1": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: thread, core, -t, nthreads, num_threads, affinity, big cores (only processor specs such as 16C16T and HT Off; MLPerf Client and Procyon LLM rows do not name the compute unit, so NA not applied)"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot (TTFT reported as single values)"
+    },
+    "I6": {
+      "code": 1,
+      "evidence": "Thermal Solution: Air Cooled for all power and performance KPIs",
+      "location": "285H vs 185H configuration (row 'Graphics performance', referenced as 'Same as above' by ML Perf Client and Procyon LLM rows)"
+    },
+    "I7": {
+      "code": 1,
+      "evidence": "Power plan set to AC Balanced for all performance benchmarks except SYSmark 30 and CrossMark which are measured in AC BAPCo plan.",
+      "location": "285H/265H/265U reference configurations, applied to LLM rows via 'Same as above'"
+    },
+    "I8": {
+      "code": 1,
+      "evidence": "Intel Core Ultra 7 265H TDP=28W, HT Off, Turbo On",
+      "location": "configuration for OpenVINO GenAI LLM rows (DeepSeek, Phi-4-mini, Qwen3)"
+    },
+    "I9": {
+      "code": 1,
+      "evidence": "Operating System: Windows 11 with VBS, Defender, Tamper Protection enabled for power and performance benchmarks.",
+      "location": "reference configurations, applied to LLM rows via 'Same as above'"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Q4, INT4, INT8, GGUF, quant, bits per weight, bpw, GB, MB, model size (INT4 named, no model size)"
+    },
+    "I12": {
+      "code": 1,
+      "evidence": "As measured by OpenVINO GenAI LLM Bench 2025.4.1 As of February 2026",
+      "location": "configuration for OpenVINO GenAI LLM rows"
+    },
+    "I13": {
+      "code": 1,
+      "evidence": "Llama-3-8B (INT4). Beam: 1, BS: 1, Input: 1024, output: 128",
+      "location": "row '200H AI performance' (Core Ultra 9 285 vs 185H)"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "Intel Core Ultra 7 265H TDP=28W, HT Off, Turbo On; tested in LENOVO ThinkEdge SE60n",
+      "location": "configuration for OpenVINO GenAI LLM rows"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement"
+    }
+  },
+  "coder_notes": "Coded only the LLM rows (OpenVINO GenAI LLM rows, MLPerf Client, Procyon text generation, Llama-3-8B first-token row); speech, vision and SPEC rows ignored. I8 rests on the explicit 'Turbo On' setting (max-turbo GHz figures treated as nominal specs); I9 rests on the stated Defender/VBS state; n_devices counts systems behind LLM numbers and is approximate."
+}

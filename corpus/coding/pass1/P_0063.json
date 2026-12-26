@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0063",
+  "stratum": "P",
+  "rank": 63,
+  "key": "W7140277034",
+  "title": "Multi-Modal Fusion on the Edge: Real-Time Audio-Visual LLMs for Smart Devices",
+  "year": 2025,
+  "venue_or_source": "IEEE Global Conference on Wireless Computing and Networking (GCWCN)",
+  "fulltext_url": "",
+  "fulltext_version": "",
+  "fulltext_sha256": "",
+  "eligible": false,
+  "exclusion_reason": "C5: no free full text found (searched DOI landing page, Semantic Scholar and OpenAlex OA status: closed, arXiv API by title and abstract keywords, web search for author copy)",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "IEEE GCWCN 2025 paper; no preprint or author copy located."
+}

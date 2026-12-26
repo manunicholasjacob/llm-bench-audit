@@ -1,0 +1,97 @@
+{
+ "doc_id": "P_0143",
+ "stratum": "P",
+ "rank": 143,
+ "key": "W7114911041",
+ "title": "Distributed Computing with Language Models at the Edge: A Framework and Prototype",
+ "year": 2025,
+ "venue_or_source": "International Conference on the Internet of Things (IoT)",
+ "fulltext_url": "https://jyx.jyu.fi/bitstreams/c8c0f367-14d1-4fb4-8268-1cf49620772c/download",
+ "fulltext_version": "author copy",
+ "fulltext_sha256": "ae9b47a350600746ab01d5d4b8bdbf0c4ab67f0cdd3df4d539ae51947a7bf96d",
+ "eligible": true,
+ "exclusion_reason": "",
+ "device_class": "laptop_desktop",
+ "accelerator": "mixed",
+ "runtimes": "not stated",
+ "doc_type": "method_eval",
+ "n_devices": 1,
+ "items": {
+  "I1": {
+   "code": 0,
+   "evidence": "",
+   "location": "searched: thread, core, -t, nthreads, num_threads, affinity, big cores (only '32 cores' hardware description)"
+  },
+  "I2": {
+   "code": 0,
+   "evidence": "",
+   "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+  },
+  "I3": {
+   "code": 0,
+   "evidence": "",
+   "location": "searched: runs, repeat, trials, times, iterations, averaged over, mean"
+  },
+  "I4": {
+   "code": 0,
+   "evidence": "",
+   "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+  },
+  "I5": {
+   "code": 0,
+   "evidence": "",
+   "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot"
+  },
+  "I6": {
+   "code": 1,
+   "evidence": "We monitored system-level metrics during inference: CPU/GPU utilization (%), RAM usage (%), and CPU/GPU temperatures",
+   "location": "Sec. 5.3; temperatures reported in Tables 5-6"
+  },
+  "I7": {
+   "code": 0,
+   "evidence": "",
+   "location": "searched: battery, charg, plugged, power mode, power saving, AC, performance mode (laptop; no power state stated)"
+  },
+  "I8": {
+   "code": 0,
+   "evidence": "",
+   "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, locked"
+  },
+  "I9": {
+   "code": 1,
+   "evidence": "We monitored system-level metrics during inference: CPU/GPU utilization (%), RAM usage (%)",
+   "location": "Sec. 5.3; Tables 5-6"
+  },
+  "I10": {
+   "code": 0,
+   "evidence": "",
+   "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+  },
+  "I11": {
+   "code": "NA",
+   "evidence": "",
+   "location": "NA: no quantized model is stated as measured"
+  },
+  "I12": {
+   "code": 0,
+   "evidence": "",
+   "location": "searched: version, v0., commit, release, build; no inference runtime named"
+  },
+  "I13": {
+   "code": 0,
+   "evidence": "",
+   "location": "searched: prompt, input length, context, tokens, prefill, decode, output length, generated (prompts given as questions in Table 2, no token lengths)"
+  },
+  "I14": {
+   "code": 1,
+   "evidence": "All evaluations were conducted on a Lenovo ThinkBook 16p G5 IRX running Ubuntu 24.04.2 LTS. It is equipped with an Intel Core i9- 14900HX CPU",
+   "location": "Sec. 5.1"
+  },
+  "I15": {
+   "code": 0,
+   "evidence": "",
+   "location": "searched: github, code, artifact, available, zenodo, supplement"
+  }
+ },
+ "coder_notes": "ACM OA PDF blocked by bot check; coded the self-archived published version from the Jyvaskyla repository (fetch_fulltext.py got HTTP 503, so the PDF was downloaded with curl and converted with pdftotext -layout). I9 coded 1 on monitored CPU/GPU utilization during inference as a 'measured load level'; this is a loose reading. Pixel 8a was only a front end, not measured."
+}

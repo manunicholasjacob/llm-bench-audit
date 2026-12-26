@@ -1,0 +1,21 @@
+{
+  "doc_id": "G_0019",
+  "stratum": "G",
+  "rank": 19,
+  "key": "https://github.com/ggml-org/llama.cpp/discussions/14356",
+  "title": "Performance of llama.cpp on Android device",
+  "year": 2025,
+  "venue_or_source": "llama.cpp discussions",
+  "fulltext_url": "https://github.com/ggml-org/llama.cpp/discussions/14356",
+  "fulltext_version": "web page (GitHub Discussion opening post via gh api graphql)",
+  "fulltext_sha256": "da97421a5c8835ac14ebae5c356c4f674f1abf700536f11b723c52d5a78fab2c",
+  "eligible": false,
+  "exclusion_reason": "C2: resource list (papers, frameworks, apps, models); no measured performance number, only qualitative speed remarks",
+  "device_class": "phone_tablet",
+  "accelerator": "",
+  "runtimes": "llama.cpp",
+  "doc_type": "report",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "Saved text checked against a fresh gh api fetch: identical up to whitespace. Only \"speed in 8Elite is good, speed in 8Gen3 is not good\" (no number)."
+}

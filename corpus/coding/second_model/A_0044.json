@@ -1,0 +1,15 @@
+{"doc_id":"A_0044","items":{
+"I1":{"code":1,"quotes":["Thread-level parallelism (up to 8 threads) is managed\nthrough llama.cpp's built-in thread scheduling API"],"note":"Sec. 3.3."},
+"I2":{"code":0,"quotes":[],"note":""},
+"I3":{"code":0,"quotes":[],"note":"Five runs per setting refers to accuracy experiments; none stated for Table 4 performance."},
+"I4":{"code":0,"quotes":[],"note":"Dispersion given for accuracy only."},
+"I5":{"code":0,"quotes":[],"note":"Single latency values in Table 4."},
+"I6":{"code":0,"quotes":[],"note":""},
+"I7":{"code":0,"quotes":[],"note":"Phone; no charging or power mode."},
+"I8":{"code":0,"quotes":[],"note":""},
+"I9":{"code":0,"quotes":[],"note":""},
+"I10":{"code":0,"quotes":[],"note":"Memory mapping and lazy loading described; no warm-up or cache state for measurements."},
+"I11":{"code":1,"quotes":["enabling 4-bit quantization (Q4 K M) for efficient CPU and GPU execution.","our fine-tuned Menta (2.33 GB), Phi-4 Mini (2.40 GB), and Qwen-3 (2.30GB)"],"note":"Sec. 3.3."},
+"I12":{"code":0,"quotes":[],"note":"llama.cpp without version; GGUF V3 is a file format version."},
+"I13":{"code":0,"quotes":[],"note":"Dataset post token lengths given (Sec. 4.1); output length not stated."}
+}}

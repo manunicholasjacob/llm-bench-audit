@@ -1,0 +1,97 @@
+{
+  "doc_id": "P_0065",
+  "stratum": "P",
+  "rank": 65,
+  "key": "W4410823217",
+  "title": "Edge LLMs for Real-Time Contextual Understanding with Ground Robots",
+  "year": 2025,
+  "venue_or_source": "Proceedings of the AAAI Symposium Series",
+  "fulltext_url": "https://web.archive.org/web/20250930142023id_/https://ojs.aaai.org/index.php/AAAI-SS/article/download/35583/37738",
+  "fulltext_version": "venue",
+  "fulltext_sha256": "6773e7ba6a9c3180374528c2206176edd0c89673c7d93987d9867f264d36e952",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "embedded_gpu",
+  "accelerator": "gpu",
+  "runtimes": "PyTorch (\"RAM Usage with Torch\")",
+  "doc_type": "method_eval",
+  "n_devices": 3,
+  "items": {
+    "I1": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: thread, core (only the hardware spec \"up to 6 ARM v8.2 CPU cores\"), -t, nthreads, num_threads, affinity, big cores"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm (thermal camera/images only), temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": 1,
+      "evidence": "9.6 W 32.1 W 19.25 token/sec 1.2 sec Robot Battery 9.1 GB",
+      "location": "Table 2 (Power Source row: Robot Battery / External Power)"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle (only an idle-power measurement), isolat, pinn, taskset, airplane, other processes, quiet"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA: no quantized model is measured (quantization mentioned only as future work)"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build (only model version \"LLaVA 1.5\"; Torch without version)"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens (512-token limit applies to the BERT evaluation tokenizer), output length, generated"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "deployed on a Jetson Orin NX, a compact edge device featuring up to 6 ARM v8.2 CPU cores, an NVIDIA Ampere GPU with 1024",
+      "location": "Experimental Setting"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement"
+    }
+  },
+  "coder_notes": "AAAI OJS PDF is behind an Anubis bot check, so the venue PDF was taken from its Wayback Machine snapshot (30 Sep 2025); evidence checked against a non-layout extraction. Setup names a Jetson Orin NX but Table 2 reports Jetson Orin AGX (LLaVA 7B), Jetson Orin Nano (VILA 2.7B) and an RTX 4090 fog server; n_devices counts the Table 2 columns. I7 coded 1 on the Table 2 power-source row (robot battery vs external power); no nvpmodel mode stated. I1 coded 0 rather than NA because the text does not say the Jetson numbers are GPU-only. accelerator \"gpu\" is inferred from PyTorch on Jetson, not stated."
+}

@@ -1,0 +1,82 @@
+{
+ "doc_id": "A_0060",
+ "items": {
+  "I1": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA rule: all reported numbers are GPU (WebGPU/native GPU backends); no CPU compute stage."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I3": {
+   "code": 1,
+   "quotes": [
+    "experiment is repeated 5 times and we report averaged results."
+   ],
+   "note": "Sec. 4."
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": "Medians across models in figures; no dispersion described."
+  },
+  "I5": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA rule: no latency metric reported for inference (throughput and memory only; kernel compile time mentioned in passing)."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": "Laptops and phones evaluated; no charging or power mode stated."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": "Fresh browser instance for memory collection is not stated control of other activity."
+  },
+  "I10": {
+   "code": 1,
+   "quotes": [
+    "ing, warmup runs, repeated execution, and collection of throughput"
+   ],
+   "note": "Sec. 4."
+  },
+  "I11": {
+   "code": 1,
+   "quotes": [
+    "we specifically use q4_k_m model",
+    "Model Short Name Type Weights Filesize (GB)"
+   ],
+   "note": "Sec. 4 and Table 3."
+  },
+  "I12": {
+   "code": 1,
+   "quotes": [
+    "At evaluation time these examples had not been updated to Transformers.js 4.0, so we"
+   ],
+   "note": "Footnote 6; version given for a comparison framework only, none for llama.cpp/LlamaWeb."
+  },
+  "I13": {
+   "code": 1,
+   "quotes": [
+    "an input prompt length of 512 tokens, while decode measurements",
+    "generate 128 output tokens."
+   ],
+   "note": "Sec. 4."
+  }
+ }
+}

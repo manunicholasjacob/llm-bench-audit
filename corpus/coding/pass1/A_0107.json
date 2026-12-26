@@ -1,0 +1,97 @@
+{
+  "doc_id": "A_0107",
+  "stratum": "A",
+  "rank": 107,
+  "key": "W4403786771",
+  "title": "Small Language Models: Survey, Measurements, and Insights",
+  "year": 2024,
+  "venue_or_source": "arXiv",
+  "fulltext_url": "https://arxiv.org/pdf/2409.15790",
+  "fulltext_version": "arxiv v3",
+  "fulltext_sha256": "5aa1c902962a450dfb96aa208d6b148ef334144ea9bc2ef42a8df4180424ea21",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "mixed",
+  "accelerator": "mixed",
+  "runtimes": "llama.cpp",
+  "doc_type": "benchmark_study",
+  "n_devices": 4,
+  "items": {
+    "I1": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: thread, core, -t, nthreads, num_threads, affinity, big cores (smartphone runs on CPU; thread count not stated)"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot"
+    },
+    "I6": {
+      "code": 1,
+      "evidence": "Tests are conducted at 10-second intervals to mitigate potential thermal throttling issues.",
+      "location": "Sec. 4 Setup"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, nvpmodel, MAXN, power saving, performance mode (60-second interval 'to minimize the impact of power consumption'; no charging state or mode)"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, locked (DVFS named only as an explanation of observed latency rise)"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Q4_K_M, Q4_0, INT4, GGUF, quant, bits per weight, bpw, GB, MB, model size ('4-bit quantization' for all models; exact scheme and model file size not stated; MB values are runtime memory)"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build (llama.cpp named without version)"
+    },
+    "I13": {
+      "code": 1,
+      "evidence": "We set a standard prompt length of 50 and a token generation length of 50 unless specified otherwise.",
+      "location": "Sec. 4 Setup"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "Device Name Jetson Orin NX 16GB Pixel 7Pro Xiaomi 12S MEIZU 18Pro Specifications 1024-core NVIDIA Ampere architecture GPU with 32 tensor cores",
+      "location": "Table 3 (also Tensor G2, Snapdragon 8Gen1+, Snapdragon 888)"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement (linked SLM_Survey repo holds README and figures only, no scripts or raw measurement data)"
+    }
+  },
+  "coder_notes": "Survey with its own on-device measurements (Sec. 4): Jetson Orin NX 16GB (GPU) and three phones (CPU). Checked the linked GitHub repo: README and figure files only, so I15 coded 0."
+}

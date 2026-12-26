@@ -1,0 +1,97 @@
+{
+  "doc_id": "P_0244",
+  "stratum": "P",
+  "rank": 244,
+  "key": "W7134164480",
+  "title": "How Small Can You Go? Compact Language Models for On-Device Critical Error Detection in Machine Translation",
+  "year": 2025,
+  "venue_or_source": "IEEE International Conference on Big Data (BigData)",
+  "fulltext_url": "https://arxiv.org/pdf/2511.09748",
+  "fulltext_version": "arxiv v1",
+  "fulltext_sha256": "d5c7490966f0535d150b77dd3a09822c33ef5e787de576c74d5c815b7fad6875",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "laptop_desktop",
+  "accelerator": "gpu",
+  "runtimes": "Hugging Face transformers + accelerate (PyTorch MPS)",
+  "doc_type": "benchmark_study",
+  "n_devices": 1,
+  "items": {
+    "I1": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA: all reported numbers run under the Metal (MPS) GPU backend; no CPU compute stage reported"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 1,
+      "evidence": "Runs are repeated three times and averaged.",
+      "location": "Sec. IV-E"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR (Table VII gives averages only)"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot (single average latency per model)"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, nvpmodel, MAXN, power saving, AC, performance mode (MacBook power source / battery / power mode not stated)"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, performance governor, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet ('pinned memory' refers to dataloader memory, not CPU pinning; 'identical conditions' not specified)"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA: no quantized model measured (all models run 'in bfloat16 precision')"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build, b followed by digits (transformers and accelerate named without version in the paper; repo requirements.txt gives only lower bounds (transformers>=4.44))"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, prefill, decode, output length, generated (output stated ('restrict generation to <= 2 tokens') but input given only as a cap ('cap inputs at 1,024 tokens'), not the length behind the numbers)"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "All experiments were conducted locally on an Apple MacBook Pro M4 Pro with 24 GB unified memory and macOS Sequoia (2025).",
+      "location": "Sec. IV-E"
+    },
+    "I15": {
+      "code": 1,
+      "evidence": "The code is available at: https://github.com/muskaan712/ How-small-can-you-get",
+      "location": "p.1 footnote 1 (repo scripts include the latency/peak-memory timing code)"
+    }
+  },
+  "coder_notes": "Venue version (IEEE BigData 2025) paywalled; coded arXiv v1. Fine-tuning on an A100 is not a performance number; all inference numbers are on the MacBook Pro M4 Pro. I13 judged 0 because the input length is a cap only."
+}

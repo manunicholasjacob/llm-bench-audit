@@ -1,0 +1,63 @@
+# llm-bench-audit
+
+Data and code for "Checkable model-made codes for literature audits, with a worked example on on-device LLM
+benchmarks": 60 reports of on-device language-model performance (2024 to 2026), coded for 13 measurement conditions,
+with evidence attached to every code.
+
+## Check the numbers
+
+    pip install -r requirements.txt
+    python check.py
+
+This takes under a minute. It reruns the analysis in a temporary directory, compares every generated value and table with
+the ones in the paper (`expected/`), and runs separate recomputations. It ends with `PASS` or a list of failures.
+
+## How the documents were coded
+
+Large language models did the coding. Claude Opus 5.5 coded every document from its full text and repeated 12 of them
+without access to the first codes. Claude Sonnet 5.6 then coded all 60 without seeing any earlier code. Claude Opus 5.6
+settled the differences by rereading the passages against the codebook. Every change is logged with its reason in
+`data/reconciliation.csv`.
+
+## Contents
+
+| Path | Content |
+|---|---|
+| `PROTOCOL.md`, `CODEBOOK.md` | Search, selection and coding rules, with dated changes |
+| `corpus/order_*.csv`, `corpus/frame_*.csv` | Sampling frames in their random order |
+| `corpus/screening_log.csv` | Decision and reason for every record screened |
+| `corpus/coding/` | Coding records: `pass1` (first pass), `pass2` (repeat of 12), `second_model` |
+| `corpus/exceptions/` | Reason given for every search match on a code of 0 |
+| `data/codes_final.csv` | Final codes, one row per document |
+| `data/reconciliation.csv` | Every change from the first pass, with reason |
+| `data/ambiguous_cells.csv` | Codes the codebook leaves open, with the other reading |
+| `data/search_terms.json` | Search patterns per item |
+| `data/exception_sentences.csv` | Each match with a few words of context and its reason |
+| `analysis/`, `verify/` | Analysis scripts and separately written recomputations |
+| `evidence/` | Raw measurements behind Table S2, and `table_s2.py`, which recomputes them |
+| `expected/` | Values and tables as used in the paper |
+
+Codes are 1 (stated), 0 (not stated) or NA (not applicable). Document identifiers give the frame (P peer-reviewed, A
+preprint, G vendor or community) and the position in the random order.
+
+## What is not included
+
+- **Full texts.** They belong to their publishers. Each coding record gives the URL and the SHA-256 of the text that was
+  coded (LF line endings).
+- **Abstracts and raw API responses.** The frames list identifiers, titles and links; `corpus/search.py` holds the
+  queries.
+- **Longer passages.** Evidence spans are at most about 25 words, and matches carry up to four words on each side.
+- **Local file paths** in some measurement files were cut to the file name.
+
+To rerun the quote check, the search-list check and the wrong-document test, save the texts with
+`python corpus/fetch_fulltext.py <doc_id> <url>`, then run `analysis/mechanical_check.py` and `analysis/gate_tests.py`.
+Pages may have changed since December 2026, so compare the SHA-256 first.
+
+## Licence
+
+Code: MIT (`LICENSE`). Data and documentation: CC BY 4.0 (`LICENSE-DATA`). Quoted spans and titles remain the property of
+their authors and publishers and are included for verification only.
+
+## Citation
+
+Please cite the archived copy: https://doi.org/10.5281/zenodo.25665699. See `CITATION.cff`.

@@ -1,0 +1,80 @@
+{
+ "doc_id": "G_0029",
+ "items": {
+  "I1": {
+   "code": 0,
+   "quotes": [],
+   "note": "Device core count (8) is given; threads or cores used are not stated."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": "Two configurations compared; no order statement."
+  },
+  "I3": {
+   "code": 1,
+   "quotes": [
+    "Runs / Warmup\n20/5"
+   ],
+   "note": "Evaluation conditions."
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "Only p50 latency."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": "Phone; no charging or power mode stated."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I10": {
+   "code": 1,
+   "quotes": [
+    "Warmup runs 5"
+   ],
+   "note": "Evaluation conditions."
+  },
+  "I11": {
+   "code": 1,
+   "quotes": [
+    "The model was quantized with llama.cpp's native Q4_K_M k-quant recipe",
+    "Model Size\n1,182.8 MB"
+   ],
+   "note": ""
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": "llama.cpp named without version or commit."
+  },
+  "I13": {
+   "code": 1,
+   "quotes": [
+    "Prompt length\n128",
+    "Generation length\n128"
+   ],
+   "note": ""
+  }
+ }
+}

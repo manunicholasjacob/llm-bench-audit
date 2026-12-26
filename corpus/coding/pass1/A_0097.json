@@ -1,0 +1,97 @@
+{
+  "doc_id": "A_0097",
+  "stratum": "A",
+  "rank": 97,
+  "key": "W7252412857",
+  "title": "Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory",
+  "year": 2026,
+  "venue_or_source": "arXiv",
+  "fulltext_url": "https://arxiv.org/pdf/2612.21580",
+  "fulltext_version": "arxiv v1",
+  "fulltext_sha256": "e6dc22fff3dcd91a72bc3ae2e022737e908b311fda38709b5a360f36f5852512",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "embedded_gpu",
+  "accelerator": "gpu",
+  "runtimes": "vLLM 0.13.0 (desktop RTX 4090); TensorRT-Edge-LLM (Jetson AGX Orin)",
+  "doc_type": "method_eval",
+  "n_devices": 2,
+  "items": {
+    "I1": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA rule: LLM inference runs on GPUs only (vLLM on RTX 4090; TensorRT-Edge-LLM on Jetson AGX Orin); no CPU compute stage reported"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence (order hits refer to data/prompt order)"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over (latency 'averaged over queries', energy 'averaged over the ten samples' = dataset samples, no repeated runs)"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p50, p90, p95, p99, percentile, tail, CDF, distribution, box plot (mean latency only)"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C (only sampling temperature)"
+    },
+    "I7": {
+      "code": 1,
+      "evidence": "We additionally evaluate on Jetson AGX Orin in 50 W mode, using INT4-AWQ Qwen3-4B with TensorRT-Edge-LLM.",
+      "location": "Sec. 4.1, On-device evaluation"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, other processes, quiet (background hits refer to the method's own background construction)"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard (cold/warm hits refer to memory regions; KV-cache hits to token accounting)"
+    },
+    "I11": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Q4, INT4, AWQ, GGUF, quant, bits per weight, bpw, GB, MB, model size (INT4-AWQ stated; model size in bytes not stated)"
+    },
+    "I12": {
+      "code": 1,
+      "evidence": "Desktop experiments use Qwen34B(Team 2025) served by vLLM 0.13.0(Kwon et al. 2023) on a single NVIDIA RTX 4090",
+      "location": "Sec. 4.1"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, prefill, decode, output length, generated (retrieval token budgets/region sizes given; output length not stated)"
+    },
+    "I14": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Jetson, Orin, RTX, Ampere, Cortex, SoC (device 'Jetson AGX Orin' and GPU 'RTX 4090' named, but no device with its processor stated together)"
+    },
+    "I15": {
+      "code": 1,
+      "evidence": "Code is available at https://github.com/N-E-E/Build-On-Recall.",
+      "location": "Abstract"
+    }
+  },
+  "coder_notes": "has venue version: AAAI 2027 (per arXiv comment 'Accepted at AAAI 2027'; no journal-ref/DOI listed). Edge eligibility rests on the Jetson AGX Orin evaluation; RTX 4090 (24 GB) desktop results are outside C3. I14 coded 0 because 'Jetson AGX Orin' is given without a separate SoC/CPU/GPU description."
+}

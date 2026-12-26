@@ -1,0 +1,21 @@
+{
+ "doc_id": "P_0131",
+ "stratum": "P",
+ "rank": 131,
+ "key": "W7225466089",
+ "title": "Heterogeneous Large Language Model Inference on the Closed iOS Mobile Platform: Workload Phase Structure, Placement Constraints and a Strategy Selection Criterion",
+ "year": 2026,
+ "venue_or_source": "Программные системы и вычислительные методы",
+ "fulltext_url": "https://en.nbpublish.com/library_read_article.php?id=82065",
+ "fulltext_version": "venue",
+ "fulltext_sha256": "cd365e06cb72f293648d28585df037730f4be049b7462cee1c3064e335dd3f09",
+ "eligible": false,
+ "exclusion_reason": "C2: measurements are on synthetic decoder stacks with attention and positional encodings omitted (Sec. 8, Sec. 10), not a generative transformer language model",
+ "device_class": "laptop_desktop",
+ "accelerator": "mixed",
+ "runtimes": "Core ML (coremltools 9.0), Metal",
+ "doc_type": "benchmark_study",
+ "n_devices": 1,
+ "items": {},
+ "coder_notes": "Uncertain C2 call: stacks reproduce Qwen2.5-0.5B and Llama-3.2-1B linear-layer geometry (352M/940M params) on an Apple M5 MacBook Pro and report call latency, but contain no attention and generate no tokens. Coded text is the publisher's English page (article originally Russian; page saved decoded from cp1251)."
+}

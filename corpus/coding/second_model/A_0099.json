@@ -1,0 +1,77 @@
+{
+ "doc_id": "A_0099",
+ "items": {
+  "I1": {
+   "code": 1,
+   "quotes": [
+    "FLOPS measured by Giga for 4 threads and 8 threads are listed separately."
+   ],
+   "note": "Table 6 caption; Figure 3b."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I3": {
+   "code": 0,
+   "quotes": [],
+   "note": "Run count for performance numbers not stated; '100 inference iterations' appears only for perplexity."
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "TTLM and TTFT reported; no percentile or distribution."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": "Phone and laptop; no charging state or power mode given."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": "Clock figures are hardware specifications (CPU/GPU GHz, MHz); no setting or governor stated. Borderline."
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I10": {
+   "code": 1,
+   "quotes": [
+    "TTLM (Time to load model) represents the time required for the device to load the complete model"
+   ],
+   "note": "Section 4.2; load time reported separately (Figure 5a)."
+  },
+  "I11": {
+   "code": 1,
+   "quotes": [
+    "quantization schemes (e.g., Q4 0, Q5 0, Q5 1)",
+    "q5 0 5 3.9G 6.6G"
+   ],
+   "note": "Algorithm description and Table 5."
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": "llama.cpp named without version or commit."
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  }
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "I2_below_10pct": {
+  "stated": 0,
+  "n": 58,
+  "flips_needed": 6,
+  "exceptions_available": 7,
+  "flips_as_share_of_zeros": 0.10344827586206896
+ },
+ "I8_below_10pct": {
+  "stated": 3,
+  "n": 60,
+  "flips_needed": 3,
+  "exceptions_available": 15,
+  "flips_as_share_of_zeros": 0.05263157894736842
+ },
+ "I9_below_10pct": {
+  "stated": 3,
+  "n": 60,
+  "flips_needed": 3,
+  "exceptions_available": 42,
+  "flips_as_share_of_zeros": 0.05263157894736842
+ },
+ "I5_below_10pct": {
+  "stated": 3,
+  "n": 55,
+  "flips_needed": 3,
+  "exceptions_available": 6,
+  "flips_as_share_of_zeros": 0.057692307692307696
+ },
+ "median_completeness_reaches_one_third": {
+  "current_median": 0.16025641025641024,
+  "flips_needed": 37,
+  "share_of_zero_cells": 0.06228956228956229
+ },
+ "peer_vs_preprint_flips_to_p05": {
+  "I1": 4,
+  "I2": 3,
+  "I3": 3,
+  "I4": 5,
+  "I5": 3,
+  "I6": 3,
+  "I7": 6,
+  "I8": 5,
+  "I9": 4,
+  "I10": 3,
+  "I11": 4,
+  "I12": 4,
+  "I13": 4
+ },
+ "peer_vs_preprint_min_flips": 3
+}

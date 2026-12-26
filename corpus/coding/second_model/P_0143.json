@@ -1,0 +1,15 @@
+{"doc_id":"P_0143","items":{
+"I1":{"code":0,"quotes":[],"note":"CPU core count of the laptop given; threads or cores used not stated."},
+"I2":{"code":0,"quotes":[],"note":""},
+"I3":{"code":0,"quotes":[],"note":"No number of runs stated."},
+"I4":{"code":0,"quotes":[],"note":""},
+"I5":{"code":0,"quotes":[],"note":"Single latency values per cell."},
+"I6":{"code":1,"quotes":["utilization (%), RAM usage (%), and CPU/GPU temperatures (°C)."],"note":"Sec. 5.3, Tables 5 and 6."},
+"I7":{"code":0,"quotes":[],"note":"Laptop; no power state or mode."},
+"I8":{"code":0,"quotes":[],"note":""},
+"I9":{"code":0,"quotes":[],"note":""},
+"I10":{"code":0,"quotes":[],"note":""},
+"I11":{"code":"NA","quotes":[],"note":"NA rule I11: no quantized model is described as measured; quantization mentioned only generally."},
+"I12":{"code":0,"quotes":[],"note":"No inference framework version."},
+"I13":{"code":0,"quotes":[],"note":"Example prompts; no token lengths."}
+}}

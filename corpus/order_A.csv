@@ -1,0 +1,1155 @@
+rank,key,title,date,venue_or_source,link
+1,arXiv:2511.12860,Dissecting and Re-architecting 3D NAND Flash PIM Arrays for Efficient Single-Batch Token Generation in LLMs,2025-11-17,arXiv,https://arxiv.org/abs/2511.12860
+2,W7224808757,Blind Spots: Where Small Language Models Fall Behind Frontier Models on Terminal Tasks,2026-10-28,arXiv,https://doi.org/10.48550/arxiv.2610.39006
+3,arXiv:2612.28692,DeciTrain: Scheduling Decentralized LLM Training with Specialized Decision Models,2026-12-17,arXiv,https://arxiv.org/abs/2612.28692
+4,W7207566876,AceSpec: An Asymmetric Edge-Cloud Collaborative Framework for Communication-Efficient LLM Inference,2026-09-02,arXiv,https://doi.org/10.48550/arxiv.2609.02514
+5,arXiv:2412.00447,ATP-LLaVA: Adaptive Token Pruning for Large Vision Language Models,2024-11-30,arXiv,https://arxiv.org/abs/2412.00447
+6,W7160903899,PAAC: Privacy-Aware Agentic Device-Cloud Collaboration,2026-05-09,arXiv,https://doi.org/10.48550/arxiv.2605.08646
+7,arXiv:2604.06664,Foundry: Template-Based CUDA Graph Context Materialization for Fast LLM Serving Cold Start,2026-04-08,arXiv,https://arxiv.org/abs/2604.06664
+8,W7202388419,Ready Cohorts: Bounding GPU Opportunity and Avoiding Host Round Trips in LLM-Agent Control,2026-08-12,arXiv,https://doi.org/10.48550/arxiv.2608.12123
+9,W7221113101,KDFP: A first-principles approach to knowledge distillation in large language models,2026-10-07,arXiv,https://doi.org/10.48550/arxiv.2610.10854
+10,arXiv:2607.22713,SEGRA: A Structured Experience Guided Reasoning Agent for Property Graph Question Answering,2026-07-21,arXiv,https://arxiv.org/abs/2607.22713
+11,arXiv:2608.00100,SPARC-Rad: A Multimodal Benchmark Dataset and Evaluation Pipeline for Spatial and Anatomical Reasoning in Radiology Vision-Language Models,2026-07-30,arXiv,https://arxiv.org/abs/2608.00100
+12,W4417307874,Unifying Block-wise PTQ and Distillation-based QAT for Progressive Quantization toward 2-bit Instruction-Tuned LLMs,2025-06-10,arXiv,https://doi.org/10.48550/arxiv.2506.09104
+13,arXiv:2612.32566,Weight-Space Model Pruning,2026-12-19,arXiv,https://arxiv.org/abs/2612.32566
+14,W7164615872,Effiziente lokale LLM-basierte Chatbots auf CPU-basierten Embedded Systems,2026-01-01,Opus-HSO (Offenburg University of Applied Sciences),https://opus.hs-offenburg.de/frontdoor/index/index/docId/12674
+15,W7209622811,"LLM vid nätverkskanten: En jämförande bedömning av lokal inferens på mobila enheter : Utvärdering av prestanda, effektivitet och genomförbarhet för lokala kontra molnbaserade språkmodeller på mobila enheter",2026-01-01,Högskolan Kristianstad Publikationer,http://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-386414
+16,W7167622315,"AdaptiveSD A Stability-Aware, Runtime-Adaptive Speculative Decoding Framework with Multi-Policy Orchestration for CPU-Constrained LLM Inference",2026-07-04,arXiv,https://doi.org/10.48550/arxiv.2607.03876
+17,arXiv:2609.29492,QEVOLVE-Bench: A Seed Benchmark for Quantum SDK Evolution and Repair Planning,2026-08-25,arXiv,https://arxiv.org/abs/2609.29492
+18,W4416042267,Megrez-Omni Technical Report,2025-02-19,arXiv,https://doi.org/10.48550/arxiv.2502.15803
+19,W7160835620,Learning Agent Routing From Early Experience,2026-05-08,arXiv,https://doi.org/10.48550/arxiv.2605.07180
+20,W7160964673,EdgeFlowerTune: Evaluating Federated LLM Fine-Tuning Under Realistic Edge System Constraints,2026-05-09,arXiv,https://doi.org/10.48550/arxiv.2605.08636
+21,W7125493536,Bridging the Perception Gap: A Lightweight Coarse-to-Fine Architecture for Edge Audio Systems,2026-01-22,arXiv,https://doi.org/10.48550/arxiv.2601.15676
+22,arXiv:2612.13607,TraCT: Disaggregated LLM Serving with CXL Shared Memory KV Cache at Rack Scale,2026-12-08,arXiv,https://arxiv.org/abs/2612.13607
+23,arXiv:2510.05943,EARL: Efficient Agentic Reinforcement Learning Systems for Large Language Models,2025-10-07,arXiv,https://arxiv.org/abs/2510.05943
+24,W7152384572,Fast-dVLM: Efficient Block-Diffusion VLM via Direct Conversion from Autoregressive VLM,2026-04-08,arXiv,https://doi.org/10.48550/arxiv.2604.06832
+25,W7163852374,Conversational Generative AI Framework for Robot Control: Natural Language Understanding with Distributed Language and Vision Models : A Distributed Framework for Collaborative Manipulation with Explicit User Confirmation,2026-01-01,Tampere University Institutional Repository (Tampere University),https://trepo.tuni.fi/handle/10024/236544
+26,arXiv:2608.28726,Pro-Router: Token-Aware Progressive Model Routing with Adaptive Edge-Cloud Collaboration for Efficient Multimodal LLM Inference,2026-08-28,arXiv,https://arxiv.org/abs/2608.28726
+27,arXiv:2610.38329,A Case Study of a Multi-Agent Kernel-Optimization Loop That Learns a New AI Accelerator,2026-10-28,arXiv,https://arxiv.org/abs/2610.38329
+28,arXiv:2604.26388,SplitFT: An Adaptive Federated Split Learning System For LLMs Fine-Tuning,2026-04-29,arXiv,https://arxiv.org/abs/2604.26388
+29,W7164386745,Defense Against Prompt Inversion Attacks: An Information-Theoretic Approach for LLM Collaborative Inference,2026-06-10,arXiv,https://doi.org/10.48550/arxiv.2606.11592
+30,arXiv:2608.15975,A Scalable Pipeline for LLM-Teacher Distillation Labeling: Work-Stealing Job Scheduling and Memory-Aware GPU Concurrency,2026-08-17,arXiv,https://arxiv.org/abs/2608.15975
+31,arXiv:2507.14715,Exploring the Dynamic Scheduling Space of Real-Time Generative AI Applications on Emerging Heterogeneous Systems,2025-07-19,arXiv,https://arxiv.org/abs/2507.14715
+32,W7171857237,"Think Short, Defer Smart, Act, and Repeat: Calibrated Reasoning and Uncertainty-Aware Deferral for Edge LLM Agents",2026-07-29,arXiv,https://doi.org/10.48550/arxiv.2607.26865
+33,arXiv:2509.24436,EOE: Evolutionary Optimization of Experts for Training Language Models,2025-09-29,arXiv,https://arxiv.org/abs/2509.24436
+34,W7132683803,A comparison between large language model-powered agents and guided approaches in penetration testing scenarios,2024-01-01,FH JOANNEUM ePUB,
+35,W7252789638,"Design, Building and Optimisation of Raspberry Pi Cluster: Development of a Self-hosted Private Cloud",2026-01-01,Theseus (Ammattikorkeakoulujen),
+36,W7223839468,AIPC: Evidence-Guided Agent Workflows for PyTorch Project Deployment,2026-10-26,arXiv,https://doi.org/10.48550/arxiv.2610.34890
+37,W7242294538,DecideSQL: Probabilistic Semantic Query Processing with Decision Models,2026-12-01,arXiv,https://doi.org/10.48550/arxiv.2612.00962
+38,W7216186006,MOMAT: Mixture of Multiple Atlases for Low-Power Jailbreak Defense of Quantized LLMs,2026-10-01,arXiv,https://doi.org/10.48550/arxiv.2610.01058
+39,W7154734763,"Pushing the Limits of On-Device Streaming ASR: A Compact, High-Accuracy English Model for Low-Latency Inference",2026-04-16,arXiv,https://doi.org/10.48550/arxiv.2604.14493
+40,arXiv:2401.04044,FFSplit: Split Feed-Forward Network For Optimizing Accuracy-Efficiency Trade-off in Language Model Inference,2024-01-08,arXiv,https://arxiv.org/abs/2401.04044
+41,arXiv:2609.35065,TempoKV: Timely Staging of LLM KV Caches for Memory-Semantic Flash,2026-09-28,arXiv,https://arxiv.org/abs/2609.35065
+42,W7239971127,Otimizar Interação por Voz num Dispositivo de Computação de Borda com Poucos Recursos para Saúde Digital,2026-10-08,"Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)",https://hdl.handle.net/10316/124643
+43,arXiv:2612.10463,Sillage: Fast Serving of Block-Diffusion Mixture-of-Experts Language Models,2026-12-07,arXiv,https://arxiv.org/abs/2612.10463
+44,W4417009330,Menta: A Small Language Model for On-Device Mental Health Prediction,2025-12-02,arXiv,https://doi.org/10.48550/arxiv.2512.02716
+45,arXiv:2604.15379,Fleet: Hierarchical Task-based Abstraction for Megakernels on Multi-Die GPUs,2026-04-15,arXiv,https://arxiv.org/abs/2604.15379
+46,W7133358359,HAVEN: High-Bandwidth Flash Augmented Vector Engine for Large-Scale Approximate Nearest-Neighbor Search Acceleration,2026-03-01,arXiv,https://doi.org/10.48550/arxiv.2603.01175
+47,arXiv:2610.28702,"Multi-agent LLMs on the Cloud-Edge-IoT Continuum: A Systematic Mapping Study on Architectures, Deployment, and Evaluation",2026-10-20,arXiv,https://arxiv.org/abs/2610.28702
+48,arXiv:2602.19297,Automated Generation of Microfluidic Netlists using Large Language Models,2026-02-22,arXiv,https://arxiv.org/abs/2602.19297
+49,W7161697739,Lever: Speculative LLM Inference on Smartphones,2026-05-16,arXiv,https://doi.org/10.48550/arxiv.2605.16786
+50,arXiv:2612.15217,OTKnow: Measuring Closed-Book Factual Knowledge of Operational Technology Devices in LLMs,2026-12-09,arXiv,https://arxiv.org/abs/2612.15217
+51,W7123614891,PriceSeer: Evaluating Large Language Models in Real-Time Stock Prediction,2026-01-01,arXiv,https://doi.org/10.48550/arxiv.2601.06088
+52,arXiv:2502.14882,CalibQuant: 1-Bit KV Cache Quantization for Multimodal LLMs,2025-02-15,arXiv,https://arxiv.org/abs/2502.14882
+53,W7160150330,"Silicon Showdown: Performance, Efficiency, and Ecosystem Barriers in Consumer-Grade LLM Inference",2026-05-01,arXiv,https://doi.org/10.48550/arxiv.2605.00519
+54,arXiv:2501.02438,Efficient Deployment of Large Language Models on Resource-constrained Devices,2025-01-05,arXiv,https://arxiv.org/abs/2501.02438
+55,arXiv:2606.00046,When Jokes Cross the Line: Analyzing Regular Humor and Dark Humor in YouTube Shorts,2026-04-30,arXiv,https://arxiv.org/abs/2606.00046
+56,W7129680073,GLIMPSE : Real-Time Text Recognition and Contextual Understanding for VQA in Wearables,2026-02-13,arXiv,https://doi.org/10.48550/arxiv.2602.13479
+57,arXiv:2604.24785,Cloud to Edge: Benchmarking LLM Inference On Hardware-Accelerated Single-Board Computers,2026-04-24,arXiv,https://arxiv.org/abs/2604.24785
+58,W7160905788,GELATO: Generative Entropy- and Lyapunov-based Adaptive Token Offloading for Device-Edge Speculative LLM Inference,2026-05-11,arXiv,https://doi.org/10.48550/arxiv.2605.10124
+59,arXiv:2604.21399,A Task Decomposition and Planning Framework for Efficient LLM Inference in AI-Enabled WiFi-Offload Networks,2026-04-23,arXiv,https://arxiv.org/abs/2604.21399
+60,arXiv:2605.20706,"Llamas on the Web: Memory-Efficient, Performance-Portable, and Multi-Precision LLM Inference with WebGPU",2026-05-20,arXiv,https://arxiv.org/abs/2605.20706
+61,arXiv:2611.22215,Communicate the Change: Efficient Expert Parallelism via Activation Compression,2026-11-17,arXiv,https://arxiv.org/abs/2611.22215
+62,W4417051585,MVDRAM: Enabling GeMV Execution in Unmodified DRAM for Low-Bit LLM Acceleration,2025-03-31,arXiv,https://doi.org/10.48550/arxiv.2503.23817
+63,W4404313879,EACO-RAG: Towards Distributed Tiered LLM Deployment using Edge-Assisted and Collaborative RAG with Adaptive Knowledge Update,2024-10-27,arXiv,https://doi.org/10.48550/arxiv.2410.20299
+64,W7169779841,"From Feasibility to Desirability: Plan, Learn, Adapt (PLA) Framework for Personalized On-Device Itinerary Generation",2026-07-17,arXiv,https://doi.org/10.48550/arxiv.2607.15552
+65,W7165981348,Toward Embedded Vision-Language Perception for Long-Term Autonomous Robots via Training-Free Token Pruning,2026-06-01,HAL,https://univ-evry.hal.science/hal-05664414v1/file/LoWi2026_P07.pdf
+66,arXiv:2607.06839,LEMUR 2: Unlocking Neural Network Diversity for AI,2026-07-07,arXiv,https://arxiv.org/abs/2607.06839
+67,W7161759412,FormalASR: End-to-End Spoken Chinese to Formal Text,2026-05-19,arXiv,https://doi.org/10.48550/arxiv.2605.19266
+68,W7141783650,Privacy-Preserving AI for Mental Wellbeing Monitoring,2026-01-01,Bristol Research (University of Bristol),
+69,arXiv:2503.05139,Every FLOP Counts: Scaling a 300B Mixture-of-Experts LING LLM without Premium GPUs,2025-03-07,arXiv,https://arxiv.org/abs/2503.05139
+70,W4417516992,A Survey on Collaborative Mechanisms Between Large and Small Language Models,2025-05-12,arXiv,https://doi.org/10.48550/arxiv.2505.07460
+71,arXiv:2505.14742,Quaff: Quantized Parameter-Efficient Fine-Tuning under Outlier Spatial Stability Hypothesis,2025-05-20,arXiv,https://arxiv.org/abs/2505.14742
+72,W7236979096,A Local SLM-Based Document Question Answering System with OCR and Vision Support,2026-06-02,NVA (Nasjonalt vitenarkiv),https://nva.sikt.no/registration/019fdbf622f3-151b905b-529d-4c78-9abb-e4c77148ec4c
+73,W7171389993,Transferable Latency Prediction for Fast LLM Screening on Heterogeneous Edge Devices,2026-05-11,arXiv,https://doi.org/10.48550/arxiv.2607.21602
+74,arXiv:2610.38210,GAAC: Lossless KV Compression for Bandwidth-Efficient LLM Inference on Personal Devices,2026-10-28,arXiv,https://arxiv.org/abs/2610.38210
+75,W7221777108,Heterogeneous Structured Pruning Under Resource Constraints for Hardware-Efficient Large Language Models,2026-10-11,arXiv,https://doi.org/10.48550/arxiv.2610.15781
+76,arXiv:2608.03579,"Pin Once, Swap Light: Subspace-Aligned Centroid-Residual Training for Efficient Ultra-LoRA Serving",2026-08-04,arXiv,https://arxiv.org/abs/2608.03579
+77,W4416526683,Recitation over Reasoning: How Cutting-Edge Language Models Can Fail on Elementary School-Level Reasoning Problems?,2025-04-01,arXiv,https://doi.org/10.48550/arxiv.2504.00509
+78,arXiv:2603.13933,"OmniCompliance-100K: A Multi-Domain, Rule-Grounded, Real-World Safety Compliance Dataset",2026-03-14,arXiv,https://arxiv.org/abs/2603.13933
+79,W7201234848,"AUTONOMOUS CHATBOT FOR SECOND LANGUAGE ACQUISITION: AN AGILE, EDGE-BASED SYSTEM FOR EARLY CHILDHOOD EDUCATION",2025-04-25,Nazarbayev University Repository (Nazarbayev University),https://nur.nu.edu.kz/bitstreams/81fcb0a8-27eb-4115-a066-6c076c9788fb/download
+80,arXiv:2609.19499,Sample Count Is Not Enough: Candidate-Generation Strategy Shapes the Energy and Performance of LLM Test-Time Scaling,2026-09-16,arXiv,https://arxiv.org/abs/2609.19499
+81,W7165634138,Delay-Adaptive Speculation Control for Low-Latency Edge-Cloud LLM Inference,2026-05-17,arXiv,https://doi.org/10.48550/arxiv.2606.20591
+82,arXiv:2507.09201,SLIM: A Heterogeneous Accelerator for Edge Inference of Sparse Large Language Model via Adaptive Thresholding,2025-07-12,arXiv,https://arxiv.org/abs/2507.09201
+83,W7168414276,HeteroMosaic: Exposing and Exploiting Heterogeneous Execution Opportunities for Energy-Efficient Edge LLM Inference,2026-07-14,arXiv,https://doi.org/10.48550/arxiv.2607.12839
+84,arXiv:2510.11119,Improving AI Efficiency in Data Centres by Power Dynamic Response,2025-10-13,arXiv,https://arxiv.org/abs/2510.11119
+85,W7248879498,"Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents",2026-12-08,arXiv,https://doi.org/10.48550/arxiv.2612.12523
+86,arXiv:2611.30417,ANOR: Scaling Sparse Attention with a GPU-PNM Computing Hierarchy,2026-11-23,arXiv,https://arxiv.org/abs/2611.30417
+87,W7220987520,Stepped MoE: Segment-Level Routing with Configurable Inference Complexity,2026-10-05,arXiv,https://doi.org/10.48550/arxiv.2610.07348
+88,W7240084507,Any-Rate: Half-Bit Multi-Precision LLM Quantization with Coded Bit-Planes,2026-11-25,arXiv,https://doi.org/10.48550/arxiv.2611.34402
+89,arXiv:2603.01661,HeRo: Adaptive Orchestration of Agentic RAG on Heterogeneous Mobile SoC,2026-03-02,arXiv,https://arxiv.org/abs/2603.01661
+90,W7163214771,Benchmarking Local LLMs for Natural-Language-to-SQL Querying in Biopharmaceutical Manufacturing: An Empirical Benchmark on Consumer-Grade Hardware,2026-05-31,arXiv,https://doi.org/10.48550/arxiv.2606.01338
+91,arXiv:2604.02834,ESL-Bench: An Event-Driven Synthetic Longitudinal Benchmark for Health Agents,2026-04-03,arXiv,https://arxiv.org/abs/2604.02834
+92,W7132063234,"SmartEdge Assistant: A Voice-Controlled, Privacy-Preserving Home AI Hub",2025-01-01,HSR (HSR University of Applied Sciences Rapperswil),
+93,W7221054667,DySCo: Dynamic Sharding for Collaborative Edge-Cloud LLM Inference with Depth-Synchronized Batching,2026-10-06,arXiv,https://doi.org/10.48550/arxiv.2610.08268
+94,W7117766421,Viability and Performance of a Private LLM Server for SMBs: A Benchmark Analysis of Qwen3-30B on Consumer-Grade Hardware,2025-12-28,arXiv,https://doi.org/10.48550/arxiv.2512.23029
+95,W7172378618,Device-First Feedback: Toward Mobile-Native LLM-Driven Neural Architecture Search,2026-07-29,arXiv,https://doi.org/10.48550/arxiv.2608.00078
+96,arXiv:2608.05729,Unified Agent: Managing Interactions across Devices,2026-08-06,arXiv,https://arxiv.org/abs/2608.05729
+97,W7252412857,Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory,2026-12-14,arXiv,https://doi.org/10.48550/arxiv.2612.21580
+98,W4404390875,Optimizing Large Language Models through Quantization: A Comparative Analysis of PTQ and QAT Techniques,2024-11-09,arXiv,https://doi.org/10.48550/arxiv.2411.06084
+99,arXiv:2508.11269,Inference performance evaluation for LLMs on edge devices with a novel benchmarking framework and metric,2025-08-15,arXiv,https://arxiv.org/abs/2508.11269
+100,W7127247745,GRP-1265 Optimizing CPU Scheduling for Deep Learning and LLM Inference Using ONNX Runtime,2025-11-25,DigitalCommons - Kennesaw State University (Kennesaw State University),
+101,W7223851011,Trust Mechanisms for Offline Generative AI at the Edge: A Connectivity-Regime Framework and an Empirical Study on a Raspberry Pi 5,2026-10-24,arXiv,https://doi.org/10.48550/arxiv.2610.33732
+102,W7163554271,Recover-LoRA for Aggressive Quantization: Reclaiming Accuracy in 2-Bit Language Models via Low-Rank Adaptation with Knowledge Distillation on Synthetic Data,2026-06-02,arXiv,https://doi.org/10.48550/arxiv.2606.04238
+103,arXiv:2609.05405,WearableQA: A Benchmark for Health Reasoning over Real-World Wearable Data,2026-09-04,arXiv,https://arxiv.org/abs/2609.05405
+104,arXiv:2603.15039,GUI-CEval: A Hierarchical and Comprehensive Chinese Benchmark for Mobile GUI Agents,2026-03-16,arXiv,https://arxiv.org/abs/2603.15039
+105,W7172408241,Broadcast Rate Limits in Wi-Fi: A Forgotten Bottleneck for Collaborative Edge LLM Inference,2026-08-03,arXiv,https://doi.org/10.48550/arxiv.2608.02341
+106,W7166645750,DuoMem: Towards Capable On-Device Memory Agents via Dual-Space Distillation,2026-06-29,arXiv,https://doi.org/10.48550/arxiv.2606.29961
+107,W4403786771,"Small Language Models: Survey, Measurements, and Insights",2024-09-24,arXiv,https://doi.org/10.48550/arxiv.2409.15790
+108,W4392489977,MedAide: Leveraging Large Language Models for On-Premise Medical Assistance on Edge Devices,2024-02-28,arXiv,https://doi.org/10.48550/arxiv.2403.00830
+109,W7166082116,Resource-Aware Neuro-Symbolic Reasoning for Local Small Language Models,2026-06-25,arXiv,https://doi.org/10.48550/arxiv.2606.27281
+110,W4416184575,An Evaluation of LLMs Inference on Popular Single-board Computers,2025-10-20,arXiv,https://doi.org/10.48550/arxiv.2511.07425
+111,W7154259496,LLM-assisted Agentic Edge Intelligence Framework,2026-03-11,arXiv,https://doi.org/10.48550/arxiv.2604.09607
+112,W4417136227,MiniCPM4: Ultra-Efficient LLMs on End Devices,2025-06-09,arXiv,https://doi.org/10.48550/arxiv.2506.07900
+113,W7137663622,LLM エッジ推論のFPGA実装及び最適化に関する研究 [課題研究報告書],2025-09-01,Institutional Repositories DataBase (IRDB),https://jaist.repo.nii.ac.jp/record/2009335/files/paper.pdf
+114,W7236923772,The Cost of Conversation: Latency and Voice Quality Trade-offs in Locally Deployed AI-Driven NPC Dialogue Systems and Their Effect on Player Immersion,2026-05-19,NVA (Nasjonalt vitenarkiv),https://nva.sikt.no/registration/019fdbfe94cc-b8eb391f-a95f-4064-8f1a-dc7c078e1a24
+115,W7213488950,Efficient Post-Training for Large Language Models and Agentic Systems,2026-09-14,eScholarship (California Digital Library),https://escholarship.org/uc/item/7324r5v0
+116,arXiv:2501.16899,RDMM: Fine-Tuned LLM Models for On-Device Robotic Decision Making with Enhanced Contextual Awareness in Specific Domains,2025-01-28,arXiv,https://arxiv.org/abs/2501.16899
+117,W7253968258,Enabling DRAM- and Energy-Efficient Pipelined Self-Speculative Decoding of Looped Transformers on an Edge GPU,2026-12-21,arXiv,https://doi.org/10.48550/arxiv.2612.34918
+118,arXiv:2611.11537,Weight-Space Programming of Variational Quantum Circuits: Large Language Models Write Quantum Circuit Parameters Without an Optimizer,2026-11-08,arXiv,https://arxiv.org/abs/2611.11537
+119,W4399657599,MobileAgentBench: An Efficient and User-Friendly Benchmark for Mobile LLM Agents,2024-06-12,arXiv,https://doi.org/10.48550/arxiv.2406.08184
+120,arXiv:2407.02292,Strategic Demand-Planning in Wireless Networks: Can Generative-AI Save Spectrum and Energy?,2024-07-02,arXiv,https://arxiv.org/abs/2407.02292
+121,W7115977409,Efficient Distributed and Multi-Modal Machine Learning in Wireless Networks,2025-12-16,VTechWorks (Virginia Tech),https://vtechworks.lib.vt.edu/bitstreams/6a2dc935-fe0b-483b-bdb8-43d1f99709b9/download
+122,arXiv:2505.18313,PLUMAGE: Probabilistic Low rank Unbiased Min Variance Gradient Estimator for Efficient Large Model Training,2025-05-23,arXiv,https://arxiv.org/abs/2505.18313
+123,W4414756938,HyFedRAG: A Federated Retrieval-Augmented Generation Framework for Heterogeneous and Privacy-Sensitive Data,2025-09-08,arXiv,https://doi.org/10.48550/arxiv.2509.06444
+124,W7235815609,Acceleration of Integer Transformer Models Via Structured Resource Management Using FPGAs,2025-08-14,UWSpace (University of Waterloo),
+125,W7152333532,Promptshield: Politika farkındalıklı üretken yapay zekâ istemleri için veri kaybı önleme çerçevesi,2026-01-08,Istanbul Technical University Academic Open Archive (Istanbul Technical University),https://polen.itu.edu.tr/bitstreams/e9cebce1-9da8-4cef-91aa-c9841d63b712/download
+126,W4403345186,Compressing Large Language Models with Automated Sub-Network Search,2024-10-09,arXiv,https://doi.org/10.48550/arxiv.2410.06479
+127,arXiv:2611.27119,CTRL: Concurrent Training and Rollout for LLM Reinforcement Learning via GPU Co-Residency,2026-11-20,arXiv,https://arxiv.org/abs/2611.27119
+128,W4392490682,HeteGen: Heterogeneous Parallel Inference for Large Language Models on Resource-Constrained Devices,2024-03-02,arXiv,https://doi.org/10.48550/arxiv.2403.01164
+129,arXiv:2604.15357,Taming Asynchronous CPU-GPU Coupling for Frequency-aware Latency Estimation on Mobile Edge,2026-04-11,arXiv,https://arxiv.org/abs/2604.15357
+130,W7125806473,The Mouth is Not the Brain: Bridging Energy-Based World Models and Language Generation,2026-01-23,arXiv,https://doi.org/10.48550/arxiv.2601.17094
+131,W7127187966,Verifiable Manifest Signing and Transparency Enforcement for Secure MCP-Based LLM Pipelines,2026-01-30,arXiv,https://doi.org/10.48550/arxiv.2601.23132
+132,W7140938513,APreQEL: Adaptive Mixed Precision Quantization For Edge LLMs,2026-03-24,arXiv,https://doi.org/10.48550/arxiv.2603.23575
+133,arXiv:2508.13298,Harnessing the Full Potential of RRAMs through Scalable and Distributed In-Memory Computing with Integrated Error Correction,2025-08-18,arXiv,https://arxiv.org/abs/2508.13298
+134,W4417299055,SCoRE: Benchmarking Long-Chain Reasoning in Commonsense Scenarios,2025-03-08,arXiv,https://doi.org/10.48550/arxiv.2503.06218
+135,W7201895722,"ECHO: A Locally-Deployable Agentic Health Assistant with Temporal Memory, Safety Guardrails, and Speech Assessment",2026-08-06,arXiv,https://doi.org/10.48550/arxiv.2608.06110
+136,arXiv:2605.28095,SiDP: Memory-Efficient Data Parallelism for Offline LLM Inference,2026-05-27,arXiv,https://arxiv.org/abs/2605.28095
+137,W4407231860,Adapt-Pruner: Adaptive Structural Pruning for Efficient Small Language Model Training,2025-02-05,arXiv,https://doi.org/10.48550/arxiv.2502.03460
+138,arXiv:2508.02518,AnalogCoder-Pro: Unifying Analog Circuit Generation and Optimization via Multi-modal LLMs,2025-08-04,arXiv,https://arxiv.org/abs/2508.02518
+139,W4414594238,Multi-Intent Recognition in Dialogue Understanding: A Comparison Between Smaller Open-Source LLMs,2025-09-12,arXiv,https://doi.org/10.48550/arxiv.2509.10010
+140,arXiv:2509.17396,EpiCache: Episodic KV Cache Management for Long-Term Conversation on Resource-Constrained Environments,2025-09-22,arXiv,https://arxiv.org/abs/2509.17396
+141,arXiv:2612.24197,CNMSearch: Residency-Preserving Whole-Program Compilation for Compute-Near-Memory Systems,2026-12-15,arXiv,https://arxiv.org/abs/2612.24197
+142,W7162562476,Dense2MoE: Pushing the Pareto Frontier of On-Device LLMs via Unified Pruning and Upcycling,2026-05-26,arXiv,https://doi.org/10.48550/arxiv.2605.26496
+143,arXiv:2512.12928,ProServe: Unified Multi-Priority Request Scheduling for LLM Serving,2025-12-15,arXiv,https://arxiv.org/abs/2512.12928
+144,arXiv:2502.00425,MQuant: Unleashing the Inference Potential of Multimodal Large Language Models via Full Static Quantization,2025-02-01,arXiv,https://arxiv.org/abs/2502.00425
+145,arXiv:2504.01240,Towards Resilient Federated Learning in CyberEdge Networks: Recent Advances and Future Trends,2025-04-01,arXiv,https://arxiv.org/abs/2504.01240
+146,arXiv:2603.05692,Parallelization Strategies for Dense LLM Deployment: Navigating Through Application-Specific Tradeoffs and Bottlenecks,2026-03-05,arXiv,https://arxiv.org/abs/2603.05692
+147,arXiv:2511.00603,EPARA: Parallelizing Categorized AI Inference in Edge Clouds,2025-11-01,arXiv,https://arxiv.org/abs/2511.00603
+148,arXiv:2512.20953,Diving into 3D Parallelism with Heterogeneous Spot Instance GPUs: Design and Implications,2025-12-24,arXiv,https://arxiv.org/abs/2512.20953
+149,W7203477921,Enhancing Virtual Agents through SLMs and Edge-Computing: An Exploratory Evaluation of Think and Memory Processes,2026-08-13,arXiv,https://doi.org/10.48550/arxiv.2608.13420
+150,arXiv:2606.14779,Unified KV Pooling to Accelerate Long-Context LLM Serving,2026-06-10,arXiv,https://arxiv.org/abs/2606.14779
+151,arXiv:2605.25203,Influence-Inspired Spectral Rotations for Extreme Low-Bit LLM Quantization,2026-05-24,arXiv,https://arxiv.org/abs/2605.25203
+152,W4392341315,LeMo-NADe: Multi-Parameter Neural Architecture Discovery with LLMs,2024-02-28,arXiv,https://doi.org/10.48550/arxiv.2402.18443
+153,arXiv:2608.27021,FaulT-Bench: Towards Benchmarking Network Troubleshooting LLM Agents under Unreliable User Tickets,2026-08-27,arXiv,https://arxiv.org/abs/2608.27021
+154,W7225220937,Dynamic sparse no training: training-free fine-tuning for sparse llms,2024-01-01,Oxford University Research Archive (ORA) (University of Oxford),https://ora.ox.ac.uk/objects/uuid:51844b2a-d697-4e22-85b7-c1af334f87ea/files/ssx61dp06b
+155,arXiv:2407.13143,Integrated Hardware Architecture and Device Placement Search,2024-07-18,arXiv,https://arxiv.org/abs/2407.13143
+156,arXiv:2608.09282,ComboShoppingBench: Evaluating LLM Agents for Budget-Constrained Basket Shopping with Coupons,2026-08-10,arXiv,https://arxiv.org/abs/2608.09282
+157,arXiv:2608.28691,Defending Wearable VLMs Against Private Attribute Inference,2026-08-26,arXiv,https://arxiv.org/abs/2608.28691
+158,arXiv:2508.10024,RTTC: Reward-Guided Collaborative Test-Time Compute,2025-08-07,arXiv,https://arxiv.org/abs/2508.10024
+159,W4415949692,MoPHES:Leveraging on-device LLMs as Agent for Mobile Psychological Health Evaluation and Support,2025-10-17,arXiv,https://doi.org/10.48550/arxiv.2510.16085
+160,arXiv:2610.33966,InteractiveWorld: A Verifiable Human-Centric Environment for Building Better Interactive MLLM Assistants,2026-10-25,arXiv,https://arxiv.org/abs/2610.33966
+161,W7169522172,SmartRAG: Native Graph-Based RAG for Mobile Device,2026-07-16,arXiv,https://doi.org/10.48550/arxiv.2607.14661
+162,W4416330682,Intelligence per Watt: Measuring Intelligence Efficiency of Local AI,2025-11-11,arXiv,https://doi.org/10.48550/arxiv.2511.07885
+163,arXiv:2606.03331,Evaluating LLMs' Effectiveness on Real-World Consumer Device Repair Questions,2026-06-02,arXiv,https://arxiv.org/abs/2606.03331
+164,arXiv:2406.06549,Large Language Model (LLM) for Standard Cell Layout Design Optimization,2024-05-24,arXiv,https://arxiv.org/abs/2406.06549
+165,W7119491332,Benchmarking and Adapting On-Device LLMs for Clinical Decision Support,2026-01-01,arXiv,https://doi.org/10.48550/arxiv.2601.03266
+166,arXiv:2611.06984,AdaFloor: Adaptive Floor Planning and Rank-Time Reuse for Long-Tail MoE RL Rollouts,2026-11-04,arXiv,https://arxiv.org/abs/2611.06984
+167,arXiv:2506.18511,Standard Applicability Judgment and Cross-jurisdictional Reasoning: A RAG-based Framework for Medical Device Compliance,2025-06-23,arXiv,https://arxiv.org/abs/2506.18511
+168,W7163996892,From Human Guidance to Autonomy: Agent Skill System for End-to-End LLM Deployment on Spatial NPUs,2026-05-27,arXiv,https://doi.org/10.48550/arxiv.2606.07586
+169,W7154663783,Dynamic multi-strategy LLM routing for distributed edge clusters: applications in medical enquiry chatbots,2026-01-01,DR-NTU (Nanyang Technological University),
+170,arXiv:2411.06681,WDMoE: Wireless Distributed Mixture of Experts for Large Language Models,2024-11-11,arXiv,https://arxiv.org/abs/2411.06681
+171,arXiv:2507.17865,Talk with the Things: Integrating LLMs into IoT Networks,2025-07-23,arXiv,https://arxiv.org/abs/2507.17865
+172,arXiv:2508.12851,DanceMoE: Collaborative MoE Inference at the Edge via Activation-Aware Expert Placement,2025-08-18,arXiv,https://arxiv.org/abs/2508.12851
+173,W7165428097,Από τις φόρμες CRUD στον διάλογο : αντικαθιστώντας τις παραδοσιακές εφαρμογές forms-over-data με conversational agents καθοδηγούμενους από LLM,2026-06-15,Νημερτής,
+174,arXiv:2610.25563,Learning Which Device to Call: Online Tool Grounding for LLM Agents in IoT,2026-10-18,arXiv,https://arxiv.org/abs/2610.25563
+175,W4416439776,SLICE: SLO-Driven Scheduling for LLM Inference on Edge Computing Devices,2025-10-21,arXiv,https://doi.org/10.48550/arxiv.2510.18544
+176,W7153075035,LLM-Generated Fault Scenarios for Evaluating Perception-Driven Lane Following in Autonomous Edge Systems,2026-04-01,arXiv,https://doi.org/10.48550/arxiv.2604.07362
+177,W7133006268,The Rise of SLMOps: Operationalizing Small Language Models with Complementary LLM Integration,2025-01-01,Tampere University Institutional Repository (Tampere University),https://trepo.tuni.fi/handle/10024/229106
+178,arXiv:2601.16956,DataStates-LLM: Scalable Checkpointing for Transformer Models Using Composable State Providers,2026-01-23,arXiv,https://arxiv.org/abs/2601.16956
+179,W7238889834,BitPrefill: W1.58A4 Tensor-Core Acceleration for Compute-Bound LLM Prefill,2026-11-18,arXiv,https://doi.org/10.48550/arxiv.2611.26657
+180,arXiv:2610.39264,Online Dense Reinforcement Learning with Planning-Grounding Agent for UI Navigation on Live IOS Apps,2026-10-29,arXiv,https://arxiv.org/abs/2610.39264
+181,arXiv:2606.27866,FlexMoE: Learning One-for-All Multi-Budget Expert Pruning for Flexible MoE Deployment,2026-06-26,arXiv,https://arxiv.org/abs/2606.27866
+182,W7241612523,EngineTailor: Minimal Complete Inference Engines for Agent-Driven Optimization,2026-11-27,arXiv,https://doi.org/10.48550/arxiv.2611.37129
+183,arXiv:2601.12716,"CellularS2-Bench: A Staged, Evidence-Grounded Benchmark for Cellular Network Security Reasoning",2026-01-19,arXiv,https://arxiv.org/abs/2601.12716
+184,W4410081212,"TF1-EN-3M: Three Million Synthetic Moral Fables for Training Small, Open Language Models",2025-04-29,arXiv,https://doi.org/10.48550/arxiv.2504.20605
+185,W7225410957,ProQuant: Progressive Quantization-aware Training for Edge MLLMs,2026-11-05,arXiv,https://doi.org/10.48550/arxiv.2611.08216
+186,arXiv:2507.21071,FingerTip 20K: A Benchmark for Proactive and Personalized Mobile LLM Agents,2025-06-09,arXiv,https://arxiv.org/abs/2507.21071
+187,arXiv:2410.20011,A Survey of Small Language Models,2024-10-25,arXiv,https://arxiv.org/abs/2410.20011
+188,W7111505947,Automated Program Repair and the Advent of Large Language Models in Software Engineering,2025-04-01,Libera Università di Bolzano,
+189,arXiv:2504.03083,Unlocking the AMD Neural Processing Unit for ML Training on the Client Using Bare-Metal-Programming Tools,2025-04-03,arXiv,https://arxiv.org/abs/2504.03083
+190,W7162795665,Pocket-Dentist: On-Device Dental Image Understanding via Efficient Multimodal Large Language Models,2026-05-28,arXiv,https://doi.org/10.48550/arxiv.2605.29299
+191,W4402696907,Vintern-1B: An Efficient Multimodal Large Language Model for Vietnamese,2024-08-22,arXiv,https://doi.org/10.48550/arxiv.2408.12480
+192,W7150989645,QVAD: A Question-Centric Agentic Framework for Efficient and Training-Free Video Anomaly Detection,2026-04-03,arXiv,https://doi.org/10.48550/arxiv.2604.03040
+193,arXiv:2411.17651,APEX: An Extensible and Dynamism-Aware Simulator for Automated Parallel Execution in LLM Serving,2024-11-26,arXiv,https://arxiv.org/abs/2411.17651
+194,arXiv:2406.08765,LLM-based Knowledge Pruning for Time Series Data Analytics on Edge-computing Devices,2024-06-13,arXiv,https://arxiv.org/abs/2406.08765
+195,arXiv:2507.02530,Open-Source System for Multilingual Translation and Cloned Speech Synthesis,2025-07-03,arXiv,https://arxiv.org/abs/2507.02530
+196,arXiv:2604.26103,AMMA: A Multi-Chiplet Memory-Centric Architecture for Low-Latency 1M Context Attention Serving,2026-04-28,arXiv,https://arxiv.org/abs/2604.26103
+197,arXiv:2512.22435,AnalogSAGE: Self-evolving Analog Design Multi-Agents with Stratified Memory and Grounded Experience,2025-12-27,arXiv,https://arxiv.org/abs/2512.22435
+198,arXiv:2605.07569,HexiSeq: Accommodating Long Context Training of LLMs over Heterogeneous Hardware,2026-05-08,arXiv,https://arxiv.org/abs/2605.07569
+199,arXiv:2612.29748,MINT: Online Monitoring of Model Internals During Distributed LLM Training,2026-12-17,arXiv,https://arxiv.org/abs/2612.29748
+200,arXiv:2510.12078,FedLoDrop: Federated LoRA with Dropout for Generalized LLM Fine-tuning,2025-10-14,arXiv,https://arxiv.org/abs/2510.12078
+201,W7170083138,Structured Synthetic Reasoning Data for Arithmetic Fine-Tuning of Small Language Models,2026-05-21,arXiv,https://doi.org/10.48550/arxiv.2607.18266
+202,W4414970578,QuiLL: An LLM-Based Vulnerability Assessment Framework for the Wild,2025-10-05,arXiv,https://doi.org/10.48550/arxiv.2510.04056
+203,W7225250974,UMLoad: Fast On-Demand Model Loading on Unified Memory Architecture,2026-11-03,arXiv,https://doi.org/10.48550/arxiv.2611.04253
+204,W4402696895,AppAgent v2: Advanced Agent for Flexible Mobile Interactions,2024-08-05,arXiv,https://doi.org/10.48550/arxiv.2408.11824
+205,W7164938890,Embedded Arena: Iterative Optimization via Hardware Feedback,2026-06-15,arXiv,https://doi.org/10.48550/arxiv.2606.16190
+206,W7172285504,"YazSes: An Offline, Privacy-First, Cross-Platform Hold-to-Talk Voice-Dictation System",2026-07-30,arXiv,https://doi.org/10.48550/arxiv.2607.28878
+207,arXiv:2608.08618,RAG-Based Auto-Configuration for Industrial Fieldbus Devices,2026-08-09,arXiv,https://arxiv.org/abs/2608.08618
+208,W7214136619,A Deployment-Aware Multi-Objective Hyper-Parameter Optimization Framework for Machine Learning,2026-01-01,Iris (University of Trento),https://iris.unitn.it/bitstream/11572/502690/1/e2e_model_opt%20OPEN%20ACCESS.pdf
+209,arXiv:2510.02395,PolyLink: A Blockchain Based Decentralized Edge AI Platform for LLM Inference,2025-10-01,arXiv,https://arxiv.org/abs/2510.02395
+210,arXiv:2611.36629,Config But Verify! ReGeNet: A Reflective Multi-Agent Framework for Multimodal Intent-Based Networking,2026-11-26,arXiv,https://arxiv.org/abs/2611.36629
+211,W7226030327,Towards Green Text Generation: Memory-Based Speculative Decoding,2026-11-12,arXiv,https://doi.org/10.48550/arxiv.2611.16714
+212,arXiv:2609.37750,Multi-Site Real-World Performance of Commercial AI for Pulmonary and Incidental Pulmonary Embolism Detection,2026-09-29,arXiv,https://arxiv.org/abs/2609.37750
+213,arXiv:2606.26960,Toward Agentic SysAdmin: Rethinking System Administration with AI Agents,2026-06-25,arXiv,https://arxiv.org/abs/2606.26960
+214,W7129034308,Characterize LSM-tree Compaction Performance via On-Device LLM Inference,2026-02-13,arXiv,https://doi.org/10.48550/arxiv.2602.12669
+215,W4416238828,Fixed-Persona SLMs with Modular Memory: Scalable NPC Dialogue on Consumer Hardware,2025-11-13,arXiv,https://doi.org/10.48550/arxiv.2511.10277
+216,arXiv:2412.18934,Dovetail: A CPU/GPU Heterogeneous Speculative Decoding for LLM inference,2024-12-25,arXiv,https://arxiv.org/abs/2412.18934
+217,W4409049132,Mobile-MMLU: A Mobile Intelligence Language Understanding Benchmark,2025-03-26,arXiv,https://doi.org/10.48550/arxiv.2503.20786
+218,W7223141066,BitMTP: When Multi-Token Prediction Meets Low-Bit Large Language Models,2026-10-20,arXiv,https://doi.org/10.48550/arxiv.2610.28500
+219,W7124174888,ZeroDVFS: Zero-Shot LLM-Guided Core and Frequency Allocation for Embedded Platforms,2026-01-13,arXiv,https://doi.org/10.48550/arxiv.2601.08166
+220,arXiv:2607.16100,Every Microsecond Matters: Achieving Near Speed-of-Light Latency in GPU Collectives,2026-07-17,arXiv,https://arxiv.org/abs/2607.16100
+221,arXiv:2510.19462,AegisMCP: Online Graph Intrusion Detection for Tool-Augmented LLMs on Edge Devices,2025-10-22,arXiv,https://arxiv.org/abs/2510.19462
+222,arXiv:2606.17421,Bifrost: Hybrid TEE-FHE Inference for Privacy-Preserving Transformer and LLM Serving,2026-06-16,arXiv,https://arxiv.org/abs/2606.17421
+223,arXiv:2610.25019,LLM Agents as Suppliers of Physical System Models: Calibration and Acceptance in Modelica,2026-10-18,arXiv,https://arxiv.org/abs/2610.25019
+224,arXiv:2608.02608,Separating Intelligence from Inference: A Standard for Edge-Native AI Computing,2026-05-13,arXiv,https://arxiv.org/abs/2608.02608
+225,W4416012563,On-Device LLM for Context-Aware Wi-Fi Roaming,2025-05-07,arXiv,https://doi.org/10.48550/arxiv.2505.04174
+226,arXiv:2507.03211,DistZO2: High-Throughput and Memory-Efficient Zeroth-Order Fine-tuning LLMs with Distributed Parallel Computing,2025-07-03,arXiv,https://arxiv.org/abs/2507.03211
+227,W7168284362,Automated Tensor Scheduling for Hybrid CPU-GPU LLM Inference on Consumer Devices,2026-07-11,arXiv,https://doi.org/10.48550/arxiv.2607.10183
+228,arXiv:2611.27115,A Footprint-Sensitive Cross-GPU Timing Channel Through the Shared Host Memory Subsystem,2026-11-20,arXiv,https://arxiv.org/abs/2611.27115
+229,W7133024829,Efficiency of small open-source LLMs in software coding : Evaluation of LLMs and consumer hardware,2024-01-01,Tampere University Institutional Repository (Tampere University),https://trepo.tuni.fi/bitstream/10024/157186/2/JussilaPetrus.pdf
+230,arXiv:2404.10630,HLAT: High-quality Large Language Model Pre-trained on AWS Trainium,2024-04-16,arXiv,https://arxiv.org/abs/2404.10630
+231,W7235829058,Language Model Inference on FPGA with Integer-only Operations,2025-04-14,UWSpace (University of Waterloo),https://uwspace.uwaterloo.ca/bitstreams/3a3b6d67-d8fa-4610-aca8-434aa68b1b2b/download
+232,W7163124979,ViBE: Co-Optimizing Workload Skew and Hardware Variability for MoE Serving,2026-05-30,arXiv,https://doi.org/10.48550/arxiv.2606.00735
+233,W7113458105,Intelligent Tutoring Systems In The Age Of LLM-Based Agentic Frameworks - Adapting Small On-Device Language Models For Fact-Checking And Student Compliance Detection,2025-01-01,STARS (University of Central Florida),https://stars.library.ucf.edu/context/hut2024/article/1357/viewcontent/INTELLIGENT_TUTORING_SYSTEMS_IN_THE_AGE_OF_LLM_BASED_AGENTIC_FRAMEWORKS___ADAPTING_SMALL_ON_DEVICE_LANGUAGE_MODELS_FOR_FACT_CHECKING_AND_STUDENT_COMPLIANCE_DETECTION.pdf
+234,arXiv:2501.18512,Streaming DiLoCo with overlapping communication: Towards a Distributed Free Lunch,2025-01-30,arXiv,https://arxiv.org/abs/2501.18512
+235,W7163059726,On-Device Generative AI for GDPR-Compliant Visual Monitoring: Natural Language Alerts from Local Object Detection,2026-05-28,arXiv,https://doi.org/10.48550/arxiv.2605.30544
+236,W7166497543,Quantization of CNNs & LLMs for Integer-Only Hardware,2026-01-01,Lund University Publications Student Papers (Lund University),https://lup.lub.lu.se/student-papers/record/9244455/file/9244456.pdf
+237,arXiv:2601.03603,"A Comparative Study of Traditional Machine Learning, Deep Learning, and Large Language Models for Mental Health Forecasting using Smartphone Sensing Data",2026-01-07,arXiv,https://arxiv.org/abs/2601.03603
+238,arXiv:2409.19691,CERD: A Comprehensive Chinese Rhetoric Dataset for Rhetorical Understanding and Generation in Essays,2024-09-29,arXiv,https://arxiv.org/abs/2409.19691
+239,arXiv:2403.11421,FastDecode: High-Throughput GPU-Efficient LLM Serving using Heterogeneous Pipelines,2024-03-18,arXiv,https://arxiv.org/abs/2403.11421
+240,W7162029275,Quant.npu: Enabling Efficient Mobile NPU Inference for on-device LLMs via Fully Static Quantization,2026-05-19,arXiv,https://doi.org/10.48550/arxiv.2605.20295
+241,W7238872272,CarrierKV: An Edge LLM Accelerator with Positional Carrier Decomposition for Low-Bit KV Cache,2026-11-19,arXiv,https://doi.org/10.48550/arxiv.2611.26857
+242,arXiv:2409.13199,CFSP: An Efficient Structured Pruning Framework for LLMs with Coarse-to-Fine Activation Information,2024-09-20,arXiv,https://arxiv.org/abs/2409.13199
+243,W7143453415,"Sustainability Is Not Linear: Quantifying Performance, Energy, and Privacy Trade-offs in On-Device Intelligence",2026-03-27,arXiv,https://doi.org/10.48550/arxiv.2603.26603
+244,arXiv:2603.06636,SmartBench: Evaluating LLMs in Smart Homes with Anomalous Device States and Behavioral Contexts,2026-02-24,arXiv,https://arxiv.org/abs/2603.06636
+245,W7159659171,EdgeFM: Efficient Edge Inference for Vision-Language Models,2026-04-30,arXiv,https://doi.org/10.48550/arxiv.2604.27476
+246,arXiv:2610.01872,From Network Intrusion Detection to Blockchain-Backed Endpoint Detection and Response: Mapping the Landscape of Decentralized Detection-and-Response Architectures,2026-10-01,arXiv,https://arxiv.org/abs/2610.01872
+247,W7154332711,Hardware Utilization and Inference Performance of Edge Object Detection Under Fault Injection,2026-03-19,arXiv,https://doi.org/10.48550/arxiv.2604.09631
+248,W7127375864,FedMOA: Federated GRPO for Personalized Reasoning LLMs under Heterogeneous Rewards,2026-01-31,arXiv,https://doi.org/10.48550/arxiv.2602.00453
+249,arXiv:2606.23003,VCT: A Verifiable Transcript System for LLM Conversations,2026-06-22,arXiv,https://arxiv.org/abs/2606.23003
+250,W4390783921,MobileAgent: enhancing mobile control via human-machine interaction and SOP integration,2024-01-04,arXiv,https://doi.org/10.48550/arxiv.2401.04124
+251,W7132582579,Fact extraction on localized distributed inference: a large language model approach,2025-01-01,FH JOANNEUM ePUB,
+252,W4399597228,Harnessing Business and Media Insights with Large Language Models,2024-06-02,arXiv,https://doi.org/10.48550/arxiv.2406.06559
+253,W7239353246,Rethinking Edge-Device Collaborative LLM Inference for 6G AI Edge: An Empirical Evaluation,2026-08-01,arXiv,https://doi.org/10.48550/arxiv.2611.27994
+254,W7150916684,MSAO: Adaptive Modality Sparsity-Aware Offloading with Edge-Cloud Collaboration for Efficient Multimodal LLM Inference,2026-04-03,arXiv,https://doi.org/10.48550/arxiv.2604.02945
+255,arXiv:2408.01800,MiniCPM-V: A GPT-4V Level MLLM on Your Phone,2024-08-03,arXiv,https://arxiv.org/abs/2408.01800
+256,arXiv:2603.01554,S5-HES Agent: Society 5.0-driven Agentic Framework to Democratize Smart Home Environment Simulation,2026-03-02,arXiv,https://arxiv.org/abs/2603.01554
+257,arXiv:2508.10349,FlexP-SFT: A Flexible Aggregation-Free Framework for On-Device Personalized Split Federated Fine-Tuning of LLMs,2025-08-14,arXiv,https://arxiv.org/abs/2508.10349
+258,W7240040371,JOVE ICE: Intent Guided Cloud Edge Device Collaboration for AI Glasses,2026-11-25,arXiv,https://doi.org/10.48550/arxiv.2611.33735
+259,W7214030453,The Effect of Quantization on Clinical Benchmarks: Accuracy and Safety Across Model Families,2026-09-02,arXiv,https://doi.org/10.48550/arxiv.2609.22216
+260,arXiv:2502.09782,Improving Acoustic Side-Channel Attacks on Keyboards Using Transformers and Large Language Models,2025-02-13,arXiv,https://arxiv.org/abs/2502.09782
+261,arXiv:2510.24706,ComboBench: Can LLMs Manipulate Physical Devices to Play Virtual Reality Games?,2025-10-28,arXiv,https://arxiv.org/abs/2510.24706
+262,W7169749859,Containerization and Scaling of Open-Source Large Language Models on a University Infrastructure: Development of a Governance and Deployment Framework,2026-01-01,FH JOANNEUM ePUB,
+263,W4414970432,"Small Language Models for Agentic Systems: A Survey of Architectures, Capabilities, and Deployment Trade offs",2025-10-04,arXiv,https://doi.org/10.48550/arxiv.2510.03847
+264,arXiv:2411.16232,Poster: Could Large Language Models Perform Network Management?,2024-11-25,arXiv,https://arxiv.org/abs/2411.16232
+265,W7252854297,"Harvest Early, Cool Late: Thermal-Aware LLM Co-Serving for Tool-Calling Agents on Fanless Devices",2026-12-17,arXiv,https://doi.org/10.48550/arxiv.2612.28004
+266,W7172315588,Data Turnstile: A Scalable Open Framework for Function-Calling Data Generation,2026-07-31,arXiv,https://doi.org/10.48550/arxiv.2607.29250
+267,arXiv:2511.11248,T-MAN: Enabling End-to-End Low-Bit LLM Inference on NPUs via Unified Table Lookup,2025-11-14,arXiv,https://arxiv.org/abs/2511.11248
+268,W7167760070,Resource Optimization of Emerging Machine Learning Workloads on Edge Devices,2025-01-01,Digital Access to Scholarship at Harvard (DASH) (Harvard University),https://dash.harvard.edu/handle/1/42744010
+269,arXiv:2512.16273,Fast Collaborative Inference via Distributed Speculative Decoding,2025-12-18,arXiv,https://arxiv.org/abs/2512.16273
+270,W4400163287,Aligning Teacher with Student Preferences for Tailored Training Data Generation,2024-06-27,arXiv,https://doi.org/10.48550/arxiv.2406.19227
+271,arXiv:2612.07388,RIHA: An RRAM-in-HBM Architecture for Capacity and Bandwidth Scaling in Long-Context LLM Inference,2026-12-04,arXiv,https://arxiv.org/abs/2612.07388
+272,W7128504211,Compiler-Assisted Speculative Sampling for Accelerated LLM Inference on Heterogeneous Edge Devices,2026-02-08,arXiv,https://doi.org/10.48550/arxiv.2602.08060
+273,W7221816362,Context-Aware Precision Scheduling for Small Language Models,2026-10-11,arXiv,https://doi.org/10.48550/arxiv.2610.15640
+274,arXiv:2408.04413,Deeploy: Enabling Energy-Efficient Deployment of Small Language Models On Heterogeneous Microcontrollers,2024-08-08,arXiv,https://arxiv.org/abs/2408.04413
+275,arXiv:2605.00831,GhostServe: A Lightweight Checkpointing System in the Shadow for Fault-Tolerant LLM Serving,2026-03-26,arXiv,https://arxiv.org/abs/2605.00831
+276,arXiv:2511.18871,Periodic Asynchrony: An On-Policy Approach for Accelerating LLM Reinforcement Learning,2025-11-24,arXiv,https://arxiv.org/abs/2511.18871
+277,W7172443921,Structured Memory for Edge Language Models: Persistent Context and Corpus Retrieval via O(1) SSM State Injection,2026-08-03,arXiv,https://doi.org/10.48550/arxiv.2608.02560
+278,W4415336045,PEARL: Peer-Enhanced Adaptive Radio via On-Device LLM,2025-09-28,arXiv,https://doi.org/10.48550/arxiv.2509.24085
+279,W7166420834,Ultra-low-parameter LLMs for resource-constrained inference,2026-01-01,DR-NTU (Nanyang Technological University),
+280,W7214728464,"Dynamic Flow, Static Graph: KV Cache Reuse for Efficient LLM Serving on Mobile NPUs",2026-09-28,arXiv,https://doi.org/10.48550/arxiv.2609.34727
+281,W7253951133,LawBranch: Branch-Aware Evaluation of Multi-Turn Legal Consultation,2026-12-21,arXiv,https://doi.org/10.48550/arxiv.2612.33931
+282,W7225158711,MedPsy: State-of-the-Art Small Medical Language Models for Efficient Edge Deployment,2026-11-01,arXiv,https://doi.org/10.48550/arxiv.2611.02011
+283,arXiv:2507.10573,Device-Level Optimization Techniques for Solid-State Drives: A Survey,2025-07-10,arXiv,https://arxiv.org/abs/2507.10573
+284,W4416373231,PsycholexTherapy: Simulating Reasoning in Psychotherapy with Small Language Models in Persian,2025-10-04,arXiv,https://doi.org/10.48550/arxiv.2510.03913
+285,arXiv:2601.05475,MaxCode: A Max-Reward Reinforcement Learning Framework for Automated Code Optimization,2026-01-09,arXiv,https://arxiv.org/abs/2601.05475
+286,arXiv:2607.25498,Beyond Prefill-Decode Disaggregation: Dissecting LLM Inference for Heterogeneous Platforms via Dynamic Operator Scheduling,2026-07-28,arXiv,https://arxiv.org/abs/2607.25498
+287,W7239373744,PhoneQC: Benchmarking Multimodal LLMs for Order-Level Smartphone Trade-in Inspection,2026-11-18,arXiv,https://doi.org/10.48550/arxiv.2611.28117
+288,arXiv:2508.09204,PrismServe: Efficient LLM Serving on Heterogeneous Accelerator Clusters,2025-08-09,arXiv,https://arxiv.org/abs/2508.09204
+289,W7242013655,Glimpse: Exploiting Draft Attention for Bandwidth-Efficient Verification in Mobile Edge Speculative Decoding,2026-11-29,arXiv,https://doi.org/10.48550/arxiv.2611.39994
+290,arXiv:2611.17857,Fuse-All MoE Inference Kernel with Load Balancing on TPUs,2026-11-13,arXiv,https://arxiv.org/abs/2611.17857
+291,W7220673319,Sibyl: An Efficient Small-large Model Collaboration Framework for Long-horizon Tasks,2026-10-04,arXiv,https://doi.org/10.48550/arxiv.2610.05383
+292,arXiv:2611.12435,To SIMD or Not to SIMD: Comparing RVV vs. CGRA SoCs for Non-Linear Functions in AI,2026-11-09,arXiv,https://arxiv.org/abs/2611.12435
+293,W7167806672,Voltron: Enabling Elastic Multi-Device Execution of LLM Inference for Empowered Edge Intelligence,2026-07-08,arXiv,https://doi.org/10.48550/arxiv.2607.07046
+294,arXiv:2504.11502,Timing Analysis Agent: Autonomous Multi-Corner Multi-Mode (MCMM) Timing Debugging with Timing Debug Relation Graph,2025-04-15,arXiv,https://arxiv.org/abs/2504.11502
+295,arXiv:2608.06989,Rethinking Unified Memory for NPU-PIM Systems: Dual-View Memory for Dynamic Inference of LLM,2026-08-07,arXiv,https://arxiv.org/abs/2608.06989
+296,W7222193023,Embeddings Are Overpriced? A Frozen 16 MB Vocabulary for Small and Ternary Language Models,2026-10-15,arXiv,https://doi.org/10.48550/arxiv.2610.22428
+297,arXiv:2508.21313,Towards On-Device Personalization: Cloud-device Collaborative Data Augmentation for Efficient On-device Language Model,2025-08-29,arXiv,https://arxiv.org/abs/2508.21313
+298,W7213922906,TierKV: Long-Context On-Device LLMs via Predictive Multi-Tier KV Caching,2026-09-18,arXiv,https://doi.org/10.48550/arxiv.2609.21172
+299,W7221518195,SmartSalesBench: A Resistance-Aware Multi-Turn Benchmark for Evaluating LLM Sales Agents,2026-10-09,arXiv,https://doi.org/10.48550/arxiv.2610.12975
+300,arXiv:2608.07009,HiSparse: Scaling Sparse-Attention Decoding with Hierarchical KV Cache Management,2026-08-07,arXiv,https://arxiv.org/abs/2608.07009
+301,arXiv:2611.04185,What Does 4-Bit Microscaling Cost a Wearable Activity Recognizer?,2026-11-03,arXiv,https://arxiv.org/abs/2611.04185
+302,arXiv:2603.12465,TaxBreak: Unmasking the Hidden Costs of LLM Inference Through Overhead Decomposition,2026-03-12,arXiv,https://arxiv.org/abs/2603.12465
+303,W7172446215,CallScreenBench: Benchmarking Small Language Models as Phone Secretaries,2026-08-02,arXiv,https://doi.org/10.48550/arxiv.2608.01033
+304,arXiv:2505.17310,Advancing Security with Digital Twins: A Comprehensive Survey,2025-05-22,arXiv,https://arxiv.org/abs/2505.17310
+305,W7222576604,BiShield-TEE: On the (In-)Security of Unilateral Weight Obfuscation in On-Device TEE-Shielded LLM Partition,2026-10-15,arXiv,https://doi.org/10.48550/arxiv.2610.21565
+306,arXiv:2607.21564,Where You Tap Matters: A Probe-and-Model Benchmark for Open-Set RF Fingerprinting,2026-07-23,arXiv,https://arxiv.org/abs/2607.21564
+307,W7126557083,Scheduling Algorithms for Low-Precision Accumulation on Energy-Efficient Deep Neural Network Hardware,2025-01-01,Digital Access to Scholarship at Harvard (DASH) (Harvard University),
+308,W4416245699,Benchmarking On-Device Machine Learning on Apple Silicon with MLX,2025-10-21,arXiv,https://doi.org/10.48550/arxiv.2510.18921
+309,W7242215704,Recall Before Glimpse: A Memory-based Device-Cloud Collaborative System for Online Video Understanding on Mobile Devices,2026-12-01,arXiv,https://doi.org/10.48550/arxiv.2612.01295
+310,arXiv:2509.25919,Accelerating LLM Inference with Precomputed Query Storage,2025-09-30,arXiv,https://arxiv.org/abs/2509.25919
+311,W7163567455,Multi-SPIN: Multi-Access Speculative Inference for Cooperative Token Generation at the Edge,2026-06-03,arXiv,https://doi.org/10.48550/arxiv.2606.04581
+312,W7140164142,ConsRoute:Consistency-Aware Adaptive Query Routing for Cloud-Edge-Device Large Language Models,2026-03-22,arXiv,https://doi.org/10.48550/arxiv.2603.21237
+313,W4400668400,H2O-Danube3 Technical Report,2024-07-12,arXiv,https://doi.org/10.48550/arxiv.2407.09276
+314,arXiv:2609.29892,Qwen-Planner-Agent: A Closed-Loop AI-for-AI Framework for Real-World Mobile Planner Agents,2026-09-24,arXiv,https://arxiv.org/abs/2609.29892
+315,W7213708078,Desarrollo de un sistema basado en múltiples LLMs mediante técnicas de ensamblaje para la mejora de la calidad de la información,2026-07-01,Archivo Digital UPM (Universidad Politécnica de Madrid),https://oa.upm.es/98033/1/TFG_MARCOS_DE_MIGUEL_VARA.pdf
+316,W7250142044,EdgeEnergyBench Technical Report: Power-Trace Alignment and Energy-Efficiency Analysis for Heterogeneous Mobile SoCs,2026-08-08,arXiv,https://doi.org/10.48550/arxiv.2612.13725
+317,W7167884527,Rethinking Small VLM Quantization: From Component-Wise Analysis to Hardware-Aware Edge Deployment,2026-07-09,arXiv,https://doi.org/10.48550/arxiv.2607.08029
+318,arXiv:2612.34111,Hierarchical Adaptive Token Offloading for Device-Edge Collaborative LLM Inference with Speculative Decoding,2026-12-21,arXiv,https://arxiv.org/abs/2612.34111
+319,W4405033757,Identifying Root Causes of Null Pointer Exceptions with Logical Inferences,2024-12-01,arXiv,https://doi.org/10.48550/arxiv.2412.01005
+320,W7128391215,QEIL v2: Heterogeneous Computing for Edge Intelligence via Roofline-Derived Pareto-Optimal Energy Modeling and Multi-Objective Orchestration,2026-01-23,arXiv,https://doi.org/10.48550/arxiv.2602.06057
+321,W7214017842,Efficient LLM Distillation for Bangladesh Legal Context: A Smartphone-Compatible Retrieval-Augmented Generation Model,2026-09-21,arXiv,https://doi.org/10.48550/arxiv.2609.24177
+322,W7224096827,EdgePace: Deadline- and Freshness-Aware LLM Scheduling on Unified-Memory Platforms,2026-10-27,King Abdullah University of Science and Technology Repository (King Abdullah University of Science and Technology),https://doi.org/10.48550/arxiv.2610.37307
+323,arXiv:2509.13934,Large Language Model-Empowered Decision Transformer for UAV-Enabled Data Collection,2025-09-17,arXiv,https://arxiv.org/abs/2509.13934
+324,W7248879227,fihrIA-ASR: State-of-the-Art Speech Recognition and Semantic Evaluation for Moroccan Darija,2026-11-21,arXiv,https://doi.org/10.48550/arxiv.2612.11785
+325,arXiv:2612.05370,Layer-first Prefix KV Cache Loading for Low-latency Inference on Huawei CloudMatrix,2026-12-03,arXiv,https://arxiv.org/abs/2612.05370
+326,W7224903097,The Privacy and Security Risks of Edge LLM Optimization,2026-10-29,arXiv,https://doi.org/10.48550/arxiv.2610.40543
+327,W7213897969,Do small language models know what they don't know?,2026-07-21,arXiv,https://doi.org/10.48550/arxiv.2609.20824
+328,W7252884560,"How Much Can Small Language Models Learn on the Job? Measuring the Learning Potential of Notes, Retrieval and LoRA for Tool Use",2026-12-17,arXiv,https://doi.org/10.48550/arxiv.2612.28037
+329,W7166743064,KernelSight-LM: A Kernel-Level LLM Inference Simulator,2026-06-26,arXiv,https://doi.org/10.48550/arxiv.2606.28565
+330,W7172254329,CLIFT: Turning Gemini Robotics On-Device into Humanoid Specialists via Non-Invasive Closed-Loop Iterative Fine-Tuning,2026-07-31,arXiv,https://doi.org/10.48550/arxiv.2607.29172
+331,arXiv:2606.28353,From Regulatory Approvals to Patents: Cross-Domain Linking for Cardiovascular Device Traceability,2026-06-06,arXiv,https://arxiv.org/abs/2606.28353
+332,arXiv:2608.03741,When Does Disaggregation Pay? Simulating Prefill--Decode--Attention--FFN Specialization for Agentic LLM Inference,2026-08-04,arXiv,https://arxiv.org/abs/2608.03741
+333,arXiv:2605.13817,Neurosymbolic Auditing of Natural-Language Software Requirements,2026-05-13,arXiv,https://arxiv.org/abs/2605.13817
+334,W7254015664,AquaPIC: Boosting On-device LLM Quantization via Prefetching Input-wise Compensation,2026-12-22,arXiv,https://arxiv.org/abs/2612.36316
+335,arXiv:2603.12707,Cost-Efficient Multimodal LLM Inference via Cross-Tier GPU Heterogeneity,2026-03-13,arXiv,https://arxiv.org/abs/2603.12707
+336,arXiv:2510.21844,KARIPAP: Quantum-Inspired Tensor Network Compression of Large Language Models Using Infinite Projected Entangled Pair States and Tensor Renormalization Group,2025-10-22,arXiv,https://arxiv.org/abs/2510.21844
+337,arXiv:2601.14327,Yuan3.0 Ultra: A Trillion-Parameter Enterprise-Oriented MoE LLM,2026-01-20,arXiv,https://arxiv.org/abs/2601.14327
+338,W7104018857,Collaborative Large Language Model Inference via Resource-Aware Parallel Speculative Decoding,2025-11-03,arXiv,https://doi.org/10.48550/arxiv.2511.01695
+339,W7236530692,"Investigate, benchmark and compare local LLMs on RPI for smarthome application",2026-01-01,DR-NTU (Nanyang Technological University),
+340,W7212130458,From Fixed Keys to Readable Schemas: Small Language Models for Vehicle Agent Function Calls,2026-09-08,arXiv,https://doi.org/10.48550/arxiv.2609.09476
+341,W4406890780,Return of the Encoder: Maximizing Parameter Efficiency for SLMs,2025-01-27,arXiv,https://doi.org/10.48550/arxiv.2501.16273
+342,W7161686292,"OpenJarvis: Personal AI, On Personal Devices",2026-05-16,arXiv,https://doi.org/10.48550/arxiv.2605.17172
+343,arXiv:2609.35167,EdgeCraft: Automated Model Crafting for Edge IoT,2026-09-28,arXiv,https://arxiv.org/abs/2609.35167
+344,W7125301030,ELSA: Efficient LLM-Centric Split Aggregation for Privacy-Aware Hierarchical Federated Learning over the Network Edge,2026-01-20,arXiv,https://doi.org/10.48550/arxiv.2601.13824
+345,arXiv:2504.17584,CHIME: A Case for Efficient Long-Context Attention-FC Disaggregated Inference with DIMM-PIM,2025-04-24,arXiv,https://arxiv.org/abs/2504.17584
+346,arXiv:2611.33898,MoS: Mixture-of-Modality Streaming for Low-Latency Online Video LLM Analytics over Dynamic Networks,2026-11-25,arXiv,https://arxiv.org/abs/2611.33898
+347,arXiv:2607.26602,Harnessing Large Language Models for Intelligent Resource Allocation in the Internet of Everything,2026-07-29,arXiv,https://arxiv.org/abs/2607.26602
+348,arXiv:2409.06725,DefectTwin: When LLM Meets Digital Twin for Railway Defect Inspection,2024-08-26,arXiv,https://arxiv.org/abs/2409.06725
+349,arXiv:2610.18504,How Low Can You Go: Fine-Tuning LLMs with Bayesian Optimization (LlMBO),2026-10-13,arXiv,https://arxiv.org/abs/2610.18504
+350,W7112172016,Large Language Models su Raspberry Pi: Deployment e Analisi delle Prestazioni,2025-11-20,AMS Degree Thesis (University of Bologna),
+351,arXiv:2512.19114,HyperLoad: A Cross-Modality Enhanced Large Language Model-Based Framework for Green Data Center Cooling Load Prediction,2025-12-22,arXiv,https://arxiv.org/abs/2512.19114
+352,W7167598552,STELLA: Efficient Sensor-to-LLM Translation for On-Device Human Activity Recognition,2026-07-03,arXiv,https://doi.org/10.48550/arxiv.2607.03089
+353,arXiv:2611.31509,TokenJoule: Energy Modeling for Distributed Training and Inference of LLMs,2026-11-23,arXiv,https://arxiv.org/abs/2611.31509
+354,arXiv:2402.15506,AgentOhana: Design Unified Data and Training Pipeline for Effective Agent Learning,2024-02-23,arXiv,https://arxiv.org/abs/2402.15506
+355,W4407571426,Medicine on the Edge: Comparative Performance Analysis of On-Device LLMs for Clinical Reasoning,2025-02-13,arXiv,https://doi.org/10.48550/arxiv.2502.08954
+356,arXiv:2611.32975,Estimating GPU Roofline Arithmetic Intensity with Off-the-Shelf LLMs and Compiler Artifacts,2026-11-24,arXiv,https://arxiv.org/abs/2611.32975
+357,arXiv:2606.31093,Omni-Flow: A Unified Workflow Orchestration and Distributed KV Cache Sharing Framework for Multimodal Inference,2026-06-30,arXiv,https://arxiv.org/abs/2606.31093
+358,W4416422360,EdgeInfinite: A Memory-Efficient Infinite-Context Transformer for Edge Devices,2025-03-28,arXiv,https://doi.org/10.48550/arxiv.2503.22196
+359,arXiv:2504.11622,"Making Acoustic Side-Channel Attacks on Noisy Keyboards Viable with LLM-Assisted Spectrograms' ""Typo"" Correction",2025-04-15,arXiv,https://arxiv.org/abs/2504.11622
+360,W4403665780,On-Device Language Models: A Comprehensive Review,2024-08-26,arXiv,https://doi.org/10.48550/arxiv.2409.00088
+361,W7220993509,Hiding Tool Latency in On-Device Cascaded Voice Agent through Speculative Execution,2026-10-06,arXiv,https://doi.org/10.48550/arxiv.2610.07641
+362,arXiv:2510.19670,CoSense-LLM: Semantics at the Edge with Cost- and Uncertainty-Aware Cloud-Edge Cooperation,2025-10-22,arXiv,https://arxiv.org/abs/2510.19670
+363,W7162644759,How Far Can Disaggregation Go? A Design-Space Exploration of Attention-FFN Disaggregation for Efficient MoE LLM Serving,2026-05-27,arXiv,https://doi.org/10.48550/arxiv.2605.28302
+364,W4417466235,HyperVL: An Efficient and Dynamic Multimodal Large Language Model for Edge Devices,2025-12-16,arXiv,https://doi.org/10.48550/arxiv.2512.14052
+365,W7225379255,DictLLM: Post-training Compression of Large Language Model with Dictionary Kernels,2026-11-05,arXiv,https://doi.org/10.48550/arxiv.2611.08082
+366,W4400703023,Minimizing PLM-Based Few-Shot Intent Detectors,2024-07-13,arXiv,https://doi.org/10.48550/arxiv.2407.09943
+367,arXiv:2605.07238,FATE: Future-State-Aware Scheduling for Heterogeneous LLM Workflows,2026-05-08,arXiv,https://arxiv.org/abs/2605.07238
+368,arXiv:2411.08645,A System Level Performance Evaluation for Superconducting Digital Systems,2024-11-13,arXiv,https://arxiv.org/abs/2411.08645
+369,W7104259013,EQ-Negotiator: Dynamic Emotional Personas Empower Small Language Models for Edge-Deployable Credit Negotiation,2025-11-05,arXiv,https://doi.org/10.48550/arxiv.2511.03370
+370,W7223001467,First-Order LoRA Training with Phone NPUs,2026-10-17,arXiv,https://doi.org/10.48550/arxiv.2610.24816
+371,arXiv:2611.07542,FlashOffloading: Low-Latency KV Cache Offloading for Long-Context LLM Serving,2026-11-05,arXiv,https://arxiv.org/abs/2611.07542
+372,W7162440548,Signs Beat Floats: Low-Rank Double-Binary Adaptation for On-Device Fine-Tuning,2026-05-22,arXiv,https://doi.org/10.48550/arxiv.2605.24058
+373,arXiv:2511.22154,WearVQA: A Visual Question Answering Benchmark for Wearables in Egocentric Authentic Real-world scenarios,2025-11-27,arXiv,https://arxiv.org/abs/2511.22154
+374,arXiv:2608.03880,Evaluating MFU as a Proxy for GPU Power for Energy-Aware Simulation of LLM Training,2026-08-04,arXiv,https://arxiv.org/abs/2608.03880
+375,arXiv:2604.21026,MCAP: Deployment-Time Layer Profiling for Memory-Constrained LLM Inference,2026-04-22,arXiv,https://arxiv.org/abs/2604.21026
+376,arXiv:2506.19884,MNN-AECS: Energy Optimization for LLM Decoding on Mobile Devices via Adaptive Core Selection,2025-06-24,arXiv,https://arxiv.org/abs/2506.19884
+377,W4401307320,Designing Efficient LLM Accelerators for Edge Devices,2024-08-01,Enlighten: Publications (University of Glasgow),https://doi.org/10.48550/arxiv.2408.00462
+378,W7163340497,Toward a Modular Architecture for Embedded AI Agent Systems at the Edge,2026-06-01,arXiv,https://doi.org/10.48550/arxiv.2606.02862
+379,arXiv:2506.11105,Enabling On-Device Medical AI Assistants via Input-Driven Saliency Adaptation,2025-06-07,arXiv,https://arxiv.org/abs/2506.11105
+380,W4404354159,HOBBIT: A Mixed Precision Expert Offloading System for Fast MoE Inference,2024-11-03,arXiv,https://doi.org/10.48550/arxiv.2411.01433
+381,arXiv:2510.01472,LLM-NAS: LLM-driven Hardware-Aware Neural Architecture Search,2025-10-01,arXiv,https://arxiv.org/abs/2510.01472
+382,arXiv:2610.39395,"OPERA: OPamp Design by an Expert-Taught Reasoning Agent, from Specifications to Layout",2026-10-29,arXiv,https://arxiv.org/abs/2610.39395
+383,arXiv:2603.07770,ArcLight: A Lightweight LLM Inference Architecture for Many-Core CPUs,2026-03-08,arXiv,https://arxiv.org/abs/2603.07770
+384,arXiv:2612.01473,Help Is Not Always a Cost: Difficulty-Aware RL for Efficient Hybrid Intelligence,2026-12-01,arXiv,https://arxiv.org/abs/2612.01473
+385,arXiv:2410.12707,FusionLLM: A Decentralized LLM Training System on Geo-distributed GPUs with Adaptive Compression,2024-10-16,arXiv,https://arxiv.org/abs/2410.12707
+386,arXiv:2508.20148,The Anatomy of a Personal Health Agent,2025-08-27,arXiv,https://arxiv.org/abs/2508.20148
+387,W7214568095,Computing Continuum Orchestration for Freshness-Sensitive LLM Inference,2026-09-08,Enlighten: Publications (University of Glasgow),https://eprints.gla.ac.uk/395858/2/395858.pdf
+388,arXiv:2605.17679,PULSE: Agentic Investigation with Passive Sensing for Proactive Affective Intervention in Cancer Survivorship,2026-05-17,arXiv,https://arxiv.org/abs/2605.17679
+389,W7119162283,CSSBench: Evaluating the Safety of Lightweight LLMs against Chinese-Specific Adversarial Patterns,2026-01-02,arXiv,https://doi.org/10.48550/arxiv.2601.00588
+390,arXiv:2604.27085,Efficient Training on Multiple Consumer GPUs with RoundPipe,2026-04-29,arXiv,https://arxiv.org/abs/2604.27085
+391,W7160921889,MemPrivacy: Privacy-Preserving Personalized Memory Management for Edge-Cloud Agents,2026-05-10,arXiv,https://doi.org/10.48550/arxiv.2605.09530
+392,W7139966016,A Pipelined Collaborative Speculative Decoding Framework for Efficient Edge-Cloud LLM Inference,2026-03-19,arXiv,https://doi.org/10.48550/arxiv.2603.19133
+393,arXiv:2601.04680,Leveraging LLMs for Efficient and Personalized Smart Home Automation,2026-01-08,arXiv,https://arxiv.org/abs/2601.04680
+394,W4414988316,Achieving Trustworthy Real-Time Decision Support Systems with Low-Latency Interpretable AI Models,2025-06-24,arXiv,https://doi.org/10.48550/arxiv.2506.20018
+395,W4416184563,DynaKV: Enabling Accurate and Efficient Long-Sequence LLM Decoding on Smartphones,2025-10-20,arXiv,https://doi.org/10.48550/arxiv.2511.07427
+396,arXiv:2504.08242,Jupiter: Fast and Resource-Efficient Collaborative Inference of Generative LLMs on Edge Devices,2025-04-11,arXiv,https://arxiv.org/abs/2504.08242
+397,W7206180727,Hardware Acceleration of Block-Diffusion LLM for Edge Devices,2026-09-01,arXiv,https://doi.org/10.48550/arxiv.2609.01084
+398,arXiv:2402.02805,Graph-enhanced Large Language Models in Asynchronous Plan Reasoning,2024-02-05,arXiv,https://arxiv.org/abs/2402.02805
+399,arXiv:2612.24477,Reviving Persistent Memory in the AI Era: Characterization and Guidelines for CXL-PCM,2026-12-15,arXiv,https://arxiv.org/abs/2612.24477
+400,arXiv:2609.14237,OpWeave: Flexible Operator Disaggregation for Heterogeneous LLM Serving,2026-09-13,arXiv,https://arxiv.org/abs/2609.14237
+401,W7236989231,A local SLM-Based Document Question Answering System with OCR and Vison Support,2026-06-02,NVA (Nasjonalt vitenarkiv),https://nva.sikt.no/registration/019fdbf621f9-ec5f9ee3-3e4e-42f2-a178-bed6c497a7f3
+402,W4417233459,"AppCopilot: Toward General, Accurate, Long-Horizon, and Efficient Mobile Agent",2025-09-02,arXiv,https://doi.org/10.48550/arxiv.2509.02444
+403,W7114799430,MobileFineTuner: A Mobile-Native Framework for On-Device LLM Fine-Tuning in Real-World Embedded AI Applications,2025-12-09,arXiv,https://doi.org/10.48550/arxiv.2512.08211
+404,arXiv:2610.02982,PLCWorld: Benchmarking LLM-Generated PLC Programs in Closed-Loop Plant Simulation,2026-10-02,arXiv,https://arxiv.org/abs/2610.02982
+405,W7224045743,Neural network compression across the cloud-edge continuum,2026-09-29,IRIS Research product catalog (Sapienza University of Rome),https://iris.uniroma1.it/bitstream/11573/1778403/1/Tesi_dottorato_Puglisi.pdf
+406,arXiv:2405.15131,Computational toolkit for predicting thickness of 2D materials using machine learning and autogenerated dataset by large language model,2024-05-24,arXiv,https://arxiv.org/abs/2405.15131
+407,arXiv:2406.18082,Octo-planner: On-device Language Model for Planner-Action Agents,2024-06-26,arXiv,https://arxiv.org/abs/2406.18082
+408,arXiv:2509.07260,HealthSLM-Bench: Benchmarking Small Language Models for Mobile and Wearable Healthcare Monitoring,2025-09-08,arXiv,https://arxiv.org/abs/2509.07260
+409,arXiv:2602.09306,Empowering Contrastive Federated Sequential Recommendation with LLMs,2026-02-10,arXiv,https://arxiv.org/abs/2602.09306
+410,W4415161321,Toward Super Agent System with Hybrid AI Routers,2025-04-11,arXiv,https://doi.org/10.48550/arxiv.2504.10519
+411,arXiv:2505.13840,EfficientLLM: Efficiency in Large Language Models,2025-05-20,arXiv,https://arxiv.org/abs/2505.13840
+412,W7162721498,Puettavien laitteiden datan tulkitseminen suurilla kielimalleilla,2026-05-08,Aaltodoc (Aalto University),
+413,arXiv:2504.13989,Gradual Binary Search and Dimension Expansion : A general method for activation quantization in LLMs,2025-04-18,arXiv,https://arxiv.org/abs/2504.13989
+414,W7125157877,AgenticPruner: MAC-Constrained Neural Network Compression via LLM-Driven Strategy Search,2026-01-18,arXiv,https://doi.org/10.48550/arxiv.2601.12272
+415,arXiv:2609.17110,Agentic RDZ: Autonomous Zone Management with AI Agents and an FR3 Coexistence Use Case,2026-09-15,arXiv,https://arxiv.org/abs/2609.17110
+416,W7197274764,Educational Chatbot for Second Language Acquisition Among Children,2026-04-20,Nazarbayev University Repository (Nazarbayev University),https://nur.nu.edu.kz/bitstreams/d1242577-6ddf-40e6-a7af-e6fbd5c0a46e/download
+417,arXiv:2506.15947,HybridRAG-based LLM Agents for Low-Carbon Optimization in Low-Altitude Economy Networks,2025-06-19,arXiv,https://arxiv.org/abs/2506.15947
+418,W7202157332,ZeroLock: Concurrent Memory-Efficient LLM Training via Modular Update Decoupling,2026-08-08,arXiv,https://doi.org/10.48550/arxiv.2608.07974
+419,W7225147808,MatMoE: Matryoshka Mixture-of-Experts with Dynamic Mixed-Precision Quantization for Efficient Inference,2026-11-01,arXiv,https://doi.org/10.48550/arxiv.2611.01704
+420,arXiv:2610.41919,Matching Workloads to Blackwell: Power-Resolved Benchmarking of NVIDIA B200 and B300 across HPC and AI Workloads,2026-10-30,arXiv,https://arxiv.org/abs/2610.41919
+421,arXiv:2508.15919,HFX: Joint Design of Algorithms and Systems for Multi-SLO Serving and Fast Scaling,2025-08-21,arXiv,https://arxiv.org/abs/2508.15919
+422,arXiv:2402.10076,QUICK: Quantization-aware Interleaving and Conflict-free Kernel for efficient LLM inference,2024-02-15,arXiv,https://arxiv.org/abs/2402.10076
+423,W7252862900,Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression,2026-12-17,arXiv,https://doi.org/10.48550/arxiv.2612.27983
+424,W7160572043,PromptOpt: a systematic framework for prompt optimization in large language models,2026-01-01,DR-NTU (Nanyang Technological University),
+425,arXiv:2511.16683,How Well Do LLMs Understand Tunisian Arabic?,2025-11-12,arXiv,https://arxiv.org/abs/2511.16683
+426,arXiv:2503.11663,MEADOW: Memory-efficient Dataflow and Data Packing for Low Power Edge LLMs,2025-02-14,arXiv,https://arxiv.org/abs/2503.11663
+427,W4415338147,PIPer: On-Device Environment Setup via Online Reinforcement Learning,2025-09-29,arXiv,https://doi.org/10.48550/arxiv.2509.25455
+428,arXiv:2411.04387,Automated Update of Android Deprecated API Usages with Large Language Models,2024-11-07,arXiv,https://arxiv.org/abs/2411.04387
+429,W7172408810,Spatial Prefix Caching for Wireless Edge LLM Inference: A Stochastic-Geometry and Queueing Framework,2026-08-02,arXiv,https://doi.org/10.48550/arxiv.2608.01126
+430,W7169586281,PolyQ: Codesigning End-to-End Quantization Framework for Scalable Edge CPU LLM Inference,2026-07-16,arXiv,https://doi.org/10.48550/arxiv.2607.14618
+431,W7165403290,"Execution-State Capsules: Graph-Bound Execution-State Checkpoint and Restore for Low-Latency, Small-Batch, On-Device Physical-AI Serving",2026-06-18,arXiv,https://doi.org/10.48550/arxiv.2606.20537
+432,W7165948101,Forget to Improve: On-Device LLM-Agent Continual Learning via Budget-Curated Memory,2026-06-23,arXiv,https://doi.org/10.48550/arxiv.2606.25115
+433,W4415134919,CLONE: Customizing LLMs for Efficient Latency-Aware Inference at the Edge,2025-06-03,arXiv,https://doi.org/10.48550/arxiv.2506.02847
+434,W7135242154,MobileKernelBench: Can LLMs Write Efficient Kernels for Mobile Devices?,2026-03-12,arXiv,https://doi.org/10.48550/arxiv.2603.11935
+435,arXiv:2507.03308,Hummingbird: A Smaller and Faster Large Language Model Accelerator on Embedded FPGA,2025-07-04,arXiv,https://arxiv.org/abs/2507.03308
+436,arXiv:2609.12412,HoliBench: A Cross-Platform Benchmarking and Deployment Toolkit for Foundation Models in CPS-IoT Applications,2026-09-11,arXiv,https://arxiv.org/abs/2609.12412
+437,W7198610237,SLA-Constrained Split Inference and Adaptive Stage Placement for Generative AI Offloading in Edge-Fog Systems,2026-05-14,Nazarbayev University Repository (Nazarbayev University),https://nur.nu.edu.kz/bitstreams/926e6833-f817-453e-ba0a-70960ca20607/download
+438,W7239898719,Pando: Noise-Coupled Parallel Draft Trees for Efficient Edge Speculative Decoding,2026-11-24,arXiv,https://doi.org/10.48550/arxiv.2611.32269
+439,arXiv:2512.12004,EnviroLLM: Resource Tracking and Optimization for Local AI,2025-12-12,arXiv,https://arxiv.org/abs/2512.12004
+440,arXiv:2407.07061,Internet of Agents: Weaving a Web of Heterogeneous Agents for Collaborative Intelligence,2024-07-09,arXiv,https://arxiv.org/abs/2407.07061
+441,arXiv:2405.15877,Basis Selection: Low-Rank Decomposition of Pretrained Large Language Models for Target Applications,2024-05-24,arXiv,https://arxiv.org/abs/2405.15877
+442,arXiv:2408.03160,User-in-the-loop Evaluation of Multimodal LLMs for Activity Assistance,2024-08-04,arXiv,https://arxiv.org/abs/2408.03160
+443,arXiv:2605.10204,"3DReflecNet: A Large-Scale Dataset for 3D Reconstruction of Reflective, Transparent, and Low-Texture Objects",2026-05-11,arXiv,https://arxiv.org/abs/2605.10204
+444,arXiv:2602.16760,Privacy-Aware Split Inference with Speculative Decoding for Large Language Models over Wide-Area Networks,2026-02-18,arXiv,https://arxiv.org/abs/2602.16760
+445,W4391376827,Mobile-Agent: Autonomous Multi-Modal Mobile Device Agent with Visual Perception,2024-01-29,arXiv,https://doi.org/10.48550/arxiv.2401.16158
+446,arXiv:2601.21365,"Small models, big threats: Characterizing safety challenges from low-compute AI models",2026-01-29,arXiv,https://arxiv.org/abs/2601.21365
+447,arXiv:2605.01546,6G Needs Agents: Toward Agentic AI-Native Networks for Autonomous Intelligence,2026-05-02,arXiv,https://arxiv.org/abs/2605.01546
+448,W4415112253,Rethinking Hate Speech Detection on Social Media: Can LLMs Replace Traditional Models?,2025-06-15,arXiv,https://doi.org/10.48550/arxiv.2506.12744
+449,W4417529992,Beyond the Benchmark: Innovative Defenses Against Prompt Injection Attacks,2025-12-18,arXiv,https://doi.org/10.48550/arxiv.2512.16307
+450,arXiv:2603.29483,CXLRAMSim v1.0: System-Level Exploration of CXL Memory Expander Cards,2026-03-31,arXiv,https://arxiv.org/abs/2603.29483
+451,W7163911156,The Fine-Tuning Trap: Evaluating Negative Transfer and the Role of PEFT in Sub-1B Mathematical Reasoning,2026-06-05,arXiv,https://doi.org/10.48550/arxiv.2606.06920
+452,arXiv:2610.15629,The Price of Precision: A Calibrated Cost Model for Mixed-Precision LLM Serving,2026-10-11,arXiv,https://arxiv.org/abs/2610.15629
+453,W7124445534,Advancing Model Refinement: Muon-Optimized Distillation and Quantization for LLM Deployment,2026-01-14,arXiv,https://doi.org/10.48550/arxiv.2601.09865
+454,arXiv:2605.27428,$E^3$-Agent: An Executable and Evolving Agent for Resource Management of Edge Generative Inference,2026-05-21,arXiv,https://arxiv.org/abs/2605.27428
+455,W7223159974,Profiling Long-Context LLM Inference on a Memory-Constrained Consumer GPU,2026-01-01,KTH Publication Database DiVA (KTH Royal Institute of Technology),http://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-390635
+456,W7221826028,SchemaWeaver: Accelerating On-Device Mobile Agentic AI via Schema-Guided Parallel LLM Decoding,2026-10-12,arXiv,https://doi.org/10.48550/arxiv.2610.17436
+457,arXiv:2602.07306,Parallel Track Transformers: Enabling Fast GPU Inference with Reduced Synchronization,2026-02-07,arXiv,https://arxiv.org/abs/2602.07306
+458,W7172409832,Energy Efficiency of Locally Deployed LLMs: A Preliminary Quantitative GPU Power Benchmark on Consumer Hardware,2026-06-12,arXiv,https://doi.org/10.48550/arxiv.2608.00008
+459,W7213528767,Large Language Model based air quality monitoring and localized alert generation,2026-09-16,arXiv,https://doi.org/10.48550/arxiv.2609.17954
+460,W7167726312,Energy-Efficient GPU DVFS for Fine-Tuning of SLMs on Resource-constrained Embedded Devices,2026-07-07,arXiv,https://doi.org/10.48550/arxiv.2607.05933
+461,arXiv:2506.10470,TD-Pipe: Temporally-Disaggregated Pipeline Parallelism Architecture for High-Throughput LLM Inference,2025-06-12,arXiv,https://arxiv.org/abs/2506.10470
+462,W7221807935,DVTR-KD: Distilling Vision-Language Models via Intermediate Visual Token Reconstruction,2026-10-13,arXiv,https://doi.org/10.48550/arxiv.2610.17853
+463,arXiv:2609.26828,Bridging LLM Serving and CXL-SSDs with Chunk-Aware KV Cache Management,2026-09-20,arXiv,https://arxiv.org/abs/2609.26828
+464,W4415192221,MathReal: We Keep It Real! A Real Scene Benchmark for Evaluating Math Reasoning in Multimodal Large Language Models,2025-08-08,arXiv,https://doi.org/10.48550/arxiv.2508.06009
+465,W7202260835,ImpactHO: Importance-Aware KV Cache Transfer for Multi-User Edge LLM Handover,2026-08-11,arXiv,https://doi.org/10.48550/arxiv.2608.10545
+466,arXiv:2610.14804,AgentWeave: Efficient Distributed Agent Serving via Flow Decomposition,2026-10-10,arXiv,https://arxiv.org/abs/2610.14804
+467,W7220811926,Automated Intrusion Detection and Prevention for IoT Security Using Machine Learning and Large Language Models,2026-06-17,UTUPub (University of Turku),https://www.utupub.fi/bitstreams/7cbbd8cb-8e7d-487e-ad2e-db8849a25a47/download
+468,W4392929853,Recurrent Drafter for Fast Speculative Decoding in Large Language Models,2024-03-14,arXiv,https://doi.org/10.48550/arxiv.2403.09919
+469,W7204944124,Deploying DeepSeek 175B Locally on a Single Consumer-Grade RTX 4060 Laptop with 32GB RAM for 200k-Scale Protein-Ligand Virtual Screening,2026-08-31,arXiv,https://doi.org/10.48550/arxiv.2608.30877
+470,arXiv:2610.30004,"Every Alarm Has a Cause: An Open Generator of Telecom Alarm Storms with Exact Root Causes, Bound to NORIA-O, RFC 8632 and TMF642",2026-10-21,arXiv,https://arxiv.org/abs/2610.30004
+471,W7126138383,"Cognify: An On-Device, AI-powered Learning Assistant",2025-09-01,DSpace@MIT (Massachusetts Institute of Technology),
+472,arXiv:2512.21031,Learning the Macroeconomic Language,2025-12-24,arXiv,https://arxiv.org/abs/2512.21031
+473,W4400434161,MobileExperts: A Dynamic Tool-Enabled Agent Team in Mobile Devices,2024-07-04,arXiv,https://doi.org/10.48550/arxiv.2407.03913
+474,arXiv:2604.26394,SecMate: Multi-Agent Adaptive Cybersecurity Troubleshooting with Tri-Context Personalization,2026-04-29,arXiv,https://arxiv.org/abs/2604.26394
+475,arXiv:2411.02530,A Comprehensive Study on Quantization Techniques for Large Language Models,2024-10-30,arXiv,https://arxiv.org/abs/2411.02530
+476,arXiv:2511.02894,Adaptive and Robust Data Poisoning Detection and Sanitization in Wearable IoT Systems using Large Language Models,2025-11-04,arXiv,https://arxiv.org/abs/2511.02894
+477,W7164917389,Edge-Inference Governors Need Memory-Clock State,2026-06-15,arXiv,https://doi.org/10.48550/arxiv.2606.16106
+478,W7131893620,"RAGdb: A Zero-Dependency, Embeddable Architecture for Multimodal Retrieval-Augmented Generation on the Edge",2026-02-01,arXiv,https://doi.org/10.48550/arxiv.2602.22217
+479,arXiv:2608.25062,FLINT: Efficiently Leveraging High Bandwidth Flash for Capacity-Scalable LLM Inference Acceleration,2026-08-25,arXiv,https://arxiv.org/abs/2608.25062
+480,W7170034123,Athena-Brain Technical Report: An Efficient Robot Brain for General Intelligence and Embodied Interaction,2026-07-21,arXiv,https://doi.org/10.48550/arxiv.2607.18985
+481,arXiv:2511.11608,"Why Should the Server Do It All?: A Scalable, Versatile, and Model-Agnostic Framework for Server-Light DNN Inference over Massively Distributed Clients via Training-Free Intermediate Feature Compression",2025-11-03,arXiv,https://arxiv.org/abs/2511.11608
+482,arXiv:2510.26101,QCoder Benchmark: Bridging Language Generation and Quantum Hardware through Simulator-Based Feedback,2025-10-30,arXiv,https://arxiv.org/abs/2510.26101
+483,W4392223155,MobiLlama: Towards Accurate and Lightweight Fully Transparent GPT,2024-02-26,arXiv,https://doi.org/10.48550/arxiv.2402.16840
+484,arXiv:2607.26633,NELSSA: A GPU-PNM Heterogeneous System for Mixed-Length LLM Serving via Length-based Request Placement,2026-07-29,arXiv,https://arxiv.org/abs/2607.26633
+485,arXiv:2505.10924,A Survey on the Safety and Security Threats of Computer-Using Agents: JARVIS or Ultron?,2025-05-16,arXiv,https://arxiv.org/abs/2505.10924
+486,arXiv:2605.17222,Triple-Hoisted Baby-Step Giant-Step Linear Transformation over CKKS Homomorphic Encryption and Hardware Accelerator,2026-05-17,arXiv,https://arxiv.org/abs/2605.17222
+487,W7164826052,Efficient On-Device Diffusion LLM Inference with Mobile NPU,2026-06-11,arXiv,https://doi.org/10.48550/arxiv.2606.13740
+488,arXiv:2607.00760,MosaicKV: Serving Long-Context LLMs with Dynamic Two-D KV Cache Sparsity,2026-07-01,arXiv,https://arxiv.org/abs/2607.00760
+489,arXiv:2603.28768,CRAFT: Fine-Grained Cost-Aware Expert Replication For Efficient Mixture-of-Experts Serving,2026-01-12,arXiv,https://arxiv.org/abs/2603.28768
+490,W7212226223,Building py-kvcache: A Performance Characterization of External KV Caching for vLLM with NVMe SSDs,2026-09-10,arXiv,https://doi.org/10.48550/arxiv.2609.11744
+491,W7214794087,OmniTide: Co-Designing Algorithms and Systems for Efficient On-Device Omni-LLM Streaming,2026-09-28,arXiv,https://doi.org/10.48550/arxiv.2609.34653
+492,W7160945993,Large Language Models over Networks: Collaborative Intelligence under Resource Constraints,2026-05-09,arXiv,https://doi.org/10.48550/arxiv.2605.08626
+493,W7164268270,Toward Bandwidth-Centric Architectures for Fast and Efficient Large Language Model Inference,2026-01-01,Digital Access to Scholarship at Harvard (DASH) (Harvard University),https://dash.harvard.edu/bitstreams/4e6a0ce0-565b-4f1d-8d10-ee3cdf121118/download
+494,W7225651317,TimeOmni-Live: Continuous & Live Time Series Understanding with Long-Term Memory,2026-11-06,arXiv,https://doi.org/10.48550/arxiv.2611.09502
+495,arXiv:2411.05288,Balancing Pipeline Parallelism with Vocabulary Parallelism,2024-11-08,arXiv,https://arxiv.org/abs/2411.05288
+496,W7155015707,AdaDINO: Context-Adaptive DINO-Distilled Vision Foundation Models for Efficient Open-Vocabulary Edge Inference,2026-04-17,arXiv,https://doi.org/10.48550/arxiv.2604.15622
+497,arXiv:2606.02482,X-Stream: Exploring MLLMs as Multiplexers for Multi-Stream Understanding,2026-06-01,arXiv,https://arxiv.org/abs/2606.02482
+498,arXiv:2403.01136,LLM-PQ: Serving LLM on Heterogeneous Clusters with Phase-Aware Partition and Adaptive Quantization,2024-03-02,arXiv,https://arxiv.org/abs/2403.01136
+499,W7235819705,Multi-Dimensional IT Ticket Analysis: A Comparison of Encoder Models and Small Language Models,2026-09-17,HAL,
+500,W7197353311,Cost-Effective Development of Educational Chatbots: Training and Inference Optimization,2025-05-12,Nazarbayev University Repository (Nazarbayev University),https://nur.nu.edu.kz/handle/123456789/10558
+501,W7225141889,Ripple: Deadline-Aware CPU-GPU Sharing for Embodied Inference,2026-10-31,arXiv,https://doi.org/10.48550/arxiv.2611.01067
+502,arXiv:2611.02975,Introducing Cluster Efficiency to LLM Serving: Pooling Economical Accelerators over Fast Interconnects,2026-11-02,arXiv,https://arxiv.org/abs/2611.02975
+503,arXiv:2411.13604,RadPhi-3: Small Language Models for Radiology,2024-11-19,arXiv,https://arxiv.org/abs/2411.13604
+504,arXiv:2511.15015,Dynamic Expert Quantization for Scalable Mixture-of-Experts Inference,2025-11-19,arXiv,https://arxiv.org/abs/2511.15015
+505,arXiv:2606.29580,MAM-AI: An On-Device Medical Retrieval-Augmented Generation System for Nurses and Midwives in Zanzibar,2026-06-28,arXiv,https://arxiv.org/abs/2606.29580
+506,W7235758952,SpecRelay: Amortize or Avoid the Round Trip in Edge-Cloud Speculative Decoding,2026-11-13,arXiv,https://doi.org/10.48550/arxiv.2611.18963
+507,W4416944553,"Edge Deployment of Small Language Models, a comprehensive comparison of CPU, GPU and NPU backends",2025-11-27,arXiv,https://doi.org/10.48550/arxiv.2511.22334
+508,arXiv:2508.00904,Forecasting LLM Inference Performance via Hardware-Agnostic Analytical Modeling,2025-07-29,arXiv,https://arxiv.org/abs/2508.00904
+509,arXiv:2605.22106,ArborKV: Structure-Aware KV Cache Management for Scaling Tree-based LLM Reasoning,2026-05-21,arXiv,https://arxiv.org/abs/2605.22106
+510,W7133345755,GroupGPT: A Token-efficient and Privacy-preserving Agentic Framework for Multi-User Chat Assistant,2026-03-01,arXiv,https://doi.org/10.48550/arxiv.2603.01059
+511,W7150748881,ECG Foundation Models and Medical LLMs for Agentic Cardiovascular Intelligence at the Edge: A Review and Outlook,2026-04-02,arXiv,https://doi.org/10.48550/arxiv.2604.02501
+512,arXiv:2608.26926,A Layer Importance Metric for Quantization Accounting for the Speed-Quality Trade-off in Autoregressive Models,2026-08-27,arXiv,https://arxiv.org/abs/2608.26926
+513,arXiv:2512.24157,Training Report of TeleChat3-MoE,2025-12-30,arXiv,https://arxiv.org/abs/2512.24157
+514,arXiv:2408.12561,ssProp: Energy-Efficient Training for Convolutional Neural Networks with Scheduled Sparse Back Propagation,2024-08-22,arXiv,https://arxiv.org/abs/2408.12561
+515,W4399596941,Turbo Sparse: Achieving LLM SOTA Performance with Minimal Activated Parameters,2024-06-10,arXiv,https://doi.org/10.48550/arxiv.2406.05955
+516,W7155049044,Do LLMs Need to See Everything? A Benchmark and Study of Failures in LLM-driven Smartphone Automation using Screentext vs. Screenshots,2026-04-20,arXiv,https://doi.org/10.48550/arxiv.2604.17817
+517,arXiv:2507.04067,HAWK: A Hierarchical Workflow Framework for Multi-Agent Collaboration,2025-07-05,arXiv,https://arxiv.org/abs/2507.04067
+518,arXiv:2508.09173,Camel: Energy-Aware LLM Inference on Resource-Constrained Devices,2025-08-07,arXiv,https://arxiv.org/abs/2508.09173
+519,arXiv:2604.20738,RespondeoQA: a Benchmark for Bilingual Latin-English Question Answering,2026-04-22,arXiv,https://arxiv.org/abs/2604.20738
+520,W7162565777,MobileMoE: Scaling On-Device Mixture of Experts,2026-05-26,arXiv,https://doi.org/10.48550/arxiv.2605.27358
+521,W7155031985,Toward Zero-Egress Psychiatric AI: On-Device LLM Deployment for Privacy-Preserving Mental Health Decision Support,2026-04-20,arXiv,https://doi.org/10.48550/arxiv.2604.18302
+522,arXiv:2606.22621,Multi-Level Resistive Synapses for On-Chip Neural Networks: A Physics-Based Design of a Memristive Crossbar Fabric with Quasi-Continuous Conductance States,2026-06-21,arXiv,https://arxiv.org/abs/2606.22621
+523,W7206209575,DRLM: Deep Reinforcement Learning-Based LLM Query Orchestration in Edge Environments,2026-08-31,arXiv,https://doi.org/10.48550/arxiv.2609.00442
+524,arXiv:2502.04387,FedP$^2$EFT: Federated Learning to Personalize PEFT for Multilingual LLMs,2025-02-05,arXiv,https://arxiv.org/abs/2502.04387
+525,W7118348135,"Warp-Cortex: An Asynchronous, Memory-Efficient Architecture for Million-Agent Cognitive Scaling on Consumer Hardware",2026-01-03,arXiv,https://doi.org/10.48550/arxiv.2601.01298
+526,arXiv:2405.10448,Dynamic In-context Learning with Conversational Models for Data Extraction and Materials Property Prediction,2024-05-16,arXiv,https://arxiv.org/abs/2405.10448
+527,arXiv:2611.19861,HBF-EventLab: A Discrete-Event Simulator for Studying Host-Device Coordination in High Bandwidth Flash,2026-11-15,arXiv,https://arxiv.org/abs/2611.19861
+528,arXiv:2501.09355,YETI (YET to Intervene) Proactive Interventions by Multimodal AI Agents in Augmented Reality Tasks,2025-01-16,arXiv,https://arxiv.org/abs/2501.09355
+529,W4417168630,CarbonCall: Sustainability-Aware Function Calling for Large Language Models on Edge Devices,2025-04-29,arXiv,https://doi.org/10.48550/arxiv.2504.20348
+530,arXiv:2410.00531,TPI-LLM: Serving 70B-scale LLMs Efficiently on Low-resource Edge Devices,2024-10-01,arXiv,https://arxiv.org/abs/2410.00531
+531,W4414430426,Spatio-Temporal Pruning for Compressed Spiking Large Language Models,2025-08-23,arXiv,https://doi.org/10.48550/arxiv.2508.20122
+532,arXiv:2612.35933,Duet: Harmonizing Compute and Memory Demands for LLM Decoding,2026-12-21,arXiv,https://arxiv.org/abs/2612.35933
+533,W7216796147,Hardware/Neural Network Codesign for Energy-Efficient Inference on Edge Devices with Optimal Mapping and Compression,2024-09-16,PORTO@Iris,https://iris.polito.it/bitstream/11583/2993948/2/conv_phd%20thesis%20emanuele%20valpreda.pdf
+534,W4392971568,LLM as a System Service on Mobile Devices,2024-03-18,arXiv,https://doi.org/10.48550/arxiv.2403.11805
+535,W7213388203,"Pretraining, Quantization, and Evaluation of Romanian Small Language Models",2026-01-01,Lund University Publications Student Papers (Lund University),https://lup.lub.lu.se/student-papers/record/9236135/file/9236172.pdf
+536,arXiv:2608.27219,BALMS: Benchmarking Agentic LLMs for Longitudinal Mental Health Sensing,2026-08-27,arXiv,https://arxiv.org/abs/2608.27219
+537,W7253903057,Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference,2026-12-18,arXiv,https://doi.org/10.48550/arxiv.2612.31103
+538,W7223131463,CovNav: Conformal Prediction-Guided Adaptive Inference for Object Goal Navigation,2026-10-20,arXiv,https://doi.org/10.48550/arxiv.2610.27677
+539,W7165438102,Optimering av latens för multimodal AI på Android : En modulär pipeline-metod,2026-01-01,DiVA (Linkoping University),http://urn.kb.se/resolve?urn=urn:nbn:se:liu:diva-224849
+540,arXiv:2502.11007,"Device-Cloud Collaborative LLM Inference with Multi-Modal, Multi-Task, Multi-Turn Conversations",2025-02-16,arXiv,https://arxiv.org/abs/2502.11007
+541,arXiv:2410.03804,Mixture of Attentions For Speculative Decoding,2024-10-04,arXiv,https://arxiv.org/abs/2410.03804
+542,arXiv:2609.05327,LLM-Driven Algorithm Design for Quantum Circuit Synthesis based on Binary Decision Diagrams,2026-09-04,arXiv,https://arxiv.org/abs/2609.05327
+543,W7169975642,디지털 트윈 기반 온디바이스 소형 언어 모델을 활용한 경량 로봇 제어 시스템,2026-01-01,Seoul National University Open Repository (Seoul National University),
+544,W7204199075,Development and Feasibility Evaluation of an Edge AI as Medical Device System for Breast Cancer Multidisciplinary Team Meetings,2026-08-22,arXiv,https://doi.org/10.48550/arxiv.2608.22108
+545,arXiv:2605.03111,Benchmarking Local Language Models for Social Robots using Edge Devices,2026-05-04,arXiv,https://arxiv.org/abs/2605.03111
+546,W4402953871,"Research on LLM Acceleration Using the High-Performance RISC-V Processor ""Xiangshan"" (Nanhu Version) Based on the Open-Source Matrix Instruction Set Extension (Vector Dot Product)",2024-09-01,arXiv,https://doi.org/10.48550/arxiv.2409.00661
+547,arXiv:2606.30062,"Little Brains, Big Feats: Exploring Compact Language Models",2026-06-29,arXiv,https://arxiv.org/abs/2606.30062
+548,arXiv:2508.00370,EdgeInfinite-Instruct: Bridging SFT-Based Optimization and NPU-Level Efficiency for Edge Devices,2025-08-01,arXiv,https://arxiv.org/abs/2508.00370
+549,arXiv:2610.14935,BSIPipe: Bidirectional Sequence-Level Interleaved Pipeline Parallelism for Long-Sequence Large Language Model Training,2026-10-10,arXiv,https://arxiv.org/abs/2610.14935
+550,W7247812095,EdgeVisor: Breaking the Optimization Deadlock in Collaborative LLM Inference across Mobile Devices,2026-12-05,arXiv,https://doi.org/10.48550/arxiv.2612.08632
+551,arXiv:2509.19855,CollaPipe: Adaptive Segment-Optimized Pipeline Parallelism for Collaborative LLM Training in Heterogeneous Edge Networks,2025-09-24,arXiv,https://arxiv.org/abs/2509.19855
+552,W4403752346,KodeXv0.1: A Family of State-of-the-Art Financial Large Language Models,2024-09-13,RePEc: Research Papers in Economics,https://doi.org/10.48550/arxiv.2409.13749
+553,W7166812435,LASER: Load-Aware Serving with Early-Exit for Reasoning LLMs at the Edge,2026-06-30,arXiv,https://doi.org/10.48550/arxiv.2606.31580
+554,W7164836030,VHDLSuite: Unified Pipeline for LLM VHDL Generation with Data Synthesis and Evaluation,2026-06-11,arXiv,https://doi.org/10.48550/arxiv.2606.13735
+555,W4394867330,Training a Vision Language Model as Smartphone Assistant,2024-04-12,arXiv,https://doi.org/10.48550/arxiv.2404.08755
+556,arXiv:2610.15228,Words to World: Benchmarking LLMs in Interactive Physical Environments,2026-10-10,arXiv,https://arxiv.org/abs/2610.15228
+557,W7155304877,Hierlite - parameter-efficient language modeling via agglomerative hierarchical clustering for edge deployment,2026-01-01,DR-NTU (Nanyang Technological University),
+558,arXiv:2609.11231,A Voice-Interactive Multi-Agent System for Smart Operating Rooms: Architecture Design and Key Technologies,2026-09-10,arXiv,https://arxiv.org/abs/2609.11231
+559,W7252496039,PrivGate: On-Device Disclosure Control against Cumulative Privacy Leakage in LLM Conversations,2026-12-15,arXiv,https://doi.org/10.48550/arxiv.2612.23838
+560,W7167016463,BaseRT: Best-in-Class LLM Inference on Apple Silicon via Native Metal,2026-07-01,arXiv,https://doi.org/10.48550/arxiv.2607.00501
+561,W7220357618,Agentic RF Intelligence: Multi-Timescale 6G Sensing and Reasoning with On-Device Foundation Models,2026-10-02,arXiv,https://doi.org/10.48550/arxiv.2610.03139
+562,W4395483916,Assessing The Potential Of Mid-Sized Language Models For Clinical QA,2024-04-24,arXiv,https://doi.org/10.48550/arxiv.2404.15894
+563,arXiv:2510.19498,Energy-Efficient and Dequantization-Free Q-LLMs: A Spiking Neural Network Approach to Salient Value Mitigation,2025-10-22,arXiv,https://arxiv.org/abs/2510.19498
+564,arXiv:2511.21669,DSD: A Distributed Speculative Decoding Solution for Edge-Cloud Agile Large Model Serving,2025-11-26,arXiv,https://arxiv.org/abs/2511.21669
+565,arXiv:2510.15946,"Fall into a Pit, Gain in a Wit: Cognitive-Guided Harmful Meme Detection via Misjudgment Risk Pattern Retrieval",2025-10-10,arXiv,https://arxiv.org/abs/2510.15946
+566,W7155527851,IMU4D: 4D Human-Object Understanding from Wearable IMUs,2026-04-23,arXiv,https://doi.org/10.48550/arxiv.2604.21926
+567,W7221912738,ixi-sLM: On-Device sLM for AI Call Agent Service,2026-10-14,arXiv,https://doi.org/10.48550/arxiv.2610.19382
+568,W7162052579,Kratos : an offline AI-assisted security analysis system for Edge devices,2026-01-01,Theseus (Ammattikorkeakoulujen),https://www.theseus.fi/bitstream/10024/919375/3/Tahrim_Walid%20Hassan.pdf
+569,arXiv:2605.26086,Claw-Anything: Benchmarking Always-On Personal Assistants with Broader Access to User's Digital World,2026-05-25,arXiv,https://arxiv.org/abs/2605.26086
+570,W7216001966,AIR-LLM: Broadcasting AI Weights over Radio for Memory-Free Edge LLM Inference via RF Computing,2026-09-30,arXiv,https://doi.org/10.48550/arxiv.2610.00465
+571,arXiv:2511.09741,TawPipe: Topology-Aware Weight Pipeline Parallelism for Accelerating Long-Context Large Models Training,2025-11-12,arXiv,https://arxiv.org/abs/2511.09741
+572,W7240050363,AutoRSP: An AI Agent for Radar Sensing Pipeline Design,2026-11-25,arXiv,https://doi.org/10.48550/arxiv.2611.34754
+573,arXiv:2611.06513,HELIX: HEterogeneous LLM Inference with FleXible and Fine-Grained Partitioning,2026-11-04,arXiv,https://arxiv.org/abs/2611.06513
+574,W7214003627,VPRune: Efficient Training-free Pre-LLM Visual Token Pruning,2026-09-21,arXiv,https://doi.org/10.48550/arxiv.2609.24485
+575,W4407696137,"Biases in Edge Language Models: Detection, Analysis, and Mitigation",2025-02-17,Enlighten: Publications (University of Glasgow),https://doi.org/10.48550/arxiv.2502.11349
+576,arXiv:2509.26351,LLM-Assisted Emergency Triage Benchmark: Bridging Hospital-Rich and MCI-Like Field Simulation,2025-09-30,arXiv,https://arxiv.org/abs/2509.26351
+577,arXiv:2511.13410,Mem-PAL: Towards Memory-based Personalized Dialogue Assistants for Long-term User-Agent Interaction,2025-11-17,arXiv,https://arxiv.org/abs/2511.13410
+578,W4415154443,"MCP Bridge: A Lightweight, LLM-Agnostic RESTful Proxy for Model Context Protocol Servers",2025-04-11,arXiv,https://doi.org/10.48550/arxiv.2504.08999
+579,W7139471472,"Avaliação empírica de modelos open-weight para processamento de áudio de aulas : SOLAS, um pipeline de código aberto",2025-01-01,Lume (Universidade Federal do Rio Grande do Sul),https://lume.ufrgs.br/bitstream/10183/302080/1/001302410.pdf
+580,W7161691250,CommitDistill: A Lightweight Knowledge-Centric Memory Layer for Software Repositories,2026-05-18,arXiv,https://doi.org/10.48550/arxiv.2605.18284
+581,arXiv:2602.18750,HillInfer: Efficient Long-Context LLM Inference on the Edge with Hierarchical KV Eviction using SmartSSD,2026-02-21,arXiv,https://arxiv.org/abs/2602.18750
+582,arXiv:2404.02588,Large Language Models for Expansion of Spoken Language Understanding Systems to New Languages,2024-04-03,arXiv,https://arxiv.org/abs/2404.02588
+583,arXiv:2506.01352,TAH-QUANT: Effective Activation Quantization in Pipeline Parallelism over Slow Network,2025-06-02,arXiv,https://arxiv.org/abs/2506.01352
+584,W4417531570,Beyond Training: Enabling Self-Evolution of Agents with MOBIMEM,2025-12-15,arXiv,https://doi.org/10.48550/arxiv.2512.15784
+585,W7211989062,A Measurement Study of LLM Inference Trade-offs Across Edge Continuum Hardware,2026-09-08,arXiv,https://doi.org/10.48550/arxiv.2609.08307
+586,arXiv:2609.06940,Unified AI Gateway: A Framework for Joint Model Routing and KV Cache Management,2026-09-07,arXiv,https://arxiv.org/abs/2609.06940
+587,W4415327344,Effective and Efficient Schema-aware Information Extraction Using On-Device Large Language Models,2025-05-21,arXiv,https://doi.org/10.48550/arxiv.2505.14992
+588,W4396815596,QServe: W4A8KV4 Quantization and System Co-design for Efficient LLM Serving,2024-05-07,arXiv,https://doi.org/10.48550/arxiv.2405.04532
+589,arXiv:2408.09632,MoDeGPT: Modular Decomposition for Large Language Model Compression,2024-08-19,arXiv,https://arxiv.org/abs/2408.09632
+590,arXiv:2609.21264,Programming AMD XDNA NPUs with Open-source Compiler Tools: A FlashAttention Case Study,2026-09-18,arXiv,https://arxiv.org/abs/2609.21264
+591,W7164010658,AlignFed: Alignment-Aware Asynchronous Federated Fine-Tuning for Large Language Models in Heterogeneous Edge Environments,2026-06-06,arXiv,https://doi.org/10.48550/arxiv.2606.08197
+592,arXiv:2506.01986,SpecMemo: Speculative Decoding is in Your Pocket,2025-05-16,arXiv,https://arxiv.org/abs/2506.01986
+593,arXiv:2505.21487,Hardware-Efficient Attention for Fast Decoding,2025-05-27,arXiv,https://arxiv.org/abs/2505.21487
+594,W7241648158,Ternix: Learning and Deploying Ternary Language Models with Shared Scaling,2026-11-26,arXiv,https://doi.org/10.48550/arxiv.2611.36480
+595,arXiv:2405.16444,CacheBlend: Fast Large Language Model Serving for RAG with Cached Knowledge Fusion,2024-05-26,arXiv,https://arxiv.org/abs/2405.16444
+596,W4417031039,KVNAND: Efficient On-Device Large Language Model Inference Using DRAM-Free In-Flash Computing,2025-12-03,arXiv,https://doi.org/10.48550/arxiv.2512.03608
+597,W7164986735,AnchorKV: Safety-Aware KV Cache Compression via Soft Penalty with a Refusal Anchor,2026-06-16,arXiv,https://doi.org/10.48550/arxiv.2606.17872
+598,W7252911458,FaithKV: Diagnosing and Mitigating Faithfulness Collapse in Heterogeneous KV-Cache Collaboration,2026-12-17,arXiv,https://doi.org/10.48550/arxiv.2612.28330
+599,arXiv:2406.19263,Read Anywhere Pointed: Layout-aware GUI Screen Reading with Tree-of-Lens Grounding,2024-06-27,arXiv,https://arxiv.org/abs/2406.19263
+600,W7113486463,Učinkovito prilagajanje velikih jezikovnih modelov na mobilnih napravah,2025-11-04,Repository of the University of Ljubljana (University of Ljubljana),https://repozitorij.uni-lj.si/IzpisGradiva.php?id=175561
+601,W7127237122,Edge-LLMs: Edge-Device Large Language Model Competition,2024-12-09,Open Repository and Bibliography (University of Luxembourg),https://orbilu.uni.lu/bitstream/10993/67622/1/14_Edge_LLMs_Edge_Device_Large%20%281%29.pdf
+602,arXiv:2510.18121,Efficient Long-context Language Model Training by Core Attention Disaggregation,2025-10-20,arXiv,https://arxiv.org/abs/2510.18121
+603,W7164054598,Streaming Interventions: Can Video Large Language Models Correct Mistakes as They Occur?,2026-06-08,arXiv,https://doi.org/10.48550/arxiv.2606.09547
+604,W7214670458,"HybridInfer: Thermal-Aware Reinforcement-Learning Tier Routing for On-Device, Edge, and Cloud LLM Inference",2026-07-14,arXiv,https://doi.org/10.48550/arxiv.2609.30270
+605,W4416123627,PIPO: Pipelined Offloading for Efficient Inference on Consumer Devices,2025-03-15,arXiv,https://doi.org/10.48550/arxiv.2504.03664
+606,W4417086932,MemLoRA: Distilling Expert Adapters for On-Device Memory Systems,2025-12-04,arXiv,https://doi.org/10.48550/arxiv.2512.04763
+607,arXiv:2409.06067,MLLM-LLaVA-FL: Multimodal Large Language Model Assisted Federated Learning,2024-09-09,arXiv,https://arxiv.org/abs/2409.06067
+608,W7252307997,The Commitment Tail: Do In-Flight LLM Requests Need Rescue When an Edge Digital Twin Goes Stale?,2026-12-11,arXiv,https://doi.org/10.48550/arxiv.2612.19471
+609,W7148461762,Spectral Compact Training: Pre-Training Large Language Models via Permanent Truncated SVD and Stiefel QR Retraction,2026-04-01,arXiv,https://doi.org/10.48550/arxiv.2604.00733
+610,arXiv:2602.05116,GPU-to-Grid: Voltage Regulation via GPU Utilization Control,2026-02-04,arXiv,https://arxiv.org/abs/2602.05116
+611,W7214740290,Empowering Hybrid Attention Models on NPUs,2026-09-26,arXiv,https://doi.org/10.48550/arxiv.2609.32114
+612,arXiv:2604.02556,Fast NF4 Dequantization Kernels for Large Language Model Inference,2026-04-02,arXiv,https://arxiv.org/abs/2604.02556
+613,W4393399522,Transformer-Lite: High-efficiency Deployment of Large Language Models on Mobile Phone GPUs,2024-03-29,arXiv,https://doi.org/10.48550/arxiv.2403.20041
+614,W7128808454,From Throughput to Deployment Decisions: Roofline-Based Diagnosis for On-Device LLM Inference,2026-02-12,arXiv,https://doi.org/10.48550/arxiv.2602.11506
+615,W7165632155,Enabling Cloud-Level Accuracy in Edge AI through IoT Data Preprocessing,2026-06-21,arXiv,https://doi.org/10.48550/arxiv.2606.22496
+616,arXiv:2612.33453,CoordFlow: Taming PCIe Contention Collapse via Time-Shared Link Scheduling for LLM Serving,2026-12-20,arXiv,https://arxiv.org/abs/2612.33453
+617,arXiv:2611.14696,Risk-Aware Joint Inference and Resource Control for Physical AI in 6G Networks,2026-11-10,arXiv,https://arxiv.org/abs/2611.14696
+618,arXiv:2609.36654,Replay the Curvature: Accurate and Scalable NVFP4 Quantization for Large Language Model Inference,2026-09-29,arXiv,https://arxiv.org/abs/2609.36654
+619,arXiv:2507.23178,AutoBridge: Automating Smart Device Integration with Centralized Platform,2025-07-31,arXiv,https://arxiv.org/abs/2507.23178
+620,arXiv:2508.16151,Hardwired-Neurons Language Processing Units as General-Purpose Cognitive Substrates,2025-08-22,arXiv,https://arxiv.org/abs/2508.16151
+621,W7162795647,When Cloud Agents Meet Device Agents: Lessons from Hybrid Multi-Agent Systems,2026-05-28,arXiv,https://doi.org/10.48550/arxiv.2605.30102
+622,W7162990332,Before Parc Fermé: RL-Time Pruning for Efficient Embodied LLMs in Autonomous Driving,2026-05-29,arXiv,https://doi.org/10.48550/arxiv.2605.31256
+623,arXiv:2602.00269,VoxServe: Streaming-Centric Serving System for Speech Language Models,2026-01-30,arXiv,https://arxiv.org/abs/2602.00269
+624,arXiv:2609.17542,Register Bias in Complexity-Based Large Language Model Routing,2026-07-14,arXiv,https://arxiv.org/abs/2609.17542
+625,W7196969355,Energy- and Memory-Efficient PEFT Methods for Personalized On-Device SLMs on Consumer GPUs,2026-08-05,arXiv,https://doi.org/10.48550/arxiv.2608.04488
+626,W7241633844,"Minimal Absent Words Ten Years Later: Old Computers, New Algorithms, and a Frontier Large Language Model",2026-11-25,arXiv,https://doi.org/10.48550/arxiv.2611.35294
+627,arXiv:2507.02135,Dissecting the Impact of Mobile DVFS Governors on LLM Inference Performance and Energy Efficiency,2025-07-02,arXiv,https://arxiv.org/abs/2507.02135
+628,W7245651121,Not All Local LLMs Are Equal: A Benchmark of Energy and Performance,2026-01-01,Research Repository (Delft University of Technology),https://repository.tudelft.nl/file/File_cabb9641-dd46-4ac5-83da-c6c71d78f3cc
+629,W7253968540,"Small First, Large on Demand: Real-Time Formula Recognition with a Multimodal LLM Cascade",2026-12-14,arXiv,https://doi.org/10.48550/arxiv.2612.32425
+630,arXiv:2611.12333,AMSchem: Automated Schematic Visualization of AMS Circuits via Verifiable Agentic Generation,2026-11-09,arXiv,https://arxiv.org/abs/2611.12333
+631,W4406139502,Optimizing Small Language Models for In-Vehicle Function-Calling,2025-01-04,arXiv,https://doi.org/10.48550/arxiv.2501.02342
+632,arXiv:2611.04144,HyPAIC: Personal AI Computer with High Bandwidth Flash for High Performance Trillion-Parameter LLM Inference,2026-11-03,arXiv,https://arxiv.org/abs/2611.04144
+633,arXiv:2610.29170,Turning Quantum Compiler Configuration Selection Upside Down: A Top-Down Paradigm,2026-10-21,arXiv,https://arxiv.org/abs/2610.29170
+634,W4416329361,UFO3: Weaving the Digital Agent Galaxy,2025-11-14,arXiv,https://doi.org/10.48550/arxiv.2511.11332
+635,W7138021652,An Alternative Trajectory for Generative AI,2026-03-14,arXiv,https://doi.org/10.48550/arxiv.2603.14147
+636,arXiv:2501.17888,RadioLLM: Introducing Large Language Model into Cognitive Radio via Hybrid Prompt and Token Reprogrammings,2025-01-28,arXiv,https://arxiv.org/abs/2501.17888
+637,W4403579874,H2OVL-Mississippi Vision Language Models Technical Report,2024-10-17,arXiv,https://doi.org/10.48550/arxiv.2410.13611
+638,arXiv:2606.18105,OmniPlan: An Adaptive Framework for Timely and Near-Optimal Network Planning Optimization,2026-06-16,arXiv,https://arxiv.org/abs/2606.18105
+639,W7251523712,Breaking the Wall: Unifying Heterogeneous Edge Accelerators into Pipeline Parallelism for Collaborative LLMs Fine-tuning,2026-12-11,arXiv,https://doi.org/10.48550/arxiv.2612.17900
+640,arXiv:2610.33404,COPE: Composable Performance Emulation for Mixture-of-Experts Offloading Policies,2026-10-24,arXiv,https://arxiv.org/abs/2610.33404
+641,W7216798996,Efficient Deep Learning Inference: A Digital Hardware Perspective - Evaluating and improving performance and efficiency of artificial and spiking neural networks hardware accelerators,2024-02-20,PORTO@Iris,https://iris.polito.it/bitstream/11583/2986288/2/thesis.pdf
+642,arXiv:2501.14713,FlexiGPT: Pruning and Extending Large Language Models with Low-Rank Weight Sharing,2025-01-24,arXiv,https://arxiv.org/abs/2501.14713
+643,W4400222586,LLMEasyQuant: Scalable Quantization for Parallel and Distributed LLM Inference,2024-06-28,arXiv,https://doi.org/10.48550/arxiv.2406.19657
+644,arXiv:2610.15240,The Era of Vibe Tapeout: Dark Age or Golden Age for Analog Circuit Design?,2026-10-11,arXiv,https://arxiv.org/abs/2610.15240
+645,arXiv:2407.11007,"Panacea: A foundation model for clinical trial search, summarization, design, and recruitment",2024-06-25,arXiv,https://arxiv.org/abs/2407.11007
+646,arXiv:2502.09921,A Cost-Effective Near-Storage Processing Solution for Offline Inference of Long-Context LLMs,2025-02-14,arXiv,https://arxiv.org/abs/2502.09921
+647,W7236731486,LEDGE: An Efficient Simulator for Distributed LLM Serving on Heterogeneous Edge Devices,2026-11-18,arXiv,https://doi.org/10.48550/arxiv.2611.24085
+648,W7116044128,Step-GUI Technical Report,2025-12-17,arXiv,https://doi.org/10.48550/arxiv.2512.15431
+649,arXiv:2603.23668,Energy Efficient Software Hardware CoDesign for Machine Learning: From TinyML to Large Language Models,2026-03-24,arXiv,https://arxiv.org/abs/2603.23668
+650,W4407308503,Confident or Seek Stronger: Exploring Uncertainty-Based On-device LLM Routing From Benchmarking to Generalization,2025-02-06,arXiv,https://doi.org/10.48550/arxiv.2502.04428
+651,arXiv:2609.04010,Unlocking Lossless Speedups in LLMs via Discrete Diffusion,2026-09-03,arXiv,https://arxiv.org/abs/2609.04010
+652,arXiv:2504.03312,Evaluating Compact LLMs for Zero-Shot Iberian Language Tasks on End-User Devices,2025-04-04,arXiv,https://arxiv.org/abs/2504.03312
+653,W4416686013,UrbanInsight: A Distributed Edge Computing Framework with LLM-Powered Data Filtering for Smart City Digital Twins,2025-08-31,arXiv,https://doi.org/10.48550/arxiv.2509.00936
+654,W7213399287,End-to-End Latency-Minimizing and Load-Balanced Request Scheduling for Edge LLM Inference in Agentic AI Services,2026-09-15,arXiv,https://doi.org/10.48550/arxiv.2609.17193
+655,W4417451778,Adaptive Edge-Cloud Inference for Speech-to-Action Systems Using ASR and Large Language Models,2025-12-14,arXiv,https://doi.org/10.48550/arxiv.2512.12769
+656,arXiv:2410.13648,SimpleToM: Exposing the Gap between Explicit ToM Inference and Implicit ToM Application in LLMs,2024-10-17,arXiv,https://arxiv.org/abs/2410.13648
+657,arXiv:2511.18230,Think Fast: Real-Time IoT Intrusion Reasoning Using IDS and LLMs at the Edge Gateway,2025-11-23,arXiv,https://arxiv.org/abs/2511.18230
+658,W7138203247,Privacy-Preserving Machine Learning for IoT: A Cross-Paradigm Survey and Future Roadmap,2026-03-13,arXiv,https://doi.org/10.48550/arxiv.2603.13570
+659,W4417174688,Efficient Split Federated Learning for Large Language Models over Communication Networks,2025-04-20,arXiv,https://doi.org/10.48550/arxiv.2504.14667
+660,W7117583597,LOIP:Collaborative Lossless LLM Inference Serving with Offloading-based Pipeline Parallelism on Edge Devices,2025-12-26,arXiv,https://doi.org/10.48550/arxiv.2512.21835
+661,W7201262048,Energy and memory-efficient PEFT optimization for on-device SLMS on consumer single-GPU,2026-04-30,Nazarbayev University Repository (Nazarbayev University),https://nur.nu.edu.kz/handle/123456789/18786
+662,W7225395274,ACSeL: Adaptive Configuration Search for Hardware-Constrained LLM Inference,2026-11-05,arXiv,https://doi.org/10.48550/arxiv.2611.07570
+663,W7140172034,KV Cache Optimization Strategies for Scalable and Efficient LLM Inference,2026-03-20,arXiv,https://doi.org/10.48550/arxiv.2603.20397
+664,arXiv:2611.19136,Low-Latency LLM-Based Streaming Multi-Talker ASR with Verifiable Rewards,2026-11-14,arXiv,https://arxiv.org/abs/2611.19136
+665,arXiv:2507.03305,Analysis and Optimized CXL-Attached Memory Allocation for Long-Context LLM Fine-Tuning,2025-07-04,arXiv,https://arxiv.org/abs/2507.03305
+666,W7223957170,SPARTA: A Sparse Ternary LLM Accelerator with Adaptive Attention and Unified Datapath for Long-Context Edge Inference,2026-10-26,arXiv,https://doi.org/10.48550/arxiv.2610.34824
+667,arXiv:2512.04476,Context-Aware Mixture-of-Experts Inference on CXL-Enabled GPU-NDP Systems,2025-12-04,arXiv,https://arxiv.org/abs/2512.04476
+668,arXiv:2610.04295,Language-Conditioned Token and Reasoning Efficiency in Large Language Models: A Paired Cross-Lingual Study Protocol,2026-10-03,arXiv,https://arxiv.org/abs/2610.04295
+669,W7198388944,Performance Evaluation of Generative Transformer Model Inference on Edge Devices,2024-10-10,Helda - University of Helsinki Institutional Repository,https://helda.helsinki.fi/server/api/core/bitstreams/b96585f2-db35-4e64-8f98-b13dee609b26/content
+670,W4417034317,OD-MoE: On-Demand Expert Loading for Cacheless Edge-Distributed MoE Inference,2025-12-03,arXiv,https://doi.org/10.48550/arxiv.2512.03927
+671,W7166949173,"Conference Keynote : Key challenges of modern DNN models: evaluation, explainability and multimodal learning",2025-11-01,ORBi UMONS,
+672,W7214734404,On Device Agentic Operation Caches -- Classifier-Centric NL-to-Action Generation,2026-09-27,arXiv,https://doi.org/10.48550/arxiv.2609.33141
+673,arXiv:2504.09561,LoopLynx: A Scalable Dataflow Architecture for Efficient LLM Inference,2025-04-13,arXiv,https://arxiv.org/abs/2504.09561
+674,arXiv:2602.00748,HyperOffload: Graph-Driven Hierarchical Memory Management for Large Language Models on SuperNode Architectures,2026-01-31,arXiv,https://arxiv.org/abs/2602.00748
+675,arXiv:2409.04992,InstInfer: In-Storage Attention Offloading for Cost-Effective Long-Context LLM Inference,2024-09-08,arXiv,https://arxiv.org/abs/2409.04992
+676,W4392487883,On the Compressibility of Quantized Large Language Models,2024-03-03,arXiv,https://doi.org/10.48550/arxiv.2403.01384
+677,W7212223534,Optimizing AI Inference Across the Deployment Stack,2026-07-01,arXiv,https://doi.org/10.48550/arxiv.2609.10550
+678,arXiv:2412.19824,AnalogXpert: Automating Analog Topology Synthesis by Incorporating Circuit Design Expertise into Large Language Models,2024-12-17,arXiv,https://arxiv.org/abs/2412.19824
+679,W7139107679,Efficient Reasoning on the Edge,2026-03-17,arXiv,https://doi.org/10.48550/arxiv.2603.16867
+680,arXiv:2510.06263,Dual-stage and Lightweight Patient Chart Summarization for Emergency Physicians,2025-10-05,arXiv,https://arxiv.org/abs/2510.06263
+681,W7169143568,The Perplexity Trap: When Patent Law Makes Human Writing Look Like AI,2026-06-15,arXiv,https://doi.org/10.48550/arxiv.2607.13044
+682,arXiv:2612.35410,BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout,2026-12-21,arXiv,https://arxiv.org/abs/2612.35410
+683,arXiv:2610.19423,Beyond the Trial-and-Error Loop: Hybrid Projection and Automated Tuning for Distributed Training,2026-10-14,arXiv,https://arxiv.org/abs/2610.19423
+684,arXiv:2609.21344,CESBench: Benchmarking Large Language Models on Cryptographic Engineering Security for IoT Devices,2026-09-18,arXiv,https://arxiv.org/abs/2609.21344
+685,W7171997195,Piggybacking on Perception: Stealthy Concurrent Audio Prompt Injections against Multimodal LLM Agents,2026-07-30,arXiv,https://doi.org/10.48550/arxiv.2607.28165
+686,W4402701489,Advancing Enterprise Spatio-Temporal Forecasting Applications: Data Mining Meets Instruction Tuning of Language Models For Multi-modal Time Series Analysis in Low-Resource Settings,2024-08-24,arXiv,https://doi.org/10.48550/arxiv.2408.13622
+687,arXiv:2612.19758,LightWeave: A Unified Physics-to-Workload Infrastructure for Photonics-Empowered AI Systems at Scale,2026-12-12,arXiv,https://arxiv.org/abs/2612.19758
+688,W7165687999,Less is More: Lightweight Prompt Compression for Question Answering Applications on Edge Devices,2026-04-27,arXiv,https://doi.org/10.48550/arxiv.2606.20571
+689,arXiv:2610.04286,CyTReX: Explainable AI-Based Cybersecurity Threat Reasoning Framework for DER Networks,2026-10-03,arXiv,https://arxiv.org/abs/2610.04286
+690,W7212325929,Maverick: Private and Verifiable LLM Inference Made Practical via Matrix-Vector Multiplication Delegation,2026-09-09,arXiv,https://doi.org/10.48550/arxiv.2609.10264
+691,arXiv:2408.02450,An Evaluation of Requirements Modeling for Cyber-Physical Systems via LLMs,2024-08-05,arXiv,https://arxiv.org/abs/2408.02450
+692,W7160643953,HCInfer: An Efficient Inference System via Error Compensation for Resource-Constrained Devices,2026-05-07,arXiv,https://doi.org/10.48550/arxiv.2605.05819
+693,arXiv:2511.14691,Attention via Synaptic Plasticity is All You Need: A Biologically Inspired Spiking Neuromorphic Transformer,2025-11-18,arXiv,https://arxiv.org/abs/2511.14691
+694,W7162433394,LLM Agent Based Renewable Energy Forecasting Using Edge and IoT Data A Review of Solar Wind Weather and Grid Aware Decision Support,2026-05-24,arXiv,https://doi.org/10.48550/arxiv.2605.25141
+695,arXiv:2509.23248,Resource-Aware LLM Reasoning for Mobile Edge General Intelligence,2025-09-27,arXiv,https://arxiv.org/abs/2509.23248
+696,arXiv:2611.17042,Infrastructure for Verifiable AI: Where Proof Costs Go and How Hardware Can Help,2026-11-12,arXiv,https://arxiv.org/abs/2611.17042
+697,W7236534306,Adaptive Edge-Cloud Collaborative Inference: Channel and Complexity-Aware Offloading for Large Language Models,2026-01-01,DiVA (Stockholm University),http://urn.kb.se/resolve?urn=urn:nbn:se:su:diva-261829
+698,W7203960573,A Mixed reality interface for human-machine-robot collaboration,2025-11-29,Aaltodoc (Aalto University),https://aaltodoc.aalto.fi/bitstreams/bb7caccd-bd88-4642-aa46-78c04f983602/download
+699,W7213843745,Eficiència computacional en la generació condicionada de textos: exploració d'arquitectures lleugeres en entorns cross-lingües i multilingües,2026-09-19,Hispana,https://hispana.mcu.es/es/registros/registro.do?tipoRegistro=MTD&idBib=63076637
+700,arXiv:2508.08531,Profiling Large Language Model Inference on Apple Silicon: A Quantization Perspective,2025-08-12,arXiv,https://arxiv.org/abs/2508.08531
+701,arXiv:2505.24034,LlamaRL: A Distributed Asynchronous Reinforcement Learning Framework for Efficient Large-scale LLM Training,2025-05-29,arXiv,https://arxiv.org/abs/2505.24034
+702,W7225196828,Compression Technique Interactions in Small Language Models: A Factorial Ablation Study,2026-10-30,arXiv,https://doi.org/10.48550/arxiv.2611.00464
+703,arXiv:2408.08147,P/D-Serve: Serving Disaggregated Large Language Model at Scale,2024-08-15,arXiv,https://arxiv.org/abs/2408.08147
+704,arXiv:2508.06691,Role of Large Language Models and Retrieval-Augmented Generation for Accelerating Crystalline Material Discovery: A Systematic Review,2025-08-08,arXiv,https://arxiv.org/abs/2508.06691
+705,W4415953285,FourierCompress: Layer-Aware Spectral Activation Compression for Efficient and Accurate Collaborative LLM Inference,2025-10-18,arXiv,https://doi.org/10.48550/arxiv.2510.16418
+706,W7154562195,A Domain-Specific Language for LLM-Driven Trigger Generation in Multimodal Data Collection,2026-03-13,arXiv,https://doi.org/10.48550/arxiv.2604.13046
+707,W7204165304,SplitLite: Low-Rank Residual Compression for Split Learning,2026-08-24,arXiv,https://doi.org/10.48550/arxiv.2608.23018
+708,W4415319953,Design and Implementation of an FPGA-Based Hardware Accelerator for Transformer,2025-03-20,arXiv,https://doi.org/10.48550/arxiv.2503.16731
+709,arXiv:2412.04747,Code generation and runtime techniques for enabling data-efficient deep learning training on GPUs,2024-12-06,arXiv,https://arxiv.org/abs/2412.04747
+710,arXiv:2412.01282,Align-KD: Distilling Cross-Modal Alignment Knowledge for Mobile Vision-Language Model Enhancement,2024-12-02,arXiv,https://arxiv.org/abs/2412.01282
+711,arXiv:2411.12469,AI Flow at the Network Edge,2024-11-19,arXiv,https://arxiv.org/abs/2411.12469
+712,W7110522932,Deep research agentic framework for mitigating bias in AI-driven healthcare diagnostics,2025-01-01,Repositori digital de la UPF (Universitat Pompeu Fabra),http://hdl.handle.net/10230/71770
+713,arXiv:2506.17551,Research on Model Parallelism and Data Parallelism Optimization Methods in Large Language Model-Based Recommendation Systems,2025-06-21,arXiv,https://arxiv.org/abs/2506.17551
+714,W7242713178,Green AI by Default: Energy Reduction Techniques for LLMs in SE,2026-01-01,Research Repository (Delft University of Technology),https://repository.tudelft.nl/file/File_93baf601-1a02-4745-90a0-d8938348aee5
+715,arXiv:2410.24024,AndroidLab: Training and Systematic Benchmarking of Android Autonomous Agents,2024-10-31,arXiv,https://arxiv.org/abs/2410.24024
+716,W7235144587,VoiceGuard: An Audio-Native LLM-VLA Pipeline for Wheelchair-Mounted Assistive Manipulation,2026-11-15,arXiv,https://doi.org/10.48550/arxiv.2611.19984
+717,W7236427545,"Transfer Once, Ask Locally: Compact Audio-Visual Memory for On-Device Question Answering",2026-11-17,arXiv,https://doi.org/10.48550/arxiv.2611.23085
+718,arXiv:2510.01260,IoT-MCP: Bridging LLMs and IoT Systems Through Model Context Protocol,2025-09-25,arXiv,https://arxiv.org/abs/2510.01260
+719,W7164626613,Domain-Specific Design on FPGA and NPU for scientific computing and On-Device LLM Inference,2026-05-01,TigerPrints (Clemson University),
+720,W7116597106,AI-enabled Robotic Nitrogen Management,2025-12-01,Lincoln (University of Nebraska),https://digitalcommons.unl.edu/context/dissunl/article/1497/viewcontent/COMPLIANT_unl_dissunl_1497.pdf
+721,arXiv:2603.19583,Skilled AI Agents for Embedded and IoT Systems Development,2026-03-20,arXiv,https://arxiv.org/abs/2603.19583
+722,W7161798664,POLAR-Bench: A Diagnostic Benchmark for Privacy-Utility Trade-offs in LLM Agents,2026-05-18,arXiv,https://doi.org/10.48550/arxiv.2605.19127
+723,W7236550066,AI-Enabled Next-Generation Emergency Medical Services at the Edge,2025-12-01,OakTrust (Texas A&M University Libraries),
+724,arXiv:2604.10110,Trust Your Memory: Verifiable Control of Smart Homes through Reinforcement Learning with Multi-dimensional Rewards,2026-04-11,arXiv,https://arxiv.org/abs/2604.10110
+725,W7165628411,EnerInfer: Energy-Aware On-Device LLM Inference,2026-06-22,arXiv,https://doi.org/10.48550/arxiv.2606.23001
+726,W4403564506,Large Language Models for Energy-Efficient Code: Emerging Results and Future Directions,2024-10-11,arXiv,https://doi.org/10.48550/arxiv.2410.09241
+727,arXiv:2412.03980,Comprehensive Audio Query Handling System with Integrated Expert Models and Contextual Understanding,2024-12-05,arXiv,https://arxiv.org/abs/2412.03980
+728,arXiv:2607.21686,Persistent Computational State: A Session-Centric Runtime for Generative World Models,2026-07-23,arXiv,https://arxiv.org/abs/2607.21686
+729,W7242345781,Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents,2026-12-01,arXiv,https://doi.org/10.48550/arxiv.2612.02758
+730,arXiv:2510.13161,Mirror Speculative Decoding: Breaking the Serial Barrier in LLM Inference,2025-10-15,arXiv,https://arxiv.org/abs/2510.13161
+731,arXiv:2412.20322,GreenLLM: Disaggregating Large Language Model Serving on Heterogeneous GPUs for Lower Carbon Emissions,2024-12-29,arXiv,https://arxiv.org/abs/2412.20322
+732,arXiv:2612.15731,HeteroLLM: Efficient Deployment Framework for Fine-grained Disaggregated LLM Inference,2026-12-09,arXiv,https://arxiv.org/abs/2612.15731
+733,arXiv:2511.14124,10Cache: Heterogeneous Resource-Aware Tensor Caching and Migration for LLM Training,2025-11-18,arXiv,https://arxiv.org/abs/2511.14124
+734,arXiv:2408.11319,SarcasmBench: Towards Evaluating Large Language Models on Sarcasm Understanding,2024-08-21,arXiv,https://arxiv.org/abs/2408.11319
+735,arXiv:2610.25824,MS-Bench: A Condition-Stratified Multi-Speaker ASR Benchmark,2026-10-19,arXiv,https://arxiv.org/abs/2610.25824
+736,arXiv:2403.06504,LoHan: Low-Cost High-Performance Framework to Fine-Tune 100B Model on a Consumer GPU,2024-03-11,arXiv,https://arxiv.org/abs/2403.06504
+737,W4399795607,MobileAIBench: Benchmarking LLMs and LMMs for On-Device Use Cases,2024-06-12,arXiv,https://doi.org/10.48550/arxiv.2406.10290
+738,W4400341833,FoldGPT: Simple and Effective Large Language Model Compression Scheme,2024-07-01,arXiv,https://doi.org/10.48550/arxiv.2407.00928
+739,W7154050683,EdgeFlow: Fast Cold Starts for LLMs on Mobile Devices,2026-04-10,arXiv,https://doi.org/10.48550/arxiv.2604.09083
+740,W7140105511,PowerLens: Taming LLM Agents for Safe and Personalized Mobile Power Management,2026-03-20,arXiv,https://doi.org/10.48550/arxiv.2603.19584
+741,W7253069007,TC-SafePlan: task-conditioned semantic safety and latency-aware planning with on-device language models,2026-05-01,Illinois Digital Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign),
+742,arXiv:2612.05686,Uncovering Device-Effect Authorization Inconsistencies in MCP-Based IoT Systems,2026-12-03,arXiv,https://arxiv.org/abs/2612.05686
+743,arXiv:2612.15798,Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters,2026-12-09,arXiv,https://arxiv.org/abs/2612.15798
+744,arXiv:2603.23966,Policy-Guided Threat Hunting: An LLM enabled Framework with Splunk SOC Triage,2026-03-25,arXiv,https://arxiv.org/abs/2603.23966
+745,arXiv:2507.00418,Serving LLMs in HPC Clusters: A Comparative Study of Qualcomm Cloud AI 100 Ultra and NVIDIA Data Center GPUs,2025-07-01,arXiv,https://arxiv.org/abs/2507.00418
+746,arXiv:2501.12573,Leveraging LLMs to Create a Haptic Devices' Recommendation System,2025-01-22,arXiv,https://arxiv.org/abs/2501.12573
+747,arXiv:2605.06374,ResiHP: Taming LLM Training Failures with Dynamic Hybrid Parallelism,2026-05-07,arXiv,https://arxiv.org/abs/2605.06374
+748,W7131375787,TOM: A Ternary Read-only Memory Accelerator for LLM-powered Edge Intelligence,2026-02-24,arXiv,https://doi.org/10.48550/arxiv.2602.20662
+749,W7115820875,Large Language Models in Games: Investigating the Computational Performance Impact of using LLMs in Cloud & Non-Cloud Environments,2025-01-01,DiVA (Luleå University of Technology),http://urn.kb.se/resolve?urn=urn:nbn:se:ltu:diva-115612
+750,W7111951230,Empowering Mobile-Only App Generation — Offline AI Code Generation with App Inventor,2025-05-01,DSpace@MIT (Massachusetts Institute of Technology),
+751,W7247341159,AIX: Accessibility Tree-Based User Intent Extraction from Mobile UI Trajectories,2026-12-04,arXiv,https://doi.org/10.48550/arxiv.2612.06724
+752,arXiv:2501.06921,Monolithic 3D FPGAs Utilizing Back-End-of-Line Configuration Memories,2025-01-12,arXiv,https://arxiv.org/abs/2501.06921
+753,W7163868991,Clairvoyant: Predictive Shortest-Job-First Admission for Serial LLM Inference,2026-06-05,arXiv,https://doi.org/10.48550/arxiv.2606.07248
+754,arXiv:2601.21124,PhaseCoder: Microphone Geometry-Agnostic Spatial Audio Understanding for Multimodal LLMs,2026-01-28,arXiv,https://arxiv.org/abs/2601.21124
+755,W4414920953,From LLMs to Edge: Parameter-Efficient Fine-Tuning on Edge Devices,2025-07-31,arXiv,https://doi.org/10.48550/arxiv.2507.23536
+756,W7214907720,Neurosymbolic Routing for Reliable Reasoning on Resource-Constrained Edge Devices,2026-09-24,arXiv,https://doi.org/10.48550/arxiv.2609.35833
+757,arXiv:2512.09427,ODMA: On-Demand Memory Allocation Strategy for LLM Serving on LPDDR-Class Accelerators,2025-12-10,arXiv,https://arxiv.org/abs/2512.09427
+758,arXiv:2510.15926,TeLLMe v2: An Efficient End-to-End Ternary LLM Prefill and Decode Accelerator with Table-Lookup Matmul on Edge FPGAs,2025-10-03,arXiv,https://arxiv.org/abs/2510.15926
+759,arXiv:2509.07379,DuoServe-MoE: Dual-Phase Expert Prefetch and Caching for LLM Inference QoS Assurance,2025-09-09,arXiv,https://arxiv.org/abs/2509.07379
+760,arXiv:2609.28045,Photonics-GCCE: group collaborative-competitive evolution multi-agent framework for universal and autonomous optical design,2026-09-23,arXiv,https://arxiv.org/abs/2609.28045
+761,W7215899109,MegaFlux: Skew-Resilient MoE Megakernels via Pipelined Expert Replication,2026-09-30,arXiv,https://doi.org/10.48550/arxiv.2610.00671
+762,arXiv:2603.13606,NCCL EP: Towards a Unified Expert Parallel Communication API for NCCL,2026-03-13,arXiv,https://arxiv.org/abs/2603.13606
+763,W7213350707,MobiBench: Benchmarking LLMs for On-Device Performance,2026-07-15,arXiv,https://doi.org/10.48550/arxiv.2609.13159
+764,W7171566560,E-Bench: Benchmarking Multi-Step Tool-Use Agents in Real-World Product Scenarios,2026-07-26,arXiv,https://doi.org/10.48550/arxiv.2607.23722
+765,W7128743455,Anonymization-Enhanced Privacy Protection for Mobile GUI Agents: Available but Invisible,2026-02-08,arXiv,https://doi.org/10.48550/arxiv.2602.10139
+766,arXiv:2608.18588,"AppEval: A Unified Benchmark for LLM-Based Mobile Application Repair in ArkTS, Swift, and Kotlin",2026-08-19,arXiv,https://arxiv.org/abs/2608.18588
+767,W7158057784,Dual-Track CoT: Budget-Aware Stepwise Guidance for Small LMs,2026-04-27,arXiv,https://doi.org/10.48550/arxiv.2604.25039
+768,W7248869407,LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction,2026-12-07,arXiv,https://doi.org/10.48550/arxiv.2612.11071
+769,arXiv:2511.11663,SpecQuant: Spectral Decomposition and Adaptive Truncation for Ultra-Low-Bit LLMs Quantization,2025-11-11,arXiv,https://arxiv.org/abs/2511.11663
+770,W7169871645,LMEdge: QoS-Aware LLM Inference Orchestration on Edge Clusters,2026-07-19,arXiv,https://doi.org/10.48550/arxiv.2607.17175
+771,arXiv:2605.28208,FCDC: Nonvolatile Charge-Domain Attention with HZO Ferroelectric Capacitors,2026-05-27,arXiv,https://arxiv.org/abs/2605.28208
+772,W4416339353,"Evaluating Modern Large Language Models on Low-Resource and Morphologically Rich Languages:A Cross-Lingual Benchmark Across Cantonese, Japanese, and Turkish",2025-11-05,arXiv,https://doi.org/10.48550/arxiv.2511.10664
+773,W7234501318,"Clean Tickets, Wrong Orders: Catching Silent Errors with a Language Model in Your Browser Tab",2026-11-13,arXiv,https://doi.org/10.48550/arxiv.2611.18284
+774,arXiv:2603.18383,From Servers to Sites: Compositional Power Trace Generation of LLM Inference for Infrastructure Planning,2026-03-19,arXiv,https://arxiv.org/abs/2603.18383
+775,arXiv:2610.40305,Rimuru: Unified Memory Management for Modern LLM Serving via Elastic Expert Offloading,2026-10-29,arXiv,https://arxiv.org/abs/2610.40305
+776,W7128491674,TernaryLM: Memory-Efficient Language Modeling via Native 1.5-Bit Quantization with Adaptive Layer-wise Scaling,2026-02-07,arXiv,https://doi.org/10.48550/arxiv.2602.07374
+777,arXiv:2406.11674,Endor: Hardware-Friendly Sparse Format for Offloaded LLM Inference,2024-06-17,arXiv,https://arxiv.org/abs/2406.11674
+778,arXiv:2611.37136,Recall or Recheck? Evaluating Memory-Augmented Agents in Evolving Mobile Environments,2026-11-27,arXiv,https://arxiv.org/abs/2611.37136
+779,W4415108974,TensorSLM: Energy-efficient Embedding Compression of Sub-billion Parameter Language Models on Low-end Devices,2025-06-16,arXiv,https://doi.org/10.48550/arxiv.2506.13514
+780,arXiv:2606.22968,MOCAP: Wafer-Scale-Chip-Oriented Memory-Orchestrated Chunked Pipelining Framework for Prefill-Only LLM Inference,2026-06-22,arXiv,https://arxiv.org/abs/2606.22968
+781,arXiv:2609.10790,Composable CXL Memory as a Kubernetes-Native Shared Memory for LLM Serving,2026-09-09,arXiv,https://arxiv.org/abs/2609.10790
+782,W7140328085,Leveraging Large Language Models to Extract and Translate Medical Information in Doctors' Notes for Health Records and Diagnostic Billing Codes,2026-01-14,arXiv,https://doi.org/10.48550/arxiv.2603.22625
+783,arXiv:2505.21411,Pangu Pro MoE: Mixture of Grouped Experts for Efficient Sparsity,2025-05-27,arXiv,https://arxiv.org/abs/2505.21411
+784,W4417293442,ELANA: A Simple Energy and Latency Analyzer for LLMs,2025-12-07,arXiv,https://doi.org/10.48550/arxiv.2512.09946
+785,W7235475587,CECAR: Cache & Expert Co-Aware Routing Accelerates On-Device Inference of MoE LLMs,2026-11-15,arXiv,https://doi.org/10.48550/arxiv.2611.20119
+786,W4417439642,Distilled Large Language Model in Confidential Computing Environment for System-on-Chip Design,2025-07-22,arXiv,https://doi.org/10.48550/arxiv.2507.16226
+787,W7224925625,NORmal: Architecting 3D Ferroelectric NOR Flash as Main Memory -- From Co-Fabricated BEOL Arrays to 200B-Class Multi-Agent LLMs in a Smartphone,2026-10-29,arXiv,https://doi.org/10.48550/arxiv.2610.40000
+788,W4399554713,Could Mobile AI be Exploited?: Understanding the Exploitations of Trust and Ethics Gap in On-Device Small Language Models,2024-06-08,arXiv,https://doi.org/10.48550/arxiv.2406.05364
+789,arXiv:2509.04576,Communication-Efficient Collaborative LLM Inference via Distributed Speculative Decoding,2025-09-04,arXiv,https://arxiv.org/abs/2509.04576
+790,W7138163444,SVDP: Training-Free Contextual Sparsity Predictors for Fast LLM Inference,2026-03-14,arXiv,https://doi.org/10.48550/arxiv.2603.14110
+791,W7125932852,Ad Insertion in LLM-Generated Responses,2026-01-27,arXiv,https://doi.org/10.48550/arxiv.2601.19435
+792,W7204199339,Decision-Support and Modeling with Large Language Models for Geothermal Well Arrays,2026-08-22,arXiv,https://doi.org/10.48550/arxiv.2608.22068
+793,W7116226583,"Enhancing IoRT with Multimodal AI: A Framework for LLMs, Computer Vision, and Predictive ML",2025-01-01,Theseus (Ammattikorkeakoulujen),https://www.theseus.fi/bitstream/10024/907632/2/Shourov_Md%20Ashikur%20Rahman.pdf
+794,arXiv:2512.23995,RepetitionCurse: Measuring and Understanding Router Imbalance in Mixture-of-Experts LLMs under DoS Stress,2025-12-30,arXiv,https://arxiv.org/abs/2512.23995
+795,arXiv:2605.13981,Towards Resource-Efficient LLMs: End-to-End Energy Accounting of Distillation Pipelines,2026-05-13,arXiv,https://arxiv.org/abs/2605.13981
+796,W7235818888,Semantic cache-assisted multilingual speech translation in edge intelligence networks,2026-01-01,DR-NTU (Nanyang Technological University),
+797,W7220758631,LPC: Lossless parameter compression for deploying large language model inference on edge devices,2024-12-01,Illinois Digital Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign),https://www.ideals.illinois.edu/items/134314/bitstreams/442320/data.pdf
+798,arXiv:2505.02533,Large Language Model Partitioning for Low-Latency Inference at the Edge,2025-05-05,arXiv,https://arxiv.org/abs/2505.02533
+799,arXiv:2612.24105,"KernelRank: Benchmarking LLM Kernel Optimization for RSI Infrastructure across GPU, PPU, and NPU",2026-12-15,arXiv,https://arxiv.org/abs/2612.24105
+800,arXiv:2611.15951,Starscream: Reimagining LLM Sharding on AMD Instinct GPUs with GPU Partitioning,2026-11-11,arXiv,https://arxiv.org/abs/2611.15951
+801,W7105244203,"Production-Grade Local LLM Inference on Apple Silicon: A Comparative Study of MLX, MLC-LLM, Ollama, llama.cpp, and PyTorch MPS",2025-10-09,arXiv,https://doi.org/10.48550/arxiv.2511.05502
+802,W7170092514,Intelligent Multi-UAV Navigation in ITNTNs: A Hierarchical LLM Approach,2026-07-21,arXiv,https://doi.org/10.48550/arxiv.2607.18604
+803,arXiv:2505.16968,"CASS: Nvidia to AMD Transpilation with Data, Models, and Benchmark",2025-05-22,arXiv,https://arxiv.org/abs/2505.16968
+804,arXiv:2512.14946,EVICPRESS: Joint KV-Cache Compression and Eviction for Efficient LLM Serving,2025-12-16,arXiv,https://arxiv.org/abs/2512.14946
+805,arXiv:2507.14403,NPUEval: Optimizing NPU Kernels with LLMs and Open Source Compilers,2025-07-18,arXiv,https://arxiv.org/abs/2507.14403
+806,W7169636976,Solar Powered Alba Generator,2026-07-15,STARS (University of Central Florida),
+807,arXiv:2606.04415,FlexNPU: Transparent NPU Virtualization for Dynamic LLM Prefill-Decode Co-location,2026-06-03,arXiv,https://arxiv.org/abs/2606.04415
+808,arXiv:2610.38546,Implicit Minor Detection from Multi-Turn Dialogue in High-Risk AI Interactions: A Constrained Self-Evolving LLM Harness,2026-10-28,arXiv,https://arxiv.org/abs/2610.38546
+809,W4415334650,AppAgentX: Evolving GUI Agents as Proficient Smartphone Users,2025-03-04,arXiv,https://doi.org/10.48550/arxiv.2503.02268
+810,W7221163557,DynaTE: Accelerating Diffusion LLMs via Dynamic Token Execution,2026-10-08,arXiv,https://doi.org/10.48550/arxiv.2610.11284
+811,W4391124110,ICBeLLM: High Quality International Events Data with Open Source Large Language Models on Consumer Hardware,2024-01-19,arXiv,https://doi.org/10.48550/arxiv.2401.10558
+812,arXiv:2604.18788,Efficient Mixture-of-Experts LLM Inference with Apple Silicon NPUs,2026-04-20,arXiv,https://arxiv.org/abs/2604.18788
+813,arXiv:2607.22242,Agentic CPU-GPU Scheduling for Heterogeneous AI Workloads,2026-07-24,arXiv,https://arxiv.org/abs/2607.22242
+814,W7161979780,GraphRAG on Consumer Hardware: Benchmarking Local LLMs for Healthcare EHR Schema Retrieval,2026-05-20,arXiv,https://doi.org/10.48550/arxiv.2605.20815
+815,arXiv:2512.10257,Reject or Not?: A Benchmark for Voice Assistant Query Rejection in Smart Home Scenario and an Improved Method Based on LLMs,2025-12-11,arXiv,https://arxiv.org/abs/2512.10257
+816,W4415331713,Tiny-QMoE,2025-09-26,arXiv,https://doi.org/10.48550/arxiv.2509.22951
+817,arXiv:2608.23962,More GPUs or a Smaller Cache? Tensor Parallelism versus KV Compression for Memory-Bound LLM Serving,2026-08-25,arXiv,https://arxiv.org/abs/2608.23962
+818,W7167937204,MORES: Mobile Reasoning-as-a-Service via Distributed LLM Inference-Time Scaling,2026-07-09,arXiv,https://doi.org/10.48550/arxiv.2607.08116
+819,arXiv:2610.26118,Superposed analog memory for vector storage in neural networks,2026-10-19,arXiv,https://arxiv.org/abs/2610.26118
+820,arXiv:2503.01328,PipeOffload: Improving Scalability of Pipeline Parallelism with Memory Optimization,2025-03-03,arXiv,https://arxiv.org/abs/2503.01328
+821,W7155354877,ActuBench: A Multi-Agent LLM Pipeline for Generation and Evaluation of Actuarial Reasoning Tasks,2026-04-22,arXiv,https://doi.org/10.48550/arxiv.2604.20273
+822,arXiv:2509.03891,MobileRAG: Enhancing Mobile Agent with Retrieval-Augmented Generation,2025-09-04,arXiv,https://arxiv.org/abs/2509.03891
+823,W7124366744,"W5: Who did What to Whom, Where, and When",2025-01-01,HSR (HSR University of Applied Sciences Rapperswil),
+824,arXiv:2512.12608,Human-Inspired Learning for Large Language Models via Obvious Record and Maximum-Entropy Method Discovery,2025-12-14,arXiv,https://arxiv.org/abs/2512.12608
+825,arXiv:2604.20919,DiP-SD: Distributed Pipelined Speculative Decoding for Efficient LLM Inference at the Edge,2026-04-22,arXiv,https://arxiv.org/abs/2604.20919
+826,arXiv:2511.04477,Practical activation sparsity for quantized LLMs on personal devices,2025-11-06,arXiv,https://arxiv.org/abs/2511.04477
+827,arXiv:2408.07802,Kraken: Inherently Parallel Transformers For Efficient Multi-Device Inference,2024-08-14,arXiv,https://arxiv.org/abs/2408.07802
+828,W4417513078,Challenging GPU Dominance: When CPUs Outperform for On-Device LLM Inference,2025-05-09,arXiv,https://doi.org/10.48550/arxiv.2505.06461
+829,W7252496563,CAPE-MoE: Context-Adaptive Pooling of Experts for On-Device Language Models,2026-12-15,arXiv,https://doi.org/10.48550/arxiv.2612.24005
+830,W4415021848,CE-LSLM: Efficient Large-Small Language Model Inference and Communication via Cloud-Edge Collaboration,2025-05-20,arXiv,https://doi.org/10.48550/arxiv.2505.14085
+831,arXiv:2611.02310,"Detect, Repair and Audit: A Hierarchical Multi-Agent Defense Against Adversarial Attacks in Energy Forecasting",2026-11-02,arXiv,https://arxiv.org/abs/2611.02310
+832,W7171667235,ProcAgent: An Agentic Framework for Procedural Task Guidance on Edge with Human-in-the-Loop,2026-06-09,arXiv,https://doi.org/10.48550/arxiv.2607.24770
+833,arXiv:2606.03770,E2LLM: Towards Efficient LLM Serving in Heterogeneous Edge/Fog Environments,2026-06-02,arXiv,https://arxiv.org/abs/2606.03770
+834,W4416061813,BlueLM-2.5-3B Technical Report,2025-07-08,arXiv,https://doi.org/10.48550/arxiv.2507.05934
+835,arXiv:2501.06589,Ladder-residual: parallelism-aware architecture for accelerating large model inference with communication overlapping,2025-01-11,arXiv,https://arxiv.org/abs/2501.06589
+836,arXiv:2605.13221,An Agentic AI Framework with Large Language Models and Chain-of-Thought for UAV-Assisted Logistics Scheduling with Mobile Edge Computing,2026-05-13,arXiv,https://arxiv.org/abs/2605.13221
+837,W7254135941,ExpertAhead: latency-hiding expert prediction for SSD-backed MoE inference on unified-memory edge platforms,2026-07-24,Illinois Digital Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign),
+838,W7214055702,LoRA-generating hypernetworks for efficient on-device LLM generative personalization,2026-09-21,arXiv,https://doi.org/10.48550/arxiv.2609.24979
+839,arXiv:2611.32881,Scalable Placement for Disaggregated LLM Serving on Heterogeneous Edge Fleets,2026-11-24,arXiv,https://arxiv.org/abs/2611.32881
+840,W4393334853,Oh! We Freeze: Improving Quantized Knowledge Distillation via Signal Propagation Analysis for Large Language Models,2024-03-26,arXiv,https://doi.org/10.48550/arxiv.2403.18159
+841,arXiv:2612.10291,"AI Token Economics: A Cross-Layer Cost Model for LLM Inference on GPU, Optical, and CXL Memory Infrastructure",2026-12-07,arXiv,https://arxiv.org/abs/2612.10291
+842,W4415021939,Building a Stable Planner: An Extended Finite State Machine Based Planning Module for Mobile GUI Agent,2025-05-20,arXiv,https://doi.org/10.48550/arxiv.2505.14141
+843,W7171648224,Aletheia: An Offline-First Clinical Decision Support System for Differential Diagnosis in Low-Resource Healthcare Settings,2026-07-14,arXiv,https://doi.org/10.48550/arxiv.2607.24814
+844,W4417530727,Scaling Laws for Energy Efficiency of Local LLMs,2025-12-18,arXiv,https://doi.org/10.48550/arxiv.2512.16531
+845,W7168155880,STEEL: Sparsity-Aware Fused Attention for Energy-Efficient Long-Sequence Inference on AMD's XDNA NPU,2026-07-10,arXiv,https://doi.org/10.48550/arxiv.2607.09385
+846,W7252306822,CG-DIS: Confidence-Gated Dynamic Inference for Energy-Efficient Large Language Models on Consumer Laptops,2026-12-12,arXiv,https://doi.org/10.48550/arxiv.2612.19911
+847,arXiv:2410.10759,SplitLLM: Collaborative Inference of LLMs for Model Placement and Throughput Optimization,2024-10-14,arXiv,https://arxiv.org/abs/2410.10759
+848,W7112192369,Towards Workload-aware Efficient Machine Learning Systems,2025-03-03,VTechWorks (Virginia Tech),
+849,arXiv:2611.38743,SmartIntent: A Serverless Edge Intelligence Architecture with Local LLMs for Building Automation,2026-11-28,arXiv,https://arxiv.org/abs/2611.38743
+850,W4414918422,Geak: Introducing Triton Kernel AI Agent & Evaluation Benchmarks,2025-07-31,arXiv,https://doi.org/10.48550/arxiv.2507.23194
+851,arXiv:2610.19550,LabCompiler: A Framework for Verifiable Human-Machine Laboratory Execution from Imperfect Protocols,2026-10-14,arXiv,https://arxiv.org/abs/2610.19550
+852,W7204122154,FL-MAESTRO: Multi-Agent LLM Orchestration for Resource-Constrained Federated Learning,2026-08-20,arXiv,https://doi.org/10.48550/arxiv.2608.20518
+853,W7126064988,VersaQ-3D: Architecture Support for Visual Geometry Grounded Transformers via Versatile Quantization,2026-01-28,arXiv,https://doi.org/10.48550/arxiv.2601.20317
+854,W7154813583,Data-to-digest: edge-ready fine-tuning guided by prompt-informed metrics,2026-01-27,UPCommons institutional repository (Universitat Politècnica de Catalunya),https://hdl.handle.net/2117/460616
+855,W7214814287,Investigating Edge Fine-Tuning of Large Language Models in a Federated Environment,2025-01-01,PORTO@Iris,https://iris.polito.it/bitstream/11583/3016408/1/Full-text.pdf
+856,arXiv:2412.03772,A Contemporary Overview: Trends and Applications of Large Language Models on Mobile Devices,2024-12-04,arXiv,https://arxiv.org/abs/2412.03772
+857,arXiv:2504.16786,MOOSComp: Improving Lightweight Long-Context Compressor via Mitigating Over-Smoothing and Incorporating Outlier Scores,2025-04-23,arXiv,https://arxiv.org/abs/2504.16786
+858,arXiv:2604.01221,HippoCamp: Benchmarking Contextual Agents on Personal Computers,2026-04-01,arXiv,https://arxiv.org/abs/2604.01221
+859,W7153953985,xLSTM: rekurrente neuronale Netze für Skalierbare und effiziente Sprachmodelle,2026-01-01,University Library Linz repository (Johannes Kepler Universitat Linz),https://resolver.obvsg.at/urn:nbn:at:at-ubl:1-101581
+860,W7162494289,The Constraint Tax: Measuring Validity-Correctness Tradeoffs in Structured Outputs for Small Language Models,2026-05-20,arXiv,https://doi.org/10.48550/arxiv.2605.26128
+861,arXiv:2507.23093,On the Sustainability of AI Inferences in the Edge,2025-07-30,arXiv,https://arxiv.org/abs/2507.23093
+862,arXiv:2610.09021,Not Every Call Needs a Frontier Model: Per-Call-Site Evaluation of Small Language Models in a Deployed Agentic Home-Automation System,2026-10-06,arXiv,https://arxiv.org/abs/2610.09021
+863,arXiv:2607.18141,A CXL Memory Rack for Multi-Turn LLM Serving,2026-07-20,arXiv,https://arxiv.org/abs/2607.18141
+864,arXiv:2508.11192,"Generating Dialogues from Egocentric Instructional Videos for Task Assistance: Dataset, Method and Benchmark",2025-08-15,arXiv,https://arxiv.org/abs/2508.11192
+865,W7171559286,Keyword Matters: Unveiling the Energy Sensitivity of On-Device LLM Prompting,2026-05-31,arXiv,https://doi.org/10.48550/arxiv.2607.22568
+866,W4414587732,DGRAG: Distributed Graph-based Retrieval-Augmented Generation in Edge-Cloud Systems,2025-05-26,arXiv,https://doi.org/10.48550/arxiv.2505.19847
+867,W7125422347,Project Aletheia: Verifier-Guided Distillation of Backtracking for Small Language Models,2026-01-14,arXiv,https://doi.org/10.48550/arxiv.2601.14290
+868,arXiv:2510.17896,Long-Context Attention Benchmark: From Kernel Efficiency to Distributed Context Parallelism,2025-10-19,arXiv,https://arxiv.org/abs/2510.17896
+869,arXiv:2606.23969,The Serialized Bridge: Understanding and Recovering LLM Serving Performance under Blackwell GPU Confidential Computing,2026-06-22,arXiv,https://arxiv.org/abs/2606.23969
+870,arXiv:2508.09208,CoMoE: Collaborative Optimization of Expert Aggregation and Offloading for MoE-based LLMs at Edge,2025-08-10,arXiv,https://arxiv.org/abs/2508.09208
+871,arXiv:2605.11277,Sieve: Dynamic Expert-Aware PIM Acceleration for Evolving Mixture-of-Experts Models,2026-05-11,arXiv,https://arxiv.org/abs/2605.11277
+872,arXiv:2509.00647,LLM-HyPZ: Hardware Vulnerability Discovery using an LLM-Assisted Hybrid Platform for Zero-Shot Knowledge Extraction and Refinement,2025-08-31,arXiv,https://arxiv.org/abs/2509.00647
+873,W7252307806,SpecSched: A Coordinated Speculative Decoding Control Plane for Multi-Agent Workflows on Edge GPUs,2026-12-12,arXiv,https://doi.org/10.48550/arxiv.2612.19820
+874,arXiv:2506.04594,Intelligent Channel Allocation for IEEE 802.11be Multi-Link Operation: When MAB Meets LLM,2025-06-05,arXiv,https://arxiv.org/abs/2506.04594
+875,arXiv:2512.21309,A Plan Reuse Mechanism for LLM-Driven Agent,2025-12-24,arXiv,https://arxiv.org/abs/2512.21309
+876,W7164320377,TileFuse: A Fused Mixed-Precision Kernel Library for Efficient Quantized LLM Inference on AMD NPUs,2026-06-09,arXiv,https://doi.org/10.48550/arxiv.2606.11357
+877,arXiv:2510.09665,LMCache: An Efficient KV Cache Layer for Enterprise-Scale LLM Inference,2025-10-08,arXiv,https://arxiv.org/abs/2510.09665
+878,arXiv:2611.17753,Superfluid: Local AI Server for Distributed LLM Inference,2026-11-13,arXiv,https://arxiv.org/abs/2611.17753
+879,W7128514075,Do Multi-Agents Dream of Electric Screens? Achieving 100% on AndroidWorld Through Task Decomposition,2026-02-08,arXiv,https://doi.org/10.48550/arxiv.2602.07787
+880,arXiv:2510.26577,Inference-Cost-Aware Dynamic Tree Construction for Efficient Inference in Large Language Models,2025-10-30,arXiv,https://arxiv.org/abs/2510.26577
+881,arXiv:2501.06713,MiniRAG: Towards Extremely Simple Retrieval-Augmented Generation,2025-01-12,arXiv,https://arxiv.org/abs/2501.06713
+882,W7162998219,PInVerify: An Offline Embodied Benchmark for Active Instance Verification,2026-05-28,arXiv,https://doi.org/10.48550/arxiv.2605.30639
+883,W7155457189,Alethia: privacy-preserving emotion recognition in conversations: a local-first design architecture,2026-01-01,DR-NTU (Nanyang Technological University),
+884,arXiv:2607.21496,Toward Generalizable Cognitive Impairment Detection with Speech-Based Multimodal Large Language Models,2026-07-23,arXiv,https://arxiv.org/abs/2607.21496
+885,W7247811873,RegLUT: Register-Blocked Lookup for Batched Ternary LLM Inference on Edge CPUs,2026-12-05,arXiv,https://doi.org/10.48550/arxiv.2612.08817
+886,W4417157531,Edge-ASR: Towards Low-Bit Quantization of Automatic Speech Recognition Models,2025-07-10,arXiv,https://doi.org/10.48550/arxiv.2507.07877
+887,W4405034086,Efficient LLM Inference using Dynamic Input Pruning and Cache-Aware Masking,2024-12-02,arXiv,https://doi.org/10.48550/arxiv.2412.01380
+888,arXiv:2607.08215,On the Limitations of Non-GPU AI Accelerators for Large-Model Inference: A Field Study of MoE and Multimodal Serving on Huawei Ascend,2026-07-09,arXiv,https://arxiv.org/abs/2607.08215
+889,W7223087695,"MedPAO-Assist: Edge-Deployable, Modality-Aware Agentic AI for Radiology Report Structuring",2026-10-17,arXiv,https://doi.org/10.48550/arxiv.2610.26913
+890,W7221790497,"PEAM: On-device Communication Agent for Personalized, Efficient and Autonomous Mobile Network Configuration",2026-10-10,arXiv,https://doi.org/10.48550/arxiv.2610.14855
+891,arXiv:2602.11513,Differentially Private and Communication Efficient Large Language Model Split Inference via Stochastic Quantization and Soft Prompt,2026-02-12,arXiv,https://arxiv.org/abs/2602.11513
+892,W4406091176,From Teacher to Student: Knowledge Distillation as a Path to Scalable Language Models,2024-12-23,HAL,https://hal.science/hal-04854821v1/document
+893,W7204259133,Quantization Effects on Bangla Language Understanding in Large Language Models: A Systematic Evaluation,2026-08-25,arXiv,https://doi.org/10.48550/arxiv.2608.24615
+894,arXiv:2503.15569,RAG-based User Profiling for Precision Planning in Mixed-precision Over-the-Air Federated Learning,2025-03-19,arXiv,https://arxiv.org/abs/2503.15569
+895,arXiv:2601.08241,Improving Zero-shot ADL Recognition with Large Language Models through Event-based Context and Confidence,2026-01-13,arXiv,https://arxiv.org/abs/2601.08241
+896,W4392182282,GPTVQ: The Blessing of Dimensionality for LLM Quantization,2024-02-23,arXiv,https://doi.org/10.48550/arxiv.2402.15319
+897,W7159670352,MiniCPM-o 4.5: Towards Real-Time Full-Duplex Omni-Modal Interaction,2026-04-30,arXiv,https://doi.org/10.48550/arxiv.2604.27393
+898,arXiv:2408.12757,NanoFlow: Towards Optimal Large Language Model Serving Throughput,2024-08-22,arXiv,https://arxiv.org/abs/2408.12757
+899,arXiv:2605.31000,HetCCL: Enabling Collective Communication For Mixed-Vendor Heterogeneous Clusters,2026-05-29,arXiv,https://arxiv.org/abs/2605.31000
+900,arXiv:2507.02620,FlowSpec: Continuous Pipelined Speculative Decoding for Efficient Distributed LLM Inference,2025-07-03,arXiv,https://arxiv.org/abs/2507.02620
+901,arXiv:2510.21894,Understanding Network Behaviors through Natural Language Question-Answering,2025-10-24,arXiv,https://arxiv.org/abs/2510.21894
+902,W7212296012,EMMI: Edge Multi-Modal Intelligence for Communication-Efficient MLLM Inference via Fused Representation Compression,2026-09-10,arXiv,https://doi.org/10.48550/arxiv.2609.11058
+903,arXiv:2502.03159,PICBench: Benchmarking LLMs for Photonic Integrated Circuits Design,2025-02-05,arXiv,https://arxiv.org/abs/2502.03159
+904,arXiv:2605.27432,FD-RAG: Federated Dual-System Retrieval-Augmented Generation,2026-05-22,arXiv,https://arxiv.org/abs/2605.27432
+905,arXiv:2604.05091,MegaTrain: Full Precision Training of 100B+ Parameter Large Language Models on a Single GPU,2026-04-06,arXiv,https://arxiv.org/abs/2604.05091
+906,W4416540288,Efficient Distributed Retrieval-Augmented Generation for Enhancing Language Model Performance,2025-04-15,arXiv,https://doi.org/10.48550/arxiv.2504.11197
+907,W7212028571,Accuracy is Not Enough: A Divergence-Based Approach to Evaluate Fidelity Loss in Quantized LLMs,2026-09-07,arXiv,https://doi.org/10.48550/arxiv.2609.07664
+908,arXiv:2612.14543,Jumpin' Jack Flash: Enabling Long-context Decoding at Scale with ASU,2026-12-09,arXiv,https://arxiv.org/abs/2612.14543
+909,arXiv:2611.30191,Making Protocol Effects Explicit: LLM-to-Packet Simulation for Superpod Interconnect Exploration,2026-11-23,arXiv,https://arxiv.org/abs/2611.30191
+910,W7250277201,Joint KV Cache Scheduling and Resource Allocation for Collaborative LLM Inference in Wireless Edge Networks,2026-12-10,arXiv,https://doi.org/10.48550/arxiv.2612.16402
+911,W7166623748,UARM- A Distributed Non-Von-Nuemann Mobile Intelligence Mesh (In Beta Application/framework development),2026-06-23,Open Science Framework,
+912,arXiv:2608.18704,MemFuse: Multi-Source Memory Fusion from Fragmented Observations,2026-08-19,arXiv,https://arxiv.org/abs/2608.18704
+913,arXiv:2602.02137,DCoPilot: Generative AI-Empowered Policy Adaptation for Dynamic Data Center Operations,2026-02-02,arXiv,https://arxiv.org/abs/2602.02137
+914,W4405625787,Restore Anything Model via Efficient Degradation Adaptation,2024-07-18,arXiv,https://doi.org/10.48550/arxiv.2407.13372
+915,arXiv:2506.07416,LiteVLM: A Low-Latency Vision-Language Model Inference Pipeline for Resource-Constrained Environments,2025-06-09,arXiv,https://arxiv.org/abs/2506.07416
+916,W7114793074,See-Control: A Multimodal Agent Framework for Smartphone Interaction with a Robotic Arm,2025-12-09,arXiv,https://doi.org/10.48550/arxiv.2512.08629
+917,arXiv:2605.06683,"Toeplitz MLP Mixers are Low Complexity, Information-Rich Sequence Models",2026-04-24,arXiv,https://arxiv.org/abs/2605.06683
+918,W7128701418,Hardware Co-Design Scaling Laws via Roofline Modelling for On-Device LLMs,2026-02-10,arXiv,https://doi.org/10.48550/arxiv.2602.10377
+919,W4404089084,"MVVM: Deploy Your AI Agents-Securely, Efficiently, Everywhere",2024-10-21,arXiv,https://doi.org/10.48550/arxiv.2410.15894
+920,arXiv:2501.08192,PRESERVE: Prefetching Model Weights and KV-Cache in Distributed LLM Serving,2025-01-14,arXiv,https://arxiv.org/abs/2501.08192
+921,W7169596241,In-Place Tokenizer Expansion for Pre-trained LLMs,2026-07-16,arXiv,https://doi.org/10.48550/arxiv.2607.15232
+922,arXiv:2503.04398,Semantic Parallelism: Redefining Efficient MoE Inference via Model-Data Co-Scheduling,2025-03-06,arXiv,https://arxiv.org/abs/2503.04398
+923,W4416260076,Assessing RAG and HyDE on 1B vs. 4B-Parameter Gemma LLMs for Personal Assistants Integretion,2025-06-12,arXiv,https://doi.org/10.48550/arxiv.2506.21568
+924,W4407124521,Huff-LLM: End-to-End Lossless Compression for Efficient LLM Inference,2025-02-02,arXiv,https://doi.org/10.48550/arxiv.2502.00922
+925,W7234462349,Choosing Quantized Code LLMs by File Size and Energy per Solved Task,2026-11-13,arXiv,https://doi.org/10.48550/arxiv.2611.17605
+926,W7163129845,"Move the Query, Not the Cache: Characterizing Cross-Instance Latent Attention Redistribution Across GPU Fabrics",2026-05-31,arXiv,https://doi.org/10.48550/arxiv.2606.01502
+927,W7225258010,Training Specialist LLMs on Your Phone: Forward-Only Optimization via Block-Spectral Coordinates,2026-11-03,arXiv,https://doi.org/10.48550/arxiv.2611.04797
+928,arXiv:2604.16007,MemExplorer: Navigating the Heterogeneous Memory Design Space for Agentic Inference NPUs,2026-04-17,arXiv,https://arxiv.org/abs/2604.16007
+929,W7160852633,Self-Play Enhancement via Advantage-Weighted Refinement in Online Federated LLM Fine-Tuning,2026-05-08,arXiv,https://doi.org/10.48550/arxiv.2605.07977
+930,arXiv:2603.05027,S5-SHB Agent: Society 5.0 enabled Multi-model Agentic Blockchain Framework for Smart Home,2026-03-05,arXiv,https://arxiv.org/abs/2603.05027
+931,W7235541712,Nemotron 3.5 Bolt E4B 4GB: An Open and Efficient Small Language Model for Fast Conversational Agents,2026-11-16,arXiv,https://doi.org/10.48550/arxiv.2611.20771
+932,arXiv:2602.18007,Joint Training on AMD and NVIDIA GPUs,2026-02-20,arXiv,https://arxiv.org/abs/2602.18007
+933,arXiv:2607.18034,AdaHome: An Adaptive Smart Home Assistant using Local Small Language Models,2026-07-20,arXiv,https://arxiv.org/abs/2607.18034
+934,arXiv:2608.21240,SPICE: Speculative Prefetching with Low-Rank Expert Surrogates and Heterogeneous Orchestration for MoE Inference Acceleration,2026-08-21,arXiv,https://arxiv.org/abs/2608.21240
+935,arXiv:2601.19362,Revisiting Parameter Server in LLM Post-Training,2026-01-27,arXiv,https://arxiv.org/abs/2601.19362
+936,W7252722646,MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning,2026-12-16,arXiv,https://doi.org/10.48550/arxiv.2612.27067
+937,W7161818529,TIDE: Efficient and Lossless MoE Diffusion LLM Inference with I/O-aware Expert Offload,2026-05-19,arXiv,https://doi.org/10.48550/arxiv.2605.20179
+938,W7169850532,Lossless but Not Free: An Empirical Anatomy of Speculative Decoding on Consumer Hardware,2026-07-19,arXiv,https://doi.org/10.48550/arxiv.2607.17283
+939,W7208749051,Closing the Semantic-Edge Gap: Tiny Language Models for 6G Wireless Intelligence,2026-09-03,arXiv,https://doi.org/10.48550/arxiv.2609.03747
+940,W7239390123,Decision models for UAVBench and the viability of edge deployment,2026-11-20,arXiv,https://doi.org/10.48550/arxiv.2611.28331
+941,W7252948969,BLoCS-GDN: Block-Level Streaming and Cooperative Scheduling for Efficient Gated DeltaNet,2026-12-17,arXiv,https://doi.org/10.48550/arxiv.2612.27978
+942,W4415307300,On-Device Qwen2.5: Efficient LLM Inference with Model Compression and Hardware Acceleration,2025-04-24,arXiv,https://doi.org/10.48550/arxiv.2504.17376
+943,arXiv:2606.01912,SMH-Bench: Benchmarking LLM Agents for Environment-Grounded Reasoning and Action in Smart Homes,2026-06-01,arXiv,https://arxiv.org/abs/2606.01912
+944,W7155204026,Feedback Over Form: Why Execution Feedback Matters More Than Pipeline Topology in 1-3B Code Generation,2026-04-22,arXiv,https://doi.org/10.48550/arxiv.2604.21950
+945,W4415275911,F-BFQ: Flexible Block Floating-Point Quantization Accelerator for LLMs,2025-10-15,Enlighten: Publications (University of Glasgow),https://doi.org/10.48550/arxiv.2510.13401
+946,W7214132531,"Real-Time Edge AI for Biosignal Analysis Using Deep Learning, NeuroSymbolic AI, and LLMs for Cardiac Monitoring and Silent Speech Recognition",2026-08-01,ThinkTech (Texas Tech University),https://ttu-ir.tdl.org/bitstreams/8e98555a-2986-4f71-81d7-3e32c9605c78/download
+947,arXiv:2608.12197,NetlistBench: Evaluating LLM Reliability in SPICE Netlist Recognition and Manipulation,2026-08-12,arXiv,https://arxiv.org/abs/2608.12197
+948,arXiv:2609.27386,From Intents to Algorithms: Verified Algorithm Discovery for Transport Networks,2026-09-23,arXiv,https://arxiv.org/abs/2609.27386
+949,arXiv:2611.03200,CISA: Retrofitting Dense Attention Models with Chunk-Indexed Sparse Attention,2026-11-02,arXiv,https://arxiv.org/abs/2611.03200
+950,arXiv:2607.04749,Direct Model State Migration for Elastic Training of Large Language Models,2026-07-06,arXiv,https://arxiv.org/abs/2607.04749
+951,arXiv:2603.02885,MuxTune: Efficient Multi-Task LLM Fine-Tuning in Multi-Tenant Datacenters via Spatial-Temporal Backbone Multiplexing,2026-03-03,arXiv,https://arxiv.org/abs/2603.02885
+952,arXiv:2604.17133,If Only My CGM Could Speak: A Privacy-Preserving Agent for Question Answering over Continuous Glucose Data,2026-04-18,arXiv,https://arxiv.org/abs/2604.17133
+953,W4414877003,MobileUse: A GUI Agent with Hierarchical Reflection for Autonomous Mobile Operation,2025-07-21,arXiv,https://doi.org/10.48550/arxiv.2507.16853
+954,arXiv:2405.01814,Efficient Heterogeneous Large Language Model Decoding with Model-Attention Disaggregation,2024-05-03,arXiv,https://arxiv.org/abs/2405.01814
+955,W7253939553,Compressed KV Cache Migration for Low-Latency Edge LLM Handover,2026-12-21,arXiv,https://doi.org/10.48550/arxiv.2612.33777
+956,W7201865495,BALANCE: Hybrid Autoregressive-Speculative LLM Inference at the Network Edge,2026-08-06,arXiv,https://doi.org/10.48550/arxiv.2608.05926
+957,W4416245115,SpeechAgent: An End-to-End Mobile Infrastructure for Speech Impairment Assistance,2025-10-23,arXiv,https://doi.org/10.48550/arxiv.2510.20113
+958,W4416445255,"A Systematic Evaluation of On-Device LLMs: Quantization, Performance, and Resources",2025-05-21,arXiv,https://doi.org/10.48550/arxiv.2505.15030
+959,arXiv:2407.00476,Large Language Models for Power Scheduling: A User-Centric Approach,2024-06-29,arXiv,https://arxiv.org/abs/2407.00476
+960,W7226008802,Tideway: Phase-Aware Tiered Memory Management for MoE Inference on Consumer Devices,2026-11-10,arXiv,https://doi.org/10.48550/arxiv.2611.14848
+961,W7239398715,WASP: Continual Weight Adaptation for Streaming LLM Personalization,2026-11-23,arXiv,https://doi.org/10.48550/arxiv.2611.30134
+962,W7254015629,ExecDroid: A State-Aware Compilation and Execution Framework for Efficient Mobile Automation,2026-12-22,arXiv,https://arxiv.org/abs/2612.36465
+963,arXiv:2509.24282,SimuHome: A Temporal- and Environment-Aware Benchmark for Smart Home LLM Agents,2025-09-29,arXiv,https://arxiv.org/abs/2509.24282
+964,arXiv:2609.23816,SPLASH: Co-Designing Flash-Aware Sparse Attention with a Virtualized HBM-HBF Hierarchy,2026-09-20,arXiv,https://arxiv.org/abs/2609.23816
+965,W7205422820,Efficient Language Modeling using Knowledge Distillation,2026-01-01,Minerva Access (University of Melbourne),
+966,arXiv:2509.03377,TRACE: Unlocking Effective CXL Bandwidth via Lossless Compression and Precision Scaling,2025-09-03,arXiv,https://arxiv.org/abs/2509.03377
+967,arXiv:2503.14136,CARE: A QLoRA-Fine Tuned Multi-Domain Chatbot With Fast Learning On Minimal Hardware,2025-03-18,arXiv,https://arxiv.org/abs/2503.14136
+968,W7225436093,Efficient inference and adaptation in deep learning : from edge systems to large language models,2026-01-01,Lund University Publications (Lund University),https://lup.lub.lu.se/search/files/264669105/PhD_Thesis_Baichuan.pdf
+969,W7212863826,The Battery Price of edge AI: A study of the Environmental Impact of LLM Inference on Mobile Devices,2026-07-10,arXiv,https://doi.org/10.48550/arxiv.2609.11940
+970,arXiv:2410.09604,EmbodiedCity: A Benchmark Platform for Embodied Agent in Real-world City Environment,2024-10-12,arXiv,https://arxiv.org/abs/2410.09604
+971,W7129054858,Unleashing MLLMs on the Edge: A Unified Framework for Cross-Modal ReID via Adaptive SVD Distillation,2026-02-13,arXiv,https://doi.org/10.48550/arxiv.2602.12936
+972,W7155055455,WISV: Wireless-Informed Semantic Verification for Distributed Speculative Decoding in Device-Edge LLM Inference,2026-04-20,arXiv,https://doi.org/10.48550/arxiv.2604.17701
+973,arXiv:2511.13950,NL-DPE: An Analog In-memory Non-Linear Dot Product Engine for Efficient CNN and LLM Inference,2025-11-17,arXiv,https://arxiv.org/abs/2511.13950
+974,W7113283220,"Enhancing efficiency, correctness, and social fairness in automated code generation",2025-01-01,The HKU Scholars Hub (University of Hong Kong),https://hub.hku.hk/handle/10722/356592
+975,arXiv:2505.18777,HD-PiSSA: High-Rank Distributed Orthogonal Adaptation,2025-05-24,arXiv,https://arxiv.org/abs/2505.18777
+976,arXiv:2602.13628,Compact LLM Deployment and World Model Assisted Offloading in Mobile Edge Computing,2026-02-14,arXiv,https://arxiv.org/abs/2602.13628
+977,W7220672328,PhaseGate: Phase-Aware CPU Retrieval Scheduling for On-Device LLMs on Unified Memory,2026-10-03,arXiv,https://doi.org/10.48550/arxiv.2610.04537
+978,W7170135954,BaseRT: Advancing Best-in-Class LLM Inference with Apple M5 Neural Accelerators,2026-07-21,arXiv,https://doi.org/10.48550/arxiv.2607.19438
+979,W7225316078,A Feasibility Condition for Confidence-Gated Tiered LLM Inference,2026-09-15,arXiv,https://doi.org/10.48550/arxiv.2611.05394
+980,arXiv:2609.21465,"OmniVChat: Synthesizing, Benchmarking, and Training for Native Audio-Visual Dialogue",2026-09-18,arXiv,https://arxiv.org/abs/2609.21465
+981,arXiv:2506.03099,TalkingMachines: Real-Time Audio-Driven FaceTime-Style Video via Autoregressive Diffusion Models,2025-06-03,arXiv,https://arxiv.org/abs/2506.03099
+982,arXiv:2602.04816,Horizon-LM: A RAM-Centric Architecture for LLM Training,2026-02-04,arXiv,https://arxiv.org/abs/2602.04816
+983,arXiv:2510.05186,OptPipe: Memory- and Scheduling-Optimized Pipeline Parallelism for LLM Training,2025-10-06,arXiv,https://arxiv.org/abs/2510.05186
+984,W7140854215,"LLM Inference at the Edge: Mobile, NPU, and GPU Performance Efficiency Trade-offs Under Sustained Load",2026-03-24,arXiv,https://doi.org/10.48550/arxiv.2603.23640
+985,W7118632495,Power-of-Two Quantization-Aware-Training (PoT-QAT) in Large Language Models (LLMs),2026-01-05,arXiv,https://doi.org/10.48550/arxiv.2601.02298
+986,W4403666552,Inf-MLLM: Efficient Streaming Inference of Multimodal Large Language Models on a Single GPU,2024-09-11,arXiv,https://doi.org/10.48550/arxiv.2409.09086
+987,W7211886396,KVMem: Virtualizing Million-Token Agent Workspaces on a Consumer GPU,2026-09-04,arXiv,https://doi.org/10.48550/arxiv.2609.04852
+988,W7222955025,MobileInject: Evaluating Reasoning-to-Action Security of MLLM-Based Mobile Agents under Cross-Modal Consistency Injection,2026-10-16,arXiv,https://doi.org/10.48550/arxiv.2610.23307
+989,W7124167606,Embedded AI Companion System on Edge Devices,2026-01-13,arXiv,https://doi.org/10.48550/arxiv.2601.08128
+990,W7252409128,AttestMoE: Adaptive and Efficient Attestation Framework for Mixture-of-Experts LLMs,2026-12-13,arXiv,https://doi.org/10.48550/arxiv.2612.20456
+991,W4416691344,Street-Level Geolocalization Using Multimodal Large Language Models and Retrieval-Augmented Generation,2025-09-01,arXiv,https://doi.org/10.48550/arxiv.2509.01341
+992,W7110503673,Online Hyperparameter Tuning for LLM Optimization,2025-06-12,Scholar Commons (Santa Clara University),
+993,arXiv:2611.23875,In Situ Training of Optical Neural Networks by Coding Agents,2026-11-18,arXiv,https://arxiv.org/abs/2611.23875
+994,arXiv:2609.37235,Photonic sequential logic circuits for stateful intelligence,2026-09-29,arXiv,https://arxiv.org/abs/2609.37235
+995,W7153190824,From LLM to Silicon: RL-Driven ASIC Architecture Exploration for On-Device AI Inference,2026-04-08,arXiv,https://doi.org/10.48550/arxiv.2604.07526
+996,W4405955693,DecDEC: A Systems Approach to Advancing Low-Bit LLM Quantization,2024-12-28,arXiv,https://doi.org/10.48550/arxiv.2412.20185
+997,W7225138540,TileWeave: Heterogeneous Tiling for Sparse Prefill on Mobile SoCs,2026-10-30,arXiv,https://doi.org/10.48550/arxiv.2611.00408
+998,W4416834967,EdgeVLA: Efficient Vision-Language-Action Models,2025-07-18,arXiv,https://doi.org/10.48550/arxiv.2507.14049
+999,arXiv:2604.26963,MARS: Towards High Goodput and Low KV Thrashing in Agent Serving under GPU Memory Constraints,2026-04-14,arXiv,https://arxiv.org/abs/2604.26963
+1000,W7134227183,Penguin-VL: Exploring the Efficiency Limits of VLM with LLM-based Vision Encoders,2026-03-06,arXiv,https://doi.org/10.48550/arxiv.2603.06569
+1001,arXiv:2612.31925,MonoKV: A SuperPOD-Native Unified KVCache Pool for Efficient LLM Serving,2026-12-19,arXiv,https://arxiv.org/abs/2612.31925
+1002,W7163782719,Hardware-software co-design for large language model,2026-01-01,DR-NTU (Nanyang Technological University),
+1003,arXiv:2601.00559,Cracking IoT Security: Can LLMs Outsmart Static Analysis Tools?,2026-01-02,arXiv,https://arxiv.org/abs/2601.00559
+1004,W7222490210,Disagreement-Guided Weak-to-Strong Routing,2026-10-15,arXiv,https://doi.org/10.48550/arxiv.2610.22245
+1005,arXiv:2503.11828,Performance Analysis of Decentralized Federated Learning Deployments,2025-03-14,arXiv,https://arxiv.org/abs/2503.11828
+1006,arXiv:2605.06113,Tackling the Data-Parallel Load Balancing Bottleneck in LLM Serving: Practical Online Routing at Scale,2026-05-07,arXiv,https://arxiv.org/abs/2605.06113
+1007,arXiv:2609.04674,QMClaw: A Scalable General-purpose Framework for Quantum Measurement and Control,2026-09-04,arXiv,https://arxiv.org/abs/2609.04674
+1008,W4416244020,P/D-Device: Disaggregated Large Language Model between Cloud and Devices,2025-08-12,arXiv,https://doi.org/10.48550/arxiv.2508.09035
+1009,W7250403548,EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices,2026-12-10,arXiv,https://doi.org/10.48550/arxiv.2612.17232
+1010,W7154925154,EvoPrompt: evolutionary computation for optimizing prompts in large language models,2026-01-01,DR-NTU (Nanyang Technological University),
+1011,W7212024837,Beyond Fluent Generation: A CPU Reliability Benchmark for MCP-Style Tool Calling in Sub-2B Small Language Models for Edge Deployment,2026-09-07,arXiv,https://doi.org/10.48550/arxiv.2609.07370
+1012,W7214316994,MILO: Efficient Many-shot In-Context Learning with Block-wise Low-rank Compression,2026-09-24,arXiv,https://doi.org/10.48550/arxiv.2609.29913
+1013,arXiv:2511.18890,Nemotron-Flash: Towards Latency-Optimal Hybrid Small Language Models,2025-11-24,arXiv,https://arxiv.org/abs/2511.18890
+1014,W7162458037,Can LoRA Fusion Support Cross-Domain Tasks in Cloud-Edge Collaboration?,2026-04-09,arXiv,https://doi.org/10.48550/arxiv.2605.23913
+1015,arXiv:2407.02680,KGym: A Platform and Dataset to Benchmark Large Language Models on Linux Kernel Crash Resolution,2024-07-02,arXiv,https://arxiv.org/abs/2407.02680
+1016,W7221781382,SparPR: Runtime KV-Cache Recovery for Resource-Constrained LLM Inference on Consumer Hardware,2026-10-13,arXiv,https://doi.org/10.48550/arxiv.2610.18140
+1017,arXiv:2510.13883,Large Language Model Agents Enable Autonomous Design and Image Analysis of Microwell Microfluidics,2025-10-14,arXiv,https://arxiv.org/abs/2510.13883
+1018,arXiv:2503.10905,Learning to Inference Adaptively for Multimodal Large Language Models,2025-03-13,arXiv,https://arxiv.org/abs/2503.10905
+1019,W7250141616,ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum,2026-12-08,arXiv,https://doi.org/10.48550/arxiv.2612.13901
+1020,W7161029263,CR^2: Cost-Aware Risk-Controlled Routing for Wireless Device-Edge LLM Inference,2026-05-12,arXiv,https://doi.org/10.48550/arxiv.2605.12001
+1021,arXiv:2410.03065,Compute Or Load KV Cache? Why Not Both?,2024-10-04,arXiv,https://arxiv.org/abs/2410.03065
+1022,arXiv:2609.06976,HealthLoopQA: A Context-Aware Question Answering Benchmark for Interpreting Wearable Monitoring Data in Diabetes Care,2026-09-07,arXiv,https://arxiv.org/abs/2609.06976
+1023,W7147345090,Semantic Zone-Based Map Management for Stable AI-Integrated Mobile Robots,2026-03-31,arXiv,https://doi.org/10.48550/arxiv.2603.29627
+1024,arXiv:2608.20688,VortexChat: An agentic framework for autonomous multi-objective integrated photonic design,2026-08-21,arXiv,https://arxiv.org/abs/2608.20688
+1025,W7251547366,Craft-DFL: Navigating the Performance of Decentralized Federated Learning Deployments,2024-08-13,DalSpace (Dalhousie University),https://dal.scholaris.ca/bitstreams/efa49243-b8a1-4b9a-b710-65a81095a163/download
+1026,arXiv:2507.20984,SmallThinker: A Family of Efficient Large Language Models Natively Trained for Local Deployment,2025-07-28,arXiv,https://arxiv.org/abs/2507.20984
+1027,arXiv:2412.11499,Embodied CoT Distillation From LLM To Off-the-shelf Agents,2024-12-16,arXiv,https://arxiv.org/abs/2412.11499
+1028,W7167590791,Elastic Gang: Per-Token Membership Change for a Hard-Barriered LLM Inference Gang Co-Scheduled with OS Processes,2026-07-06,arXiv,https://doi.org/10.48550/arxiv.2607.04668
+1029,arXiv:2608.03555,Heterogeneous LLM Serving with General-Purpose Processing-Near-Memory for Retrieval-Based Sparse Attention,2026-08-04,arXiv,https://arxiv.org/abs/2608.03555
+1030,arXiv:2512.25055,Context-aware LLM-based AI Agents for Human-centered Energy Management Systems in Smart Buildings,2025-12-31,arXiv,https://arxiv.org/abs/2512.25055
+1031,arXiv:2505.05794,What Is Next for LLMs? Next-Generation AI Computing Hardware Using Photonic Chips,2025-05-09,arXiv,https://arxiv.org/abs/2505.05794
+1032,arXiv:2601.21342,Ostrakon-VL: Towards Domain-Expert MLLM for Food-Service and Retail Stores,2026-01-29,arXiv,https://arxiv.org/abs/2601.21342
+1033,W7147542699,GUARD-SLM: Token Activation-Based Defense Against Jailbreak Attacks for Small Language Models,2026-03-28,arXiv,https://doi.org/10.48550/arxiv.2603.28817
+1034,arXiv:2608.16022,OpenHarmony Bench: Evaluating LLMs and Coding Agents on OpenHarmony App Development,2026-08-17,arXiv,https://arxiv.org/abs/2608.16022
+1035,W7214700668,SAGE: Symbolic Action-Gating and Editing for LLM Task Planners,2026-09-28,arXiv,https://doi.org/10.48550/arxiv.2609.34268
+1036,arXiv:2506.01783,Harnessing Chain-of-Thought Reasoning in Multimodal Large Language Models for Face Anti-Spoofing,2025-06-02,arXiv,https://arxiv.org/abs/2506.01783
+1037,W4415272427,AndesVL Technical Report: An Efficient Mobile-side Multimodal Large Language Model,2025-10-13,arXiv,https://doi.org/10.48550/arxiv.2510.11496
+1038,W7155579323,Mobile AI-generated content (AIGC) services,2026-01-01,DR-NTU (Nanyang Technological University),
+1039,arXiv:2609.34492,PowerBench: A Benchmark for Agentic Retrieval and Reasoning in Power Systems,2026-09-28,arXiv,https://arxiv.org/abs/2609.34492
+1040,arXiv:2603.20182,IndoorR2X: Indoor Robot-to-Everything Coordination with LLM-Driven Planning,2026-03-20,arXiv,https://arxiv.org/abs/2603.20182
+1041,W7111557496,Analog On-chip Training and Inference with Non-volatile Memory Devices,2025-05-01,DSpace@MIT (Massachusetts Institute of Technology),
+1042,W7234721052,TRACK: Tool-Augmented Reasoning over Time Series for Fault Diagnosis in Power Management System,2026-11-16,arXiv,https://doi.org/10.48550/arxiv.2611.21178
+1043,arXiv:2611.00633,Evidence-grounded large language models guide perovskite solar cell design and optimization,2026-10-31,arXiv,https://arxiv.org/abs/2611.00633
+1044,W7236932262,The Predictive Power of LLM-Derived Core Earnings,2025-05-30,NVA (Nasjonalt vitenarkiv),https://nva.sikt.no/registration/019afe844e0e-c38768d2-02ef-4b77-9d6e-f60048fe98fe
+1045,arXiv:2609.22724,MATE: Policy-Aware Security Auditing for Mobile Agents via Synthesis-Driven Trajectory Learning,2026-09-19,arXiv,https://arxiv.org/abs/2609.22724
+1046,W7216084956,"On-Device Named-Entity Recognition: A Deployability Study of Accuracy, Cost, Reliability, and Confidence",2026-07-09,arXiv,https://doi.org/10.48550/arxiv.2610.00007
+1047,arXiv:2507.08878,Towards Privacy-Preserving and Personalized Smart Homes via Tailored Small Language Models,2025-07-10,arXiv,https://arxiv.org/abs/2507.08878
+1048,W7242598779,Optimizing LLM Inference on Heterogeneous Edge SoCs with Operator-Level Controls,2026-12-03,arXiv,https://doi.org/10.48550/arxiv.2612.05714
+1049,arXiv:2511.19523,"EAGER: Edge-Aligned LLM Defense for Robust, Efficient, and Accurate Cybersecurity Question Answering",2025-11-24,arXiv,https://arxiv.org/abs/2511.19523
+1050,W7154605892,Rethinking AI Hardware: A Three-Layer Cognitive Architecture for Autonomous Agents,2026-04-15,arXiv,https://doi.org/10.48550/arxiv.2604.13757
+1051,W7170133842,SenWorld: A Digital-Twin Simulation for Generating Context-Rich Evaluation Data,2026-07-22,arXiv,https://doi.org/10.48550/arxiv.2607.19949
+1052,arXiv:2407.15904,Comprehensive Study on Performance Evaluation and Optimization of Model Compression: Bridging Traditional Deep Learning and Large Language Models,2024-07-22,arXiv,https://arxiv.org/abs/2407.15904
+1053,W7165393063,Quantization as a Malicious Task: Removing Quantization-Conditioned Backdoors via Task Arithmetic,2026-06-18,arXiv,https://doi.org/10.48550/arxiv.2606.20254
+1054,W7160191658,Tempus: A Temporally Scalable Resource-Invariant GEMM Streaming Framework for Versal AI Edge,2026-05-01,arXiv,https://doi.org/10.48550/arxiv.2605.00536
+1055,W7155031755,Bridging the Reasoning Gap in Vietnamese with Small Language Models via Test-Time Scaling,2026-04-20,arXiv,https://doi.org/10.48550/arxiv.2604.17794
+1056,arXiv:2510.04595,SpikingMamba: Towards Energy-Efficient Large Language Models via Knowledge Distillation from Mamba,2025-10-06,arXiv,https://arxiv.org/abs/2510.04595
+1057,arXiv:2512.16229,LoPA: Scaling dLLM Inference via Lookahead Parallel Decoding,2025-12-18,arXiv,https://arxiv.org/abs/2512.16229
+1058,W4405469621,NITRO: LLM Inference on Intel Laptop NPUs,2024-12-15,arXiv,https://doi.org/10.48550/arxiv.2412.11053
+1059,W4417129616,BitVLA: 1-bit Vision-Language-Action Models for Robotics Manipulation,2025-06-09,arXiv,https://doi.org/10.48550/arxiv.2506.07530
+1060,W4417199913,Lessons Learned from Developing a Privacy-Preserving Multimodal Wearable for Local Voice-and-Vision Inference,2025-11-14,arXiv,https://doi.org/10.48550/arxiv.2511.11811
+1061,W7235500359,Building Fully On-Device GUI Agents with Mobile NPUs,2026-11-16,arXiv,https://doi.org/10.48550/arxiv.2611.20772
+1062,arXiv:2608.09508,200 mm Wafer-Scale Monolithic 3D Integration of Atomic Layer-Deposited Oxide Semiconductors,2026-08-10,arXiv,https://arxiv.org/abs/2608.09508
+1063,arXiv:2509.19533,"Semantic-Aware Fuzzing: An Empirical Framework for LLM-Guided, Reasoning-Driven Input Mutation",2025-09-23,arXiv,https://arxiv.org/abs/2509.19533
+1064,arXiv:2610.30664,Compiling Autoregressive LLM Control into Policy-Exact Parallel Inference for Hierarchical RAG,2026-10-22,arXiv,https://arxiv.org/abs/2610.30664
+1065,arXiv:2510.26603,Agentic AI Home Energy Management System: A Large Language Model Framework for Residential Load Scheduling,2025-10-30,arXiv,https://arxiv.org/abs/2510.26603
+1066,arXiv:2506.17336,PPMI: Privacy-Preserving LLM Interaction with Socratic Chain-of-Thought Reasoning and Homomorphically Encrypted Vector Databases,2025-06-19,arXiv,https://arxiv.org/abs/2506.17336
+1067,W7106817146,Fara-7B: An Efficient Agentic Model for Computer Use,2025-11-24,arXiv,https://doi.org/10.48550/arxiv.2511.19663
+1068,W7172532627,SlimVLM: Sensitivity-aware Dynamic Structured Pruning with Adaptive Visual Token Selection for Efficient Vision-Language Models,2026-08-04,arXiv,https://doi.org/10.48550/arxiv.2608.03580
+1069,arXiv:2607.22588,ParBench: A Benchmark for Reliable Evaluation of LLM Parallel Code Translation,2026-06-09,arXiv,https://arxiv.org/abs/2607.22588
+1070,arXiv:2504.15302,RAGDoll: Efficient Offloading-based Online RAG System on a Single GPU,2025-04-17,arXiv,https://arxiv.org/abs/2504.15302
+1071,arXiv:2605.17262,EgoIntrospect: An Egocentric Dataset and Benchmark for User-Centric Internal State Reasoning,2026-05-17,arXiv,https://arxiv.org/abs/2605.17262
+1072,arXiv:2611.14102,Mobility-Aware Task Offloading in Mobile Edge Computing-Empowered Space-Air-Ground Integrated Internet-of-Things Networks,2026-11-10,arXiv,https://arxiv.org/abs/2611.14102
+1073,arXiv:2609.34045,Kafila: Serving Large Language Models on a Trusted Set of Heterogeneous Commodity Machines,2026-09-28,arXiv,https://arxiv.org/abs/2609.34045
+1074,W4416524577,Agent.xpu: Efficient Scheduling of Agentic LLM Workloads on Heterogeneous SoC,2025-06-30,arXiv,https://doi.org/10.48550/arxiv.2506.24045
+1075,arXiv:2512.18152,Making Strong Error-Correcting Codes Work Effectively for HBM in AI Inference,2025-12-20,arXiv,https://arxiv.org/abs/2512.18152
+1076,W7169761010,"AnovaX: A Local, Multi-Agent Voice Assistant with LLM Planning, Typed Executors, and Adaptive Recovery",2026-07-16,arXiv,https://doi.org/10.48550/arxiv.2607.15367
+1077,arXiv:2607.04181,CoCoScale: Leveraging Layer-wise Scaling to Unlock the Potential of Online LLM Serving,2026-07-05,arXiv,https://arxiv.org/abs/2607.04181
+1078,W7220740491,Fine-Tuning a 3B-Parameter LLM on a Smartphone: Characterizing Sustained Training,2026-10-05,arXiv,https://doi.org/10.48550/arxiv.2610.06325
+1079,W7112472115,Design and development of an advanced software and hardware architecture for intelligent energy management in residential environments,2025-05-01,UPCommons institutional repository (Universitat Politècnica de Catalunya),
+1080,W7241988206,Can Small Language Models Be Fine-Tuned to Reliably Reason about Cardinal Directions?,2026-11-30,arXiv,https://doi.org/10.48550/arxiv.2611.41807
+1081,arXiv:2611.37337,Beyond Link Quality: Congestion-Aware Sequential Offloading of Robot VLM Inference over Private 5G,2026-11-27,arXiv,https://arxiv.org/abs/2611.37337
+1082,arXiv:2502.02493,EasySpec: Layer-Parallel Speculative Decoding for Efficient Multi-GPU Utilization,2025-02-04,arXiv,https://arxiv.org/abs/2502.02493
+1083,W7213610614,Xronos: Heterogeneity-Aware Tensor Parallelism for Collaborative LLM Fine-Tuning on Edge CPUs,2026-09-17,arXiv,https://doi.org/10.48550/arxiv.2609.19909
+1084,W4416257571,Towards General Computer Control with Hierarchical Agents and Multi-Level Action Spaces,2025-09-22,arXiv,https://doi.org/10.48550/arxiv.2509.18230
+1085,W7154739019,QKVShare: Quantized KV-Cache Handoff for Multi-Agent On-Device LLMs,2026-04-18,arXiv,https://doi.org/10.48550/arxiv.2605.03884
+1086,W7213295627,Reversibility-Verified De-identification for Cloud-Local LLM Inference: A Locally Certified Dehydrate-Rehydrate Loop with Layered Assurance (DR-SL),2026-09-14,arXiv,https://doi.org/10.48550/arxiv.2609.14883
+1087,arXiv:2603.05035,Good-Enough LLM Obfuscation (GELO),2026-03-05,arXiv,https://arxiv.org/abs/2603.05035
+1088,W7147227710,ITQ3_S: High-Fidelity 3-bit LLM Inference via Interleaved Ternary Quantization with Rotation-Domain Smoothing,2026-03-30,arXiv,https://doi.org/10.48550/arxiv.2603.27914
+1089,arXiv:2601.02391,WearVox: An Egocentric Multichannel Voice Assistant Benchmark for Wearables,2025-12-25,arXiv,https://arxiv.org/abs/2601.02391
+1090,arXiv:2609.15359,MAPS: Memory-Aware Predictive Scheduling Framework for Large Language Model Serving,2026-09-14,arXiv,https://arxiv.org/abs/2609.15359
+1091,W7135745473,Distributed DNN inference at the edge,2025-01-01,UvA-DARE (University of Amsterdam),https://hdl.handle.net/11245.1/571df932-3f98-43ec-8c42-01a7d7578030
+1092,W4414804968,AgentFlux: Decoupled Fine-Tuning & Inference for On-Device Agentic Systems,2025-09-30,arXiv,https://doi.org/10.48550/arxiv.2510.00229
+1093,W7166069871,Cascaded Multi-Granularity Pruning for On-Device LLM Inference in Industrial IoT,2026-06-25,arXiv,https://doi.org/10.48550/arxiv.2606.26861
+1094,arXiv:2404.18976,Foundations of Multisensory Artificial Intelligence,2024-04-29,arXiv,https://arxiv.org/abs/2404.18976
+1095,arXiv:2405.08026,ExplainableDetector: Exploring Transformer-based Language Modeling Approach for SMS Spam Detection with Explainability Analysis,2024-05-12,arXiv,https://arxiv.org/abs/2405.08026
+1096,W4414841373,TerEffic: Highly Efficient Ternary LLM Inference on FPGA,2025-02-23,arXiv,https://doi.org/10.48550/arxiv.2502.16473
+1097,arXiv:2601.15034,Visual and Cognitive Demands of a Large Language Model-Powered In-vehicle Conversational Agent,2026-01-21,arXiv,https://arxiv.org/abs/2601.15034
+1098,arXiv:2610.12971,PredictIO: Decoupling Workload Prediction from OS-Controlled Storage Prefetching,2026-10-09,arXiv,https://arxiv.org/abs/2610.12971
+1099,W7168803108,Efficient and Privacy Aware Edge Cloud Collaborative Inference for Large Language Models,2026-07-14,arXiv,https://doi.org/10.48550/arxiv.2607.13093
+1100,W7119472975,Bare-Metal Tensor Virtualization: Overcoming the Memory Wall in Edge-AI Inference on ARM64,2026-01-06,arXiv,https://doi.org/10.48550/arxiv.2601.03324
+1101,arXiv:2412.04569,Towards Performance-Aware Allocation for Accelerated Machine Learning on GPU-SSD Systems,2024-12-05,arXiv,https://arxiv.org/abs/2412.04569
+1102,arXiv:2608.00066,PhysAgent: A Multi-Agent Framework for Reliable Remote Heart Rate Estimation,2026-07-29,arXiv,https://arxiv.org/abs/2608.00066
+1103,arXiv:2510.08601,"Mnemosyne: An Unsupervised, Human-Inspired Long-Term Memory Architecture for Edge-Based LLMs",2025-10-07,arXiv,https://arxiv.org/abs/2510.08601
+1104,W7225697478,Where Should Models Run? A Collaborative Inference Framework for Embodied Intelligence in 6G,2026-11-07,arXiv,https://doi.org/10.48550/arxiv.2611.11023
+1105,W7254016067,LegitOnEdge: A Reliability Benchmark for Agentic LLMs on Edge Devices,2026-08-29,arXiv,https://arxiv.org/abs/2612.35587
+1106,arXiv:2511.14227,DevPilot: Operation Recommendation for IoT Devices in a Smart Home Platform,2025-11-18,arXiv,https://arxiv.org/abs/2511.14227
+1107,W4415330342,VOCABTRIM: Vocabulary Pruning for Efficient Speculative Decoding in LLMs,2025-06-28,arXiv,https://doi.org/10.48550/arxiv.2506.22694
+1108,W7169928180,FlexEdge: A Pipelined Approach to Edge LLM Serving with Offloading,2026-01-01,Seoul National University Open Repository (Seoul National University),
+1109,arXiv:2410.16144,"1-bit AI Infra: Part 1.1, Fast and Lossless BitNet b1.58 Inference on CPUs",2024-10-21,arXiv,https://arxiv.org/abs/2410.16144
+1110,arXiv:2503.04250,An Egocentric Vision-Language Model based Portable Real-time Smart Assistant,2025-03-06,arXiv,https://arxiv.org/abs/2503.04250
+1111,arXiv:2502.16457,Towards Fully-Automated Materials Discovery via Large-Scale Synthesis Dataset and Expert-Level LLM-as-a-Judge,2025-02-23,arXiv,https://arxiv.org/abs/2502.16457
+1112,W7167241394,"VisionAId: An Offline-First Multimodal Android Assistant for People with Visual Impairment, Featuring Personalized Object Retrieval",2026-07-02,arXiv,https://doi.org/10.48550/arxiv.2607.02371
+1113,arXiv:2502.19811,Comet: Fine-grained Computation-communication Overlapping for Mixture-of-Experts,2025-02-27,arXiv,https://arxiv.org/abs/2502.19811
+1114,W4416943765,TinyLLM: Evaluation and Optimization of Small Language Models for Agentic Tasks on Edge Devices,2025-11-27,arXiv,https://doi.org/10.48550/arxiv.2511.22138
+1115,arXiv:2608.23179,NetConfArena: An Executable Benchmark for LLM Agents in Closed-Loop Network Configuration,2026-08-24,arXiv,https://arxiv.org/abs/2608.23179
+1116,W7127165864,SCaLRec: Semantic Calibration for LLM-enabled Cloud-Device Sequential Recommendation,2026-01-30,arXiv,https://doi.org/10.48550/arxiv.2601.22543
+1117,W7242009887,Enhancing sLLM Translation for the Construction Domain via Fine-tuning and Retrieval-Augmented Generation,2026-11-30,arXiv,https://doi.org/10.48550/arxiv.2611.40458
+1118,W4415309063,DSSD: Efficient Edge-Device LLM Deployment and Collaborative Inference via Distributed Split Speculative Decoding,2025-07-16,arXiv,https://doi.org/10.48550/arxiv.2507.12000
+1119,W7147272091,PSPA-Bench: A Personalized Benchmark for Smartphone GUI Agent,2026-03-31,arXiv,https://doi.org/10.48550/arxiv.2603.29318
+1120,arXiv:2502.15443,When Compression Meets Model Compression: Memory-Efficient Double Compression for Large Language Models,2025-02-21,arXiv,https://arxiv.org/abs/2502.15443
+1121,W4417137033,Atomic-to-Compositional Generalization for Mobile Agents with A New Benchmark and Scheduling System,2025-06-10,arXiv,https://doi.org/10.48550/arxiv.2506.08972
+1122,arXiv:2601.21473,ScaleSim: Serving Large-Scale Multi-Agent Simulation with Invocation Distance-Based Memory Management,2026-01-29,arXiv,https://arxiv.org/abs/2601.21473
+1123,arXiv:2603.00876,BioProAgent: Neuro-Symbolic Grounding for Constrained Scientific Planning,2026-03-01,arXiv,https://arxiv.org/abs/2603.00876
+1124,W7140215383,Federated Mixture-of-Experts Alignment on Mobile Edge Networks under Data Heterogeneity,2026-03-22,arXiv,https://doi.org/10.48550/arxiv.2603.21276
+1125,arXiv:2612.07902,CENT$: Cost-Efficient Token Serving at Scale,2026-12-04,arXiv,https://arxiv.org/abs/2612.07902
+1126,W7165922247,Speculation at a Distance: Where Edge-Cloud Speculative Decoding Actually Pays Off,2026-06-23,arXiv,https://doi.org/10.48550/arxiv.2606.25091
+1127,W4416187919,Synera: Synergistic LLM Serving across Device and Cloud at Scale,2025-10-17,arXiv,https://doi.org/10.48550/arxiv.2511.07423
+1128,arXiv:2610.21249,Characterizing Predictability-Latency Trade-offs of KV-Cache SSD Offloading in LMCache for LLM Serving Systems,2026-10-15,arXiv,https://arxiv.org/abs/2610.21249
+1129,arXiv:2505.01572,PipeSpec: Breaking Stage Dependencies in Hierarchical LLM Decoding,2025-05-02,arXiv,https://arxiv.org/abs/2505.01572
+1130,arXiv:2512.12476,HetRL: Efficient Reinforcement Learning for LLMs across Heterogeneous Accelerators and Networks,2025-12-13,arXiv,https://arxiv.org/abs/2512.12476
+1131,arXiv:2606.20120,Dual-Agent Framework for Cross-Model Verified Translation of Natural-Language Protocols into Robotic Laboratory Platform,2026-06-18,arXiv,https://arxiv.org/abs/2606.20120
+1132,W4416241952,Efficient Edge LLMs Deployment via HessianAware Quantization and CPU GPU Collaborative,2025-08-10,arXiv,https://doi.org/10.48550/arxiv.2508.07329
+1133,W7161066542,CATS: Cascaded Adaptive Tree Speculation for Memory-Limited LLM Inference Acceleration,2026-05-11,arXiv,https://doi.org/10.48550/arxiv.2605.11186
+1134,arXiv:2505.02795,HSplitLoRA: A Heterogeneous Split Parameter-Efficient Fine-Tuning Framework for Large Language Models,2025-05-05,arXiv,https://arxiv.org/abs/2505.02795
+1135,W7203743154,MobileWorldSafety: Benchmarking GUI Agent Safety Against Environmental Injection Attacks in Android Apps,2026-08-18,arXiv,https://doi.org/10.48550/arxiv.2608.17659
+1136,arXiv:2612.14422,Rhapsody: Efficient LLM Decoding at Scale via GPU-CSD Orchestration,2026-12-09,arXiv,https://arxiv.org/abs/2612.14422
+1137,W7225987476,LazyWeights: Decode-on-Demand Edge LLMs,2026-11-12,arXiv,https://doi.org/10.48550/arxiv.2611.17108
+1138,arXiv:2402.09360,HiRE: High Recall Approximate Top-$k$ Estimation for Efficient LLM Inference,2024-02-14,arXiv,https://arxiv.org/abs/2402.09360
+1139,arXiv:2605.27015,PersLitEval: Fine-grained Benchmark and Evaluation of LLMs on Persian Literature Questions,2026-05-26,arXiv,https://arxiv.org/abs/2605.27015
+1140,W7160677126,Evaluating Prompt Defenses on Small On-Device LLMs,2026-01-01,Doria (University of Helsinki),https://www.doria.fi/bitstream/10024/194655/2/lagerqvist_rasmus.pdf
+1141,arXiv:2410.12168,COMET: Towards Partical W4A4KV4 LLMs Serving,2024-10-16,arXiv,https://arxiv.org/abs/2410.12168
+1142,arXiv:2606.29467,"mamabench and mamaretrieval: Benchmarks for Evaluating Medical Retrieval-Augmented Generation in Maternal, Neonatal, and Reproductive Health",2026-06-28,arXiv,https://arxiv.org/abs/2606.29467
+1143,W7168736474,Securing LLMs in the Wild: Privacy and Security Challenges at the Edge,2026-07-13,arXiv,https://doi.org/10.48550/arxiv.2607.13088
+1144,arXiv:2612.26219,LLMCon: External Game Augmentation That Reshapes How Games Are Played at the Controller Layer,2026-12-16,arXiv,https://arxiv.org/abs/2612.26219
+1145,W7224108144,MedJev: Evaluating Zero-Shot System-One Decision Making in Medicine,2026-10-26,arXiv,https://doi.org/10.48550/arxiv.2610.36006
+1146,arXiv:2612.04793,A Discrete-Event Simulation Framework for High-Bandwidth Flash,2026-12-03,arXiv,https://arxiv.org/abs/2612.04793
+1147,arXiv:2606.24819,"HelpBench: Assessing the Ability of LLMs to Provide Privacy, Safety, and Security Advice",2026-06-23,arXiv,https://arxiv.org/abs/2606.24819
+1148,W7132898468,Efficient Deployment of AI Applications on Edge Devices,2025-10-01,TSpace (University of Toronto),https://utoronto.scholaris.ca/bitstreams/97a3ee1d-301f-4d57-8f5a-c8f8153d12ec/download
+1149,arXiv:2504.04196,The Effects of Grouped Structural Global Pruning of Vision Transformers on Domain Generalisation,2025-04-05,arXiv,https://arxiv.org/abs/2504.04196
+1150,W7201832070,EdgeXpert: An Edge Device for Memory-Efficient LLM Inference with Mixture-of-Experts and Speculative Decoding,2026-08-05,arXiv,https://doi.org/10.48550/arxiv.2608.05303
+1151,arXiv:2612.03056,TSUMIKI: Local Open-Weight LLMs for Analog IC Layout Behind the Foundry Firewall,2026-12-02,arXiv,https://arxiv.org/abs/2612.03056
+1152,W7197407810,"WALL-E: A local-first, embodied AI companion robot",2026-05-26,Nazarbayev University Repository (Nazarbayev University),https://nur.nu.edu.kz/bitstreams/32f1b432-ee53-4c2f-9865-250b482859a5/download
+1153,arXiv:2506.03095,DPO Learning with LLMs-Judge Signal for Computer Use Agents,2025-06-03,arXiv,https://arxiv.org/abs/2506.03095
+1154,arXiv:2603.16207,Proactive Rejection and Grounded Execution: A Dual-Stage Intent Analysis Paradigm for Safe and Efficient AIoT Smart Homes,2026-03-17,arXiv,https://arxiv.org/abs/2603.16207

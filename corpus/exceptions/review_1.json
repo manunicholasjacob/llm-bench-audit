@@ -1,0 +1,1711 @@
+[
+ {
+  "doc_id": "A_0004",
+  "item": "I4",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "VAGUE",
+    "reason": "Attributes a fluctuation to system variance; no dispersion statistic reported."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0016",
+  "item": "I8",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "\"Wall-clock speedups\" refers to elapsed time, not a clock setting."
+   },
+   {
+    "n": 2,
+    "decision": "SPEC",
+    "reason": "Nominal CPU and RAM clocks in the hardware table, not a frequency setting."
+   },
+   {
+    "n": 3,
+    "decision": "SPEC",
+    "reason": "Nominal Xeon clock for an overhead microbenchmark container, not a setting."
+   },
+   {
+    "n": 4,
+    "decision": "SPEC",
+    "reason": "Restates the nominal 2.60 GHz CPU spec from Table 1."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0044",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Matched \"conversion\"; llama.cpp is named but no runtime version appears."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "Section heading number, not a runtime version."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "Section heading number, not a runtime version."
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "Section heading number, not a runtime version."
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "Section heading number, not a runtime version."
+   },
+   {
+    "n": 6,
+    "decision": "SENSE",
+    "reason": "Section heading number, not a runtime version."
+   },
+   {
+    "n": 7,
+    "decision": "SENSE",
+    "reason": "\"Commit\" appears in quoted dataset text about mental health."
+   },
+   {
+    "n": 8,
+    "decision": "SENSE",
+    "reason": "\"Commit\" appears in quoted dataset text about mental health."
+   },
+   {
+    "n": 9,
+    "decision": "SENSE",
+    "reason": "\"Commit\" appears in quoted dataset text about mental health."
+   },
+   {
+    "n": 10,
+    "decision": "SENSE",
+    "reason": "\"Commit\" appears in quoted dataset text about mental health."
+   },
+   {
+    "n": 11,
+    "decision": "SENSE",
+    "reason": "\"Commit\" appears in quoted dataset text about mental health."
+   },
+   {
+    "n": 12,
+    "decision": "SENSE",
+    "reason": "\"Commit\" appears in quoted dataset text about mental health."
+   },
+   {
+    "n": 13,
+    "decision": "SENSE",
+    "reason": "\"Release\" refers to the LLaMA 3.2 model, not the runtime."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0049",
+  "item": "I11",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "PARTIAL",
+    "reason": "Q4_0 format stated; no model size in bytes or bits per weight anywhere."
+   },
+   {
+    "n": 2,
+    "decision": "REF",
+    "reason": "Reference list entry (AWQ)."
+   },
+   {
+    "n": 3,
+    "decision": "REF",
+    "reason": "Reference list entry (GPTQ)."
+   },
+   {
+    "n": 4,
+    "decision": "SPEC",
+    "reason": "Figure of nominal smartphone memory bandwidth."
+   },
+   {
+    "n": 5,
+    "decision": "SPEC",
+    "reason": "Nominal DRAM and flash capacities in a hardware overview figure."
+   },
+   {
+    "n": 6,
+    "decision": "SPEC",
+    "reason": "Typical device memory capacity, not a model size."
+   },
+   {
+    "n": 7,
+    "decision": "SPEC",
+    "reason": "Typical flash bandwidth, not a model size."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0053",
+  "item": "I11",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "PARTIAL",
+    "reason": "Model table lists quant formats; no model sizes in bytes or bpw anywhere."
+   },
+   {
+    "n": 2,
+    "decision": "PARTIAL",
+    "reason": "Model table lists quant formats; no model sizes in bytes or bpw anywhere."
+   },
+   {
+    "n": 3,
+    "decision": "SERVER",
+    "reason": "GGUF configurations for RTX 5090 offloading runs (out of scope, R1)."
+   },
+   {
+    "n": 4,
+    "decision": "SERVER",
+    "reason": "GGUF configurations for RTX 5090 offloading runs (out of scope, R1)."
+   },
+   {
+    "n": 5,
+    "decision": "PARTIAL",
+    "reason": "Results table gives formats only (MLX 4-bit, GGUF types); no model sizes."
+   },
+   {
+    "n": 6,
+    "decision": "PARTIAL",
+    "reason": "Results table gives formats only (MLX 4-bit, GGUF types); no model sizes."
+   },
+   {
+    "n": 7,
+    "decision": "PARTIAL",
+    "reason": "Results table gives formats only (MLX 4-bit, GGUF types); no model sizes."
+   },
+   {
+    "n": 8,
+    "decision": "VAGUE",
+    "reason": "General framing of quantization precision; no format plus size for measured models."
+   },
+   {
+    "n": 9,
+    "decision": "OTHER-WORK",
+    "reason": "Describes Nvidia NVFP4 format claims, not a measured model size."
+   },
+   {
+    "n": 10,
+    "decision": "OTHER-WORK",
+    "reason": "Describes Nvidia NVFP4 format claims, not a measured model size."
+   },
+   {
+    "n": 11,
+    "decision": "OTHER-WORK",
+    "reason": "Describes Nvidia NVFP4 format claims, not a measured model size."
+   },
+   {
+    "n": 12,
+    "decision": "VAGUE",
+    "reason": "General framing of quantization precision; no format plus size for measured models."
+   },
+   {
+    "n": 13,
+    "decision": "OTHER-WORK",
+    "reason": "Describes Nvidia NVFP4 format claims, not a measured model size."
+   },
+   {
+    "n": 14,
+    "decision": "OTHER-WORK",
+    "reason": "Describes MLX framework capabilities generally."
+   },
+   {
+    "n": 15,
+    "decision": "OTHER-WORK",
+    "reason": "Describes Nvidia NVFP4 format claims, not a measured model size."
+   },
+   {
+    "n": 16,
+    "decision": "OTHER-WORK",
+    "reason": "Describes MLX framework capabilities generally."
+   },
+   {
+    "n": 17,
+    "decision": "PARTIAL",
+    "reason": "Apple runs use \"native 4-bit MLX quantization\"; no group size or model size."
+   },
+   {
+    "n": 18,
+    "decision": "SERVER",
+    "reason": "Concerns RTX 5090 / TensorRT-LLM or GGUF Nvidia runs, out of scope (R1)."
+   },
+   {
+    "n": 19,
+    "decision": "PARTIAL",
+    "reason": "Results table gives formats only (MLX 4-bit, GGUF types); no model sizes."
+   },
+   {
+    "n": 20,
+    "decision": "PARTIAL",
+    "reason": "Results table gives formats only (MLX 4-bit, GGUF types); no model sizes."
+   },
+   {
+    "n": 21,
+    "decision": "PARTIAL",
+    "reason": "Results table gives formats only (MLX 4-bit, GGUF types); no model sizes."
+   },
+   {
+    "n": 22,
+    "decision": "PARTIAL",
+    "reason": "\"4-bit weights\" on M3 Ultra; no exact scheme or model size."
+   },
+   {
+    "n": 23,
+    "decision": "VAGUE",
+    "reason": "General framing of quantization precision; no format plus size for measured models."
+   },
+   {
+    "n": 24,
+    "decision": "VAGUE",
+    "reason": "General framing of quantization precision; no format plus size for measured models."
+   },
+   {
+    "n": 25,
+    "decision": "SERVER",
+    "reason": "Concerns RTX 5090 / TensorRT-LLM or GGUF Nvidia runs, out of scope (R1)."
+   },
+   {
+    "n": 26,
+    "decision": "SERVER",
+    "reason": "Concerns RTX 5090 / TensorRT-LLM or GGUF Nvidia runs, out of scope (R1)."
+   },
+   {
+    "n": 27,
+    "decision": "OTHER-WORK",
+    "reason": "Describes the GGUF format popularized by llama.cpp."
+   },
+   {
+    "n": 28,
+    "decision": "SERVER",
+    "reason": "Concerns RTX 5090 / TensorRT-LLM or GGUF Nvidia runs, out of scope (R1)."
+   },
+   {
+    "n": 29,
+    "decision": "PARTIAL",
+    "reason": "Model table lists quant formats; no model sizes in bytes or bpw anywhere."
+   },
+   {
+    "n": 30,
+    "decision": "SERVER",
+    "reason": "Concerns RTX 5090 / TensorRT-LLM or GGUF Nvidia runs, out of scope (R1)."
+   },
+   {
+    "n": 31,
+    "decision": "SERVER",
+    "reason": "Concerns RTX 5090 / TensorRT-LLM or GGUF Nvidia runs, out of scope (R1)."
+   },
+   {
+    "n": 32,
+    "decision": "VAGUE",
+    "reason": "Explains why GGUF was not tested on Apple; no model size."
+   },
+   {
+    "n": 33,
+    "decision": "SERVER",
+    "reason": "Concerns RTX 5090 / TensorRT-LLM or GGUF Nvidia runs, out of scope (R1)."
+   },
+   {
+    "n": 34,
+    "decision": "SERVER",
+    "reason": "Concerns RTX 5090 / TensorRT-LLM or GGUF Nvidia runs, out of scope (R1)."
+   },
+   {
+    "n": 35,
+    "decision": "SERVER",
+    "reason": "Concerns RTX 5090 / TensorRT-LLM or GGUF Nvidia runs, out of scope (R1)."
+   },
+   {
+    "n": 36,
+    "decision": "SPEC",
+    "reason": "Device memory capacity or bandwidth, not a model size."
+   },
+   {
+    "n": 37,
+    "decision": "SPEC",
+    "reason": "Device memory capacity or bandwidth, not a model size."
+   },
+   {
+    "n": 38,
+    "decision": "SERVER",
+    "reason": "RTX 5090 VRAM limit when quantizing, out of scope (R1)."
+   },
+   {
+    "n": 39,
+    "decision": "SPEC",
+    "reason": "Device memory capacity or bandwidth, not a model size."
+   },
+   {
+    "n": 40,
+    "decision": "SPEC",
+    "reason": "Device memory capacity or bandwidth, not a model size."
+   },
+   {
+    "n": 41,
+    "decision": "SPEC",
+    "reason": "Device memory capacity or bandwidth, not a model size."
+   },
+   {
+    "n": 42,
+    "decision": "SPEC",
+    "reason": "Device memory capacity or bandwidth, not a model size."
+   },
+   {
+    "n": 43,
+    "decision": "SPEC",
+    "reason": "Device memory capacity or bandwidth, not a model size."
+   },
+   {
+    "n": 44,
+    "decision": "SPEC",
+    "reason": "Device memory capacity or bandwidth, not a model size."
+   },
+   {
+    "n": 45,
+    "decision": "SPEC",
+    "reason": "Device memory capacity or bandwidth, not a model size."
+   },
+   {
+    "n": 46,
+    "decision": "SPEC",
+    "reason": "Device memory capacity or bandwidth, not a model size."
+   },
+   {
+    "n": 47,
+    "decision": "SPEC",
+    "reason": "Device memory capacity or bandwidth, not a model size."
+   },
+   {
+    "n": 48,
+    "decision": "SPEC",
+    "reason": "Device memory capacity or bandwidth, not a model size."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0054",
+  "item": "I4",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "DESIGN",
+    "reason": "Upper confidence bound inside the bandit algorithm, not a dispersion statistic."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "95% is a target accuracy, not a confidence level."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "95% is a target accuracy, not a confidence level."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0057",
+  "item": "I7",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "REF",
+    "reason": "Reference list entry about aviation batteries."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0073",
+  "item": "I13",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "VAGUE",
+    "reason": "Lists prompt length among latency factors; no value stated."
+   },
+   {
+    "n": 2,
+    "decision": "VAGUE",
+    "reason": "Motivation: latency depends on prompt and output length; no values."
+   },
+   {
+    "n": 3,
+    "decision": "VAGUE",
+    "reason": "Lists prompt length as a factor; no value stated."
+   },
+   {
+    "n": 4,
+    "decision": "DESIGN",
+    "reason": "Input length is a predictor feature; no measured value stated."
+   },
+   {
+    "n": 5,
+    "decision": "VAGUE",
+    "reason": "Motivation: latency depends on output length; no values."
+   },
+   {
+    "n": 6,
+    "decision": "DESIGN",
+    "reason": "Maximum generation length is a predictor feature; no value stated."
+   },
+   {
+    "n": 7,
+    "decision": "DESIGN",
+    "reason": "Configuration tuple includes generation length; no value stated."
+   },
+   {
+    "n": 8,
+    "decision": "VAGUE",
+    "reason": "Token counts said to be recorded; values never stated."
+   },
+   {
+    "n": 9,
+    "decision": "VAGUE",
+    "reason": "Generation length named as a source of error; no value stated."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0074",
+  "item": "I11",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "DESIGN",
+    "reason": "3-bit/4-bit/2-bit refers to the KV exponent codec mechanism, not weight quantization."
+   },
+   {
+    "n": 2,
+    "decision": "DESIGN",
+    "reason": "3-bit/4-bit/2-bit refers to the KV exponent codec mechanism, not weight quantization."
+   },
+   {
+    "n": 3,
+    "decision": "DESIGN",
+    "reason": "3-bit/4-bit/2-bit refers to the KV exponent codec mechanism, not weight quantization."
+   },
+   {
+    "n": 4,
+    "decision": "DESIGN",
+    "reason": "3-bit/4-bit/2-bit refers to the KV exponent codec mechanism, not weight quantization."
+   },
+   {
+    "n": 5,
+    "decision": "DESIGN",
+    "reason": "3-bit/4-bit/2-bit refers to the KV exponent codec mechanism, not weight quantization."
+   },
+   {
+    "n": 6,
+    "decision": "DESIGN",
+    "reason": "3-bit/4-bit/2-bit refers to the KV exponent codec mechanism, not weight quantization."
+   },
+   {
+    "n": 7,
+    "decision": "DESIGN",
+    "reason": "3-bit/4-bit/2-bit refers to the KV exponent codec mechanism, not weight quantization."
+   },
+   {
+    "n": 8,
+    "decision": "DESIGN",
+    "reason": "3-bit/4-bit/2-bit refers to the KV exponent codec mechanism, not weight quantization."
+   },
+   {
+    "n": 9,
+    "decision": "DESIGN",
+    "reason": "3-bit/4-bit/2-bit refers to the KV exponent codec mechanism, not weight quantization."
+   },
+   {
+    "n": 10,
+    "decision": "DESIGN",
+    "reason": "3-bit/4-bit/2-bit refers to the KV exponent codec mechanism, not weight quantization."
+   },
+   {
+    "n": 11,
+    "decision": "DESIGN",
+    "reason": "3-bit/4-bit/2-bit refers to the KV exponent codec mechanism, not weight quantization."
+   },
+   {
+    "n": 12,
+    "decision": "DESIGN",
+    "reason": "3-bit/4-bit/2-bit refers to the KV exponent codec mechanism, not weight quantization."
+   },
+   {
+    "n": 13,
+    "decision": "DESIGN",
+    "reason": "3-bit/4-bit/2-bit refers to the KV exponent codec mechanism, not weight quantization."
+   },
+   {
+    "n": 14,
+    "decision": "PARTIAL",
+    "reason": "AWQ 4-bit W4A16 stated; no model size in bytes or bits per weight."
+   },
+   {
+    "n": 15,
+    "decision": "DESIGN",
+    "reason": "3-bit/4-bit/2-bit refers to the KV exponent codec mechanism, not weight quantization."
+   },
+   {
+    "n": 16,
+    "decision": "DESIGN",
+    "reason": "3-bit/4-bit/2-bit refers to the KV exponent codec mechanism, not weight quantization."
+   },
+   {
+    "n": 17,
+    "decision": "DESIGN",
+    "reason": "3-bit/4-bit/2-bit refers to the KV exponent codec mechanism, not weight quantization."
+   },
+   {
+    "n": 18,
+    "decision": "DESIGN",
+    "reason": "3-bit/4-bit/2-bit refers to the KV exponent codec mechanism, not weight quantization."
+   },
+   {
+    "n": 19,
+    "decision": "DESIGN",
+    "reason": "3-bit/4-bit/2-bit refers to the KV exponent codec mechanism, not weight quantization."
+   },
+   {
+    "n": 20,
+    "decision": "DESIGN",
+    "reason": "3-bit/4-bit/2-bit refers to the KV exponent codec mechanism, not weight quantization."
+   },
+   {
+    "n": 21,
+    "decision": "DESIGN",
+    "reason": "3-bit/4-bit/2-bit refers to the KV exponent codec mechanism, not weight quantization."
+   },
+   {
+    "n": 22,
+    "decision": "DESIGN",
+    "reason": "3-bit/4-bit/2-bit refers to the KV exponent codec mechanism, not weight quantization."
+   },
+   {
+    "n": 23,
+    "decision": "DESIGN",
+    "reason": "3-bit/4-bit/2-bit refers to the KV exponent codec mechanism, not weight quantization."
+   },
+   {
+    "n": 24,
+    "decision": "DESIGN",
+    "reason": "3-bit/4-bit/2-bit refers to the KV exponent codec mechanism, not weight quantization."
+   },
+   {
+    "n": 25,
+    "decision": "PARTIAL",
+    "reason": "Weight/activation precision in accuracy appendix; no model size in bytes."
+   },
+   {
+    "n": 26,
+    "decision": "PARTIAL",
+    "reason": "Weight/activation precision in accuracy appendix; no model size in bytes."
+   },
+   {
+    "n": 27,
+    "decision": "DESIGN",
+    "reason": "3-bit/4-bit/2-bit refers to the KV exponent codec mechanism, not weight quantization."
+   },
+   {
+    "n": 28,
+    "decision": "DESIGN",
+    "reason": "3-bit/4-bit/2-bit refers to the KV exponent codec mechanism, not weight quantization."
+   },
+   {
+    "n": 29,
+    "decision": "PARTIAL",
+    "reason": "AWQ 4-bit W4A16 stated; no model size in bytes or bits per weight."
+   },
+   {
+    "n": 30,
+    "decision": "REF",
+    "reason": "Citation of a quantization paper (AWQ / GPTQ)."
+   },
+   {
+    "n": 31,
+    "decision": "REF",
+    "reason": "Citation of a quantization paper (AWQ / GPTQ)."
+   },
+   {
+    "n": 32,
+    "decision": "PARTIAL",
+    "reason": "AWQ 4-bit W4A16 stated; no model size in bytes or bits per weight."
+   },
+   {
+    "n": 33,
+    "decision": "PARTIAL",
+    "reason": "AWQ 4-bit W4A16 stated; no model size in bytes or bits per weight."
+   },
+   {
+    "n": 34,
+    "decision": "PARTIAL",
+    "reason": "AWQ 4-bit W4A16 stated; no model size in bytes or bits per weight."
+   },
+   {
+    "n": 35,
+    "decision": "PARTIAL",
+    "reason": "Weight/activation precision in accuracy appendix; no model size in bytes."
+   },
+   {
+    "n": 36,
+    "decision": "PARTIAL",
+    "reason": "Weight/activation precision in accuracy appendix; no model size in bytes."
+   },
+   {
+    "n": 37,
+    "decision": "PARTIAL",
+    "reason": "Weight/activation precision in accuracy appendix; no model size in bytes."
+   },
+   {
+    "n": 38,
+    "decision": "SPEC",
+    "reason": "Nominal unified memory capacity of the device."
+   },
+   {
+    "n": 39,
+    "decision": "SPEC",
+    "reason": "Device memory bandwidth, not a model size."
+   },
+   {
+    "n": 40,
+    "decision": "SPEC",
+    "reason": "Nominal unified memory capacity of the device."
+   },
+   {
+    "n": 41,
+    "decision": "SENSE",
+    "reason": "GB values are fixed KV-memory budgets in Table 2, not model sizes."
+   },
+   {
+    "n": 42,
+    "decision": "SENSE",
+    "reason": "GB values are fixed KV-memory budgets in Table 2, not model sizes."
+   },
+   {
+    "n": 43,
+    "decision": "SENSE",
+    "reason": "GB values are fixed KV-memory budgets in Table 2, not model sizes."
+   },
+   {
+    "n": 44,
+    "decision": "SENSE",
+    "reason": "GB values are fixed KV-memory budgets in Table 2, not model sizes."
+   },
+   {
+    "n": 45,
+    "decision": "SENSE",
+    "reason": "GB values are fixed KV-memory budgets in Table 2, not model sizes."
+   },
+   {
+    "n": 46,
+    "decision": "SENSE",
+    "reason": "GB values are fixed KV-memory budgets in Table 2, not model sizes."
+   },
+   {
+    "n": 47,
+    "decision": "SENSE",
+    "reason": "GB value is resident KV-cache memory, not model size."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0083",
+  "item": "I8",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "VAGUE",
+    "reason": "Names DVFS as a system effect; no clock setting or default-governor statement."
+   },
+   {
+    "n": 2,
+    "decision": "DESIGN",
+    "reason": "DVFS-aware scheduling is part of the proposed method, not a measurement setting."
+   },
+   {
+    "n": 3,
+    "decision": "DESIGN",
+    "reason": "DVFS-aware scheduling is part of the proposed method, not a measurement setting."
+   },
+   {
+    "n": 4,
+    "decision": "VAGUE",
+    "reason": "Names DVFS as a system effect; no clock setting or default-governor statement."
+   },
+   {
+    "n": 5,
+    "decision": "VAGUE",
+    "reason": "Names DVFS as a system effect; no clock setting or default-governor statement."
+   },
+   {
+    "n": 6,
+    "decision": "VAGUE",
+    "reason": "Names DVFS as a system effect; no clock setting or default-governor statement."
+   },
+   {
+    "n": 7,
+    "decision": "VAGUE",
+    "reason": "Names DVFS as a system effect; no clock setting or default-governor statement."
+   },
+   {
+    "n": 8,
+    "decision": "DESIGN",
+    "reason": "DVFS-aware scheduling is part of the proposed method, not a measurement setting."
+   },
+   {
+    "n": 9,
+    "decision": "DESIGN",
+    "reason": "DVFS-aware scheduling is part of the proposed method, not a measurement setting."
+   },
+   {
+    "n": 10,
+    "decision": "DESIGN",
+    "reason": "DVFS-aware scheduling is part of the proposed method, not a measurement setting."
+   },
+   {
+    "n": 11,
+    "decision": "VAGUE",
+    "reason": "Names DVFS as a system effect; no clock setting or default-governor statement."
+   },
+   {
+    "n": 12,
+    "decision": "VAGUE",
+    "reason": "Names DVFS as a system effect; no clock setting or default-governor statement."
+   },
+   {
+    "n": 13,
+    "decision": "DESIGN",
+    "reason": "DVFS-aware scheduling is part of the proposed method, not a measurement setting."
+   },
+   {
+    "n": 14,
+    "decision": "DESIGN",
+    "reason": "DVFS-aware scheduling is part of the proposed method, not a measurement setting."
+   },
+   {
+    "n": 15,
+    "decision": "DESIGN",
+    "reason": "DVFS-aware scheduling is part of the proposed method, not a measurement setting."
+   },
+   {
+    "n": 16,
+    "decision": "DESIGN",
+    "reason": "DVFS-aware scheduling is part of the proposed method, not a measurement setting."
+   },
+   {
+    "n": 17,
+    "decision": "VAGUE",
+    "reason": "Names DVFS as a system effect; no clock setting or default-governor statement."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0089",
+  "item": "I7",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "\"Performance modeling\" of processors, not a device performance mode."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "\"Performance modeling\" of processors, not a device performance mode."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "\"Performance modeling\" of processors, not a device performance mode."
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "\"Performance modeling\" of processors, not a device performance mode."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0090",
+  "item": "I6",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "REF",
+    "reason": "Author name \"Fan\" in reference list."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0097",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "DESIGN",
+    "reason": "Version pointers in the memory store design, not a runtime version."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "DeepSeek-V4.1 is the judge model version, not the edge runtime."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "DeepSeek-V4.1 is the judge model version, not the edge runtime."
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "DeepSeek-V4.1 is the judge model version, not the edge runtime."
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "DeepSeek-V4.1 is the judge model version, not the edge runtime."
+   },
+   {
+    "n": 6,
+    "decision": "SERVER",
+    "reason": "vLLM 0.13.0 on desktop RTX 4090, out of scope (R1)."
+   },
+   {
+    "n": 7,
+    "decision": "DESIGN",
+    "reason": "\"Committed\" describes memory entries in the proposed system."
+   },
+   {
+    "n": 8,
+    "decision": "DESIGN",
+    "reason": "\"Committed\" describes memory entries in the proposed system."
+   },
+   {
+    "n": 9,
+    "decision": "DESIGN",
+    "reason": "\"Committed\" describes memory entries in the proposed system."
+   },
+   {
+    "n": 10,
+    "decision": "SENSE",
+    "reason": "\"Release\" refers to a dataset or baseline code release."
+   },
+   {
+    "n": 11,
+    "decision": "SENSE",
+    "reason": "\"Release\" refers to a dataset or baseline code release."
+   },
+   {
+    "n": 12,
+    "decision": "SENSE",
+    "reason": "\"Release\" refers to a dataset or baseline code release."
+   },
+   {
+    "n": 13,
+    "decision": "SENSE",
+    "reason": "\"Release\" refers to a dataset or baseline code release."
+   },
+   {
+    "n": 14,
+    "decision": "SENSE",
+    "reason": "\"Release\" refers to a dataset or baseline code release."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0099",
+  "item": "I7",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "VAGUE",
+    "reason": "Motivation about battery management on edge devices; no charging state stated."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0107",
+  "item": "I10",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Defines first-token latency metric, not a cold/warm or warm-up condition."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0108",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "\"Background\" is a section heading."
+   }
+  ]
+ },
+ {
+  "doc_id": "G_0013",
+  "item": "I3",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "\"Three times\" is a memory size ratio, not a repetition count."
+   }
+  ]
+ },
+ {
+  "doc_id": "G_0028",
+  "item": "I1",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "DESIGN",
+    "reason": "Token-to-core affinity is a kernel design change; no thread count stated."
+   }
+  ]
+ },
+ {
+  "doc_id": "G_0037",
+  "item": "I13",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "PARTIAL",
+    "reason": "AI PC chart states input size 1024 only; no output length."
+   },
+   {
+    "n": 2,
+    "decision": "PARTIAL",
+    "reason": "NPU chart states input size 1024 only; no output length."
+   },
+   {
+    "n": 3,
+    "decision": "VAGUE",
+    "reason": "Feature bullet about 32K context support, not a measurement condition."
+   },
+   {
+    "n": 4,
+    "decision": "SERVER",
+    "reason": "Gaudi 3 server table, out of scope (R1)."
+   },
+   {
+    "n": 5,
+    "decision": "SERVER",
+    "reason": "Gaudi 3 server table, out of scope (R1)."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0042",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Matched \"conversion\" (image/voice-to-text), not a runtime version."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "Matched \"conversion\" (image/voice-to-text), not a runtime version."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "Matched \"conversion\" (image/voice-to-text), not a runtime version."
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "Matched \"conversion\" (image/voice-to-text), not a runtime version."
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "Matched \"conversion\" (image/voice-to-text), not a runtime version."
+   },
+   {
+    "n": 6,
+    "decision": "SENSE",
+    "reason": "Matched \"conversion\" (image/voice-to-text), not a runtime version."
+   },
+   {
+    "n": 7,
+    "decision": "SENSE",
+    "reason": "Matched \"conversion\" (image/voice-to-text), not a runtime version."
+   },
+   {
+    "n": 8,
+    "decision": "SPEC",
+    "reason": "\"v8.2\" is the Arm CPU architecture version in the hardware spec."
+   },
+   {
+    "n": 9,
+    "decision": "SPEC",
+    "reason": "\"v8.2\" is the Arm CPU architecture version in the hardware spec."
+   },
+   {
+    "n": 10,
+    "decision": "SENSE",
+    "reason": "\"v1.0\" is the TinyLlama model version."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0060",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "\"Background\" is a table highlight colour or image content."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "\"Background\" is a table highlight colour or image content."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "\"Background\" is a table highlight colour or image content."
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "\"Isolate the variable\" in a math example output."
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "\"Isolate the variable\" in a math example output."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0067",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Section heading number, not a runtime version."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "Section heading number, not a runtime version."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "Section heading number, not a runtime version."
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "Section heading number, not a runtime version."
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "Section heading number, not a runtime version."
+   },
+   {
+    "n": 6,
+    "decision": "SENSE",
+    "reason": "Section heading number, not a runtime version."
+   },
+   {
+    "n": 7,
+    "decision": "SENSE",
+    "reason": "Section heading number, not a runtime version."
+   },
+   {
+    "n": 8,
+    "decision": "SENSE",
+    "reason": "Section heading number, not a runtime version."
+   },
+   {
+    "n": 9,
+    "decision": "SENSE",
+    "reason": "Section heading number, not a runtime version."
+   },
+   {
+    "n": 10,
+    "decision": "SENSE",
+    "reason": "Section heading number, not a runtime version."
+   },
+   {
+    "n": 11,
+    "decision": "SENSE",
+    "reason": "Section heading number, not a runtime version."
+   },
+   {
+    "n": 12,
+    "decision": "SENSE",
+    "reason": "Section heading number, not a runtime version."
+   },
+   {
+    "n": 13,
+    "decision": "SENSE",
+    "reason": "Section heading number, not a runtime version."
+   },
+   {
+    "n": 14,
+    "decision": "SENSE",
+    "reason": "Section heading number, not a runtime version."
+   },
+   {
+    "n": 15,
+    "decision": "SENSE",
+    "reason": "Section heading number, not a runtime version."
+   },
+   {
+    "n": 16,
+    "decision": "SENSE",
+    "reason": "Section heading number, not a runtime version."
+   },
+   {
+    "n": 17,
+    "decision": "SENSE",
+    "reason": "Section heading number, not a runtime version."
+   },
+   {
+    "n": 18,
+    "decision": "SENSE",
+    "reason": "\"Release\" waiting GPU blocks in an algorithm, not a runtime release."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0102",
+  "item": "I11",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "PARTIAL",
+    "reason": "Generic INT4/INT8/FP16; exact llama.cpp quant type not named; GB are GPU memory requirements."
+   },
+   {
+    "n": 2,
+    "decision": "PARTIAL",
+    "reason": "Figure axis labels with generic INT4/INT8; no exact scheme."
+   },
+   {
+    "n": 3,
+    "decision": "PARTIAL",
+    "reason": "4-bit and 8-bit via llama.cpp; exact quantization type not named."
+   },
+   {
+    "n": 4,
+    "decision": "PARTIAL",
+    "reason": "GPU memory requirement per generic precision; exact quantization type not named."
+   },
+   {
+    "n": 5,
+    "decision": "PARTIAL",
+    "reason": "GPU memory requirement per generic precision; exact quantization type not named."
+   },
+   {
+    "n": 6,
+    "decision": "PARTIAL",
+    "reason": "GPU memory requirement per generic precision; exact quantization type not named."
+   },
+   {
+    "n": 7,
+    "decision": "PARTIAL",
+    "reason": "GPU memory requirement per generic precision; exact quantization type not named."
+   },
+   {
+    "n": 8,
+    "decision": "PARTIAL",
+    "reason": "GPU memory requirement per generic precision; exact quantization type not named."
+   },
+   {
+    "n": 9,
+    "decision": "PARTIAL",
+    "reason": "GPU memory requirement per generic precision; exact quantization type not named."
+   },
+   {
+    "n": 10,
+    "decision": "SERVER",
+    "reason": "Qwen3-235B cloud reference memory requirement (R1)."
+   },
+   {
+    "n": 11,
+    "decision": "SERVER",
+    "reason": "Qwen3-235B cloud reference memory requirement (R1)."
+   },
+   {
+    "n": 12,
+    "decision": "SERVER",
+    "reason": "Qwen3-235B cloud reference memory requirement (R1)."
+   },
+   {
+    "n": 13,
+    "decision": "SENSE",
+    "reason": "MB values are knowledge-graph and vector database sizes."
+   },
+   {
+    "n": 14,
+    "decision": "SENSE",
+    "reason": "MB values are knowledge-graph and vector database sizes."
+   },
+   {
+    "n": 15,
+    "decision": "SENSE",
+    "reason": "MB values are knowledge-graph and vector database sizes."
+   },
+   {
+    "n": 16,
+    "decision": "SENSE",
+    "reason": "MB values are knowledge-graph and vector database sizes."
+   },
+   {
+    "n": 17,
+    "decision": "SENSE",
+    "reason": "MB values are knowledge-graph and vector database sizes."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0117",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Refers to the paper version, not a runtime version."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "Refers to the paper version, not a runtime version."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0147",
+  "item": "I3",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "DESIGN",
+    "reason": "Scheduling matrix frequency per cycle, not a repetition count."
+   },
+   {
+    "n": 2,
+    "decision": "DESIGN",
+    "reason": "Scheduling matrix frequency per cycle, not a repetition count."
+   },
+   {
+    "n": 3,
+    "decision": "DESIGN",
+    "reason": "Scheduling matrix frequency per cycle, not a repetition count."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0157",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Figure axis numbers, not a version."
+   },
+   {
+    "n": 2,
+    "decision": "DESIGN",
+    "reason": "\"Release\" of memory in the proposed memory manager."
+   },
+   {
+    "n": 3,
+    "decision": "DESIGN",
+    "reason": "\"Release\" of memory in the proposed memory manager."
+   },
+   {
+    "n": 4,
+    "decision": "DESIGN",
+    "reason": "\"Release\" of memory in the proposed memory manager."
+   },
+   {
+    "n": 5,
+    "decision": "DESIGN",
+    "reason": "\"Release\" of memory in the proposed memory manager."
+   },
+   {
+    "n": 6,
+    "decision": "DESIGN",
+    "reason": "\"Release\" of memory in the proposed memory manager."
+   },
+   {
+    "n": 7,
+    "decision": "DESIGN",
+    "reason": "\"Release\" of memory in the proposed memory manager."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0168",
+  "item": "I11",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "VAGUE",
+    "reason": "Background mention of 4-bit GGUF format generally."
+   },
+   {
+    "n": 2,
+    "decision": "SPEC",
+    "reason": "Device RAM capacity, not a model size."
+   },
+   {
+    "n": 3,
+    "decision": "SPEC",
+    "reason": "Device RAM capacity, not a model size."
+   },
+   {
+    "n": 4,
+    "decision": "SPEC",
+    "reason": "SSD storage capacity in the setup."
+   },
+   {
+    "n": 5,
+    "decision": "SPEC",
+    "reason": "Hardware table: RAM and storage capacity."
+   },
+   {
+    "n": 6,
+    "decision": "PARTIAL",
+    "reason": "Only \"Q3/Q4\" levels; MB values are peak RAM usage, not model size."
+   },
+   {
+    "n": 7,
+    "decision": "PARTIAL",
+    "reason": "Only \"Q3/Q4\" levels; MB values are peak RAM usage, not model size."
+   },
+   {
+    "n": 8,
+    "decision": "PARTIAL",
+    "reason": "Only \"Q3/Q4\" levels; MB values are peak RAM usage, not model size."
+   },
+   {
+    "n": 9,
+    "decision": "SPEC",
+    "reason": "Device RAM capacity in limitations."
+   },
+   {
+    "n": 10,
+    "decision": "PARTIAL",
+    "reason": "MB range is peak RAM usage, not model size; no exact format."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0170",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Certificate pinning for API security, not CPU pinning."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0186",
+  "item": "I7",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "VAGUE",
+    "reason": "Motivates energy metric by battery-powered devices; no charging state or mode."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "Section heading on hardware performance modeling."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "Performance model predicting latency, not a power mode."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0212",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "REF",
+    "reason": "Reference list URL."
+   },
+   {
+    "n": 2,
+    "decision": "REF",
+    "reason": "Reference list entry."
+   },
+   {
+    "n": 3,
+    "decision": "REF",
+    "reason": "Reference list entry (sysbench)."
+   },
+   {
+    "n": 4,
+    "decision": "REF",
+    "reason": "Reference list entry (memtier_benchmark)."
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "ColorOS phone OS version, not the inference framework."
+   },
+   {
+    "n": 6,
+    "decision": "SENSE",
+    "reason": "Linux kernel and OP-TEE versions, not the inference framework."
+   },
+   {
+    "n": 7,
+    "decision": "REF",
+    "reason": "Reference list access-version entry."
+   },
+   {
+    "n": 8,
+    "decision": "SENSE",
+    "reason": "\"Released\" refers to vendors releasing models."
+   },
+   {
+    "n": 9,
+    "decision": "SENSE",
+    "reason": "\"Released\" refers to vendors releasing models."
+   },
+   {
+    "n": 10,
+    "decision": "DESIGN",
+    "reason": "Secure-world OS releasing memory in the proposed system."
+   },
+   {
+    "n": 11,
+    "decision": "DESIGN",
+    "reason": "Cache policy releasing memory in the proposed system."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0229",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "\"Background\" is a section heading."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0239",
+  "item": "I4",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "95% is memory consumption, not a confidence level."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "Variance of the emulated link bandwidth setting, not a dispersion statistic."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "\"Variance\" means a latency change across bandwidths."
+   },
+   {
+    "n": 4,
+    "decision": "VAGUE",
+    "reason": "Mentions fluctuations in model execution; no dispersion statistic reported."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0244",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "\"Isolates\" semantic divergences in the task definition."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "Pinned dataloader memory, not CPU pinning or isolation."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0262",
+  "item": "I6",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "REF",
+    "reason": "Author name \"Fan\" in reference list."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0268",
+  "item": "I8",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SPEC",
+    "reason": "Nominal CPU clock of the Jetson platform, not a frequency setting."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0308",
+  "item": "I11",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "PARTIAL",
+    "reason": "4-bit bitsandbytes stated; no model size in bytes or bits per weight."
+   },
+   {
+    "n": 2,
+    "decision": "SERVER",
+    "reason": "A100 80GB GPUs for search and evaluation, out of scope (R1)."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0324",
+  "item": "I11",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "PARTIAL",
+    "reason": "INT8 stated; size only as a 75% reduction, no bytes."
+   },
+   {
+    "n": 2,
+    "decision": "SERVER",
+    "reason": "8-bit fine-tuning on a 16GB training GPU, out of scope."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0344",
+  "item": "I6",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "REF",
+    "reason": "Author name \"Fan\" in reference list."
+   },
+   {
+    "n": 2,
+    "decision": "REF",
+    "reason": "Author name \"Fan\" in reference list."
+   }
+  ]
+ }
+]

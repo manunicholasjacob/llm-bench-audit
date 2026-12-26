@@ -1,0 +1,74 @@
+{
+ "doc_id": "A_0049",
+ "items": {
+  "I1": {
+   "code": 0,
+   "quotes": [],
+   "note": "CPU drafting and projection used; no thread or core count."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": "No order statement."
+  },
+  "I3": {
+   "code": 1,
+   "quotes": [
+    "50 samples and measure generation speed."
+   ],
+   "note": "Section 5.1; uncertain: per-dataset sample count, not repeated runs."
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": "No dispersion statistic."
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "Latency reported; no percentile or distribution plot."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": "Thermal headroom mentioned generically only."
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": "No charging, battery or power mode."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": "No clock or governor setting."
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": "No control of other activity."
+  },
+  "I10": {
+   "code": 1,
+   "quotes": [
+    "weights are stored in flash and streamed layer by layer during"
+   ],
+   "note": "Section 5.1; decode includes flash loading, prefill excluded."
+  },
+  "I11": {
+   "code": 0,
+   "quotes": [],
+   "note": "Q4_0 named; no model size in bytes or bits per weight."
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": "No inference framework version."
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": "Maximum output 128 tokens stated; input length not stated."
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "doc_id": "P_0117",
+ "items": {
+  "I1": {
+   "code": 0,
+   "quotes": [],
+   "note": "Jetson AGX Xavier fallback reasoning; no thread count, and processor used (CPU or GPU) not stated."
+  },
+  "I2": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA rule I2: a single edge configuration is measured."
+  },
+  "I3": {
+   "code": 0,
+   "quotes": [],
+   "note": "No number of measured calls for the 0.922 s and 9.288 J figures."
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": "No dispersion for per-call values."
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "Per-call latency only; no percentile."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": "Not stated."
+  },
+  "I7": {
+   "code": 1,
+   "quotes": [
+    "On Jetson AGX Xavier in MODE_30W_ALL, local"
+   ],
+   "note": "Section IV."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": "Power mode only; no clock or governor statement."
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": "Not stated."
+  },
+  "I10": {
+   "code": 0,
+   "quotes": [],
+   "note": "Not stated."
+  },
+  "I11": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA rule I11: no quantized model is described."
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": "llama3.2:3b named; no runtime or version."
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": "No prompt or output token lengths."
+  }
+ }
+}

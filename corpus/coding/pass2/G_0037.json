@@ -1,0 +1,97 @@
+{
+  "doc_id": "G_0037",
+  "stratum": "G",
+  "rank": 37,
+  "key": "https://www.intel.com/content/www/us/en/developer/articles/technical/accelerate-qwen3-large-language-models.html",
+  "title": "Intel AI Solutions Accelerate Qwen3 Large Language Models",
+  "year": 2025,
+  "venue_or_source": "Intel developer article",
+  "fulltext_url": "https://www.intel.com/content/www/us/en/developer/articles/technical/accelerate-qwen3-large-language-models.html",
+  "fulltext_version": "web page",
+  "fulltext_sha256": "37fd7b6330dff1e43efc3cd2312d2a88e6483f73d9108fb0ecfe9dc7715cefdd",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "laptop_desktop",
+  "accelerator": "mixed",
+  "runtimes": "OpenVINO / OpenVINO GenAI 2025.2.0-dev20250427 (edge); vLLM on Gaudi and IPEX on Xeon (server, not coded)",
+  "doc_type": "report",
+  "n_devices": 3,
+  "items": {
+    "I1": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA rule I1: every edge-class number runs on an integrated/discrete Arc GPU or NPU; no CPU compute stage reported (Xeon CPU rows are server-class and were not coded)"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot (first-token time from Demo 2 reported as single values)"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": 1,
+      "evidence": "Power Plan: Balanced, Power Mode (Win 11 Feature): Best Performance, Power App Setting (OEM's Power App): Extreme Performance",
+      "location": "Product and Performance Information, Core Ultra 7 258V configuration"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, locked (only memory data rates such as LPDDR5-8533MHz, treated as nominal specs)"
+    },
+    "I9": {
+      "code": 1,
+      "evidence": "VBS: OFF, Defender: Running",
+      "location": "Product and Performance Information, laptop and B580 configurations"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: int4, quant, bits per weight, bpw, GB, MB, model size (int4-mix and int4-gptq named, no model size)"
+    },
+    "I12": {
+      "code": 1,
+      "evidence": "Key Software Version: OpenVINO 2025.2.0-dev20250427, Openvino-genai 2025.2.0.0-dev20250427",
+      "location": "Product and Performance Information"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input size, context, tokens, output length, generated (edge figures give input size 1024 only; output length stated only for the Gaudi server table)"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "Laptop Model: Lenovo Yoga Air 15s ILL9, CPU: Intel® Core™ Ultra 7 258V processor",
+      "location": "Product and Performance Information, Lunar Lake configuration"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement (edge link is the general openvino_notebooks llm-chatbot notebook; benchmark-steps link is for the Xeon server rows)"
+    }
+  },
+  "coder_notes": "Coded the edge-class numbers only (Core Ultra 9 285H, Core Ultra 7 258V, Arc B580 desktop); Gaudi 3 and Xeon 6 rows are server-class. If server rows were counted, I13 would be 1 (Gaudi table lists input and output lengths) and I1 would be 0. I9 rests on the stated 'Defender: Running' background state."
+}

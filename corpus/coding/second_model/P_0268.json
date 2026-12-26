@@ -1,0 +1,77 @@
+{
+ "doc_id": "P_0268",
+ "items": {
+  "I1": {
+   "code": "NA",
+   "quotes": [],
+   "note": "I1 NA rule: latency and memory reported for GPU execution (TensorRT); no CPU compute stage reported"
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I3": {
+   "code": 0,
+   "quotes": [],
+   "note": "Latency averaged over 1000 tokens; the n = 3 runs refer to task metrics"
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": "Standard deviations and intervals refer to task metrics"
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "Average per-token latency only"
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I8": {
+   "code": 1,
+   "quotes": [
+    "This platform features a 6-core Carmel ARM A57 CPU running at 1.4,GHz"
+   ],
+   "note": "Sec. 4.1; stated as a platform specification"
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I10": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I11": {
+   "code": 1,
+   "quotes": [
+    "are cast to 4-bit integers with per-row scaling",
+    "DAC+Q4-ITS (r = 8) 198 MB 3.9 GB 6�"
+   ],
+   "note": "Sec. 1 and Table 2"
+  },
+  "I12": {
+   "code": 1,
+   "quotes": [
+    "We then build a custom TensorRT 8.0 engine"
+   ],
+   "note": "Sec. 3.8"
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": "1000 tokens stated for latency; input length not stated"
+  }
+ }
+}

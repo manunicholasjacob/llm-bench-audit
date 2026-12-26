@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0107",
+  "stratum": "P",
+  "rank": 107,
+  "key": "W7125176182",
+  "title": "Bringing Llama-3 to the Edge: End-to-End Quantized Conversational AI on Raspberry Pi 5",
+  "year": 2025,
+  "venue_or_source": "IEEE International Conference on Computer Vision and Machine Intelligence (CVMI)",
+  "fulltext_url": "",
+  "fulltext_version": "",
+  "fulltext_sha256": "",
+  "eligible": false,
+  "exclusion_reason": "C5: no free full text found (searched venue DOI landing, Semantic Scholar openAccessPdf=closed, OpenAlex oa_status=closed, arXiv title and author queries, web search)",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "Venue version paywalled; no arXiv or author copy found on 24 Dec 2026."
+}

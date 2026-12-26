@@ -1,0 +1,70 @@
+{
+ "doc_id": "P_0324",
+ "items": {
+  "I1": {
+   "code": 0,
+   "quotes": [],
+   "note": "No thread or core count."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": "No order statement."
+  },
+  "I3": {
+   "code": 0,
+   "quotes": [],
+   "note": "1,000 inference runs mentioned for a scalability test, not tied to a reported number."
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": "No dispersion statistic."
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "Single latency values only."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": "No thermal statement."
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": "No battery or power mode."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": "No clock or governor setting."
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": "No control of other activity."
+  },
+  "I10": {
+   "code": 0,
+   "quotes": [],
+   "note": "No warm-up or cold/warm statement."
+  },
+  "I11": {
+   "code": 0,
+   "quotes": [],
+   "note": "INT8 and relative size reduction only; no model size in bytes or bits per weight."
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": "TensorFlow Lite and ONNX Runtime without versions."
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": "Output constrained to 200 tokens; input length not stated."
+  }
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "doc_id": "P_0313",
+ "items": {
+  "I1": {
+   "code": 1,
+   "quotes": [
+    "we\npin the inference process to the CPU cores specified by the affinity mask 0xe0"
+   ],
+   "note": "Section 3.5; thread mask sweep in Fig. 12."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I3": {
+   "code": 1,
+   "quotes": [
+    "at least three recorded trials, and we report the mean across\nrepeated runs"
+   ],
+   "note": "Section 3.5."
+  },
+  "I4": {
+   "code": 1,
+   "quotes": [
+    "put is reported as mean"
+   ],
+   "note": "Table 5: mean and standard deviation."
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I6": {
+   "code": 1,
+   "quotes": [
+    "devices are cooled to an initial battery temperature below 28"
+   ],
+   "note": "Section 3.5; Table 5 max temperature."
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": "Phones; no charging state, battery level or power mode stated."
+  },
+  "I8": {
+   "code": 1,
+   "quotes": [
+    "we use 21 valid CPU frequency-level combina-\ntions and 15 GPU frequency levels"
+   ],
+   "note": "Section 8.3."
+  },
+  "I9": {
+   "code": 1,
+   "quotes": [
+    "Devices run in airplane mode with"
+   ],
+   "note": "Section 3.5: background services disabled, only inference process active."
+  },
+  "I10": {
+   "code": 1,
+   "quotes": [
+    "Each configuration\nincludes one warm-up run followed by at least three recorded trials"
+   ],
+   "note": "Section 3.5."
+  },
+  "I11": {
+   "code": 0,
+   "quotes": [],
+   "note": "4-bit weight quantization (W4) stated; no specific per-framework format with model size in bytes. Uncertain whether W4 suffices."
+  },
+  "I12": {
+   "code": 1,
+   "quotes": [
+    "llama.cpp [22] Community Custom kernel (open source) eadc418"
+   ],
+   "note": "Table 2 commit hashes."
+  },
+  "I13": {
+   "code": 1,
+   "quotes": [
+    "throughput and energy\nfor 256-token prefill and decode workloads",
+    "throughput and energy\nfor 256-token prefill and decode workloads"
+   ],
+   "note": "Section 4."
+  }
+ }
+}

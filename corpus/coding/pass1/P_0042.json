@@ -1,0 +1,97 @@
+{
+  "doc_id": "P_0042",
+  "stratum": "P",
+  "rank": 42,
+  "key": "W7138971869",
+  "title": "CO2-Meter: A Comprehensive Carbon Footprint Estimator for LLMs on Edge Devices",
+  "year": 2026,
+  "venue_or_source": "Proceedings of the AAAI Conference on Artificial Intelligence",
+  "fulltext_url": "https://arxiv.org/pdf/2511.08575",
+  "fulltext_version": "arxiv v1",
+  "fulltext_sha256": "ac52fe1e1bb04f8ae52f03ae0007a9d64d210c731dd8bfd8b17e291d420f19df",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "mixed",
+  "accelerator": "mixed",
+  "runtimes": "not named (PyTorch used for GNN predictor training only)",
+  "doc_type": "method_eval",
+  "n_devices": 4,
+  "items": {
+    "I1": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA rule: all reported LLM inference energy numbers run on NPU (Rockchip) or GPU (Orin); no CPU compute stage for the LLM reported"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, +/-, error bar, confidence, interval, variance, IQR (only predictor MAPE reported)"
+    },
+    "I5": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA rule: no latency metric reported; LLM numbers are energy (roofline speedups are modelled)"
+    },
+    "I6": {
+      "code": 1,
+      "evidence": "Environmental Control: Measurements are conducted at 25 °Cwith a 10s cooldown between tests.",
+      "location": "Experimental Methodology, Energy Measurement"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, nvpmodel, MAXN, power saving, AC, performance mode (Jetson AGX Orin / Orin NX have selectable power modes; none stated)"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, locked"
+    },
+    "I9": {
+      "code": 1,
+      "evidence": "Energy is computed as the difference in power between active and idle states for each operation, with all other conditions held constant.",
+      "location": "Experimental Methodology, Operation-Specific Measurement"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA rule: no quantized model is stated as measured (models named without any quantization format)"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build (no inference runtime named for the LLM runs)"
+    },
+    "I13": {
+      "code": 1,
+      "evidence": "processes 1.5K-token questions via camera or microphone ... energy consumption scales with output length (128-640 tokens, Fig. 14)",
+      "location": "Use case 1 (operational energy of VR assistant)"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "NVIDIA AGX Orin CPU: 12 Cortex-A78 v8.2; GPU: 275-TOPS CUDA cores; DRAM: 204.8GB/s 32GB 256-bit LPDDR5",
+      "location": "Table 2"
+    },
+    "I15": {
+      "code": 1,
+      "evidence": "Source code: https://github.com/fuzhenxiao/CO2-Meter.",
+      "location": "Abstract"
+    }
+  },
+  "coder_notes": "Venue (AAAI OJS) copy is open access but served behind an automated bot-check page, so arXiv v1 was coded. I9 coded 1 on the idle-subtraction plus all-other-conditions-held-constant statement, a borderline match. Device class mixed: Rockchip rk3588/rk3568 NPU boards and Jetson AGX Orin/Orin NX. Spans in I6 and I13 are joined across pdftotext column line breaks; the saved text renders the degree sign and en dash as U+FFFD."
+}

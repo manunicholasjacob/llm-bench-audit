@@ -1,0 +1,73 @@
+{
+ "doc_id": "A_0054",
+ "items": {
+  "I1": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA rule I1: Jetson GPU inference; no CPU compute stage or core count reported."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": "Not stated."
+  },
+  "I3": {
+   "code": 0,
+   "quotes": [],
+   "note": "No repeat count."
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": "Not stated."
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "Inference time without percentiles; ranked completion time plot concerns fine-tuning rounds."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": "Not stated."
+  },
+  "I7": {
+   "code": 1,
+   "quotes": [
+    "For example, compared to the TX2 with mode 1 (i.e., the",
+    "highest performance mode) can shorten the training time"
+   ],
+   "note": "Section 5.1, Jetson modes randomly adjusted; stated for the prototype devices."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": "Says CPU/GPU frequency levels vary by mode; no values or governor given."
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": "Not stated."
+  },
+  "I10": {
+   "code": 0,
+   "quotes": [],
+   "note": "Not stated."
+  },
+  "I11": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA rule I11: no quantized model."
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": "PyTorch named without version."
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": "Inference batch sizes given; no prompt or output length."
+  }
+ }
+}

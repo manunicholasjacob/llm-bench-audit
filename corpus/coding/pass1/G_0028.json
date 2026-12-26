@@ -1,0 +1,97 @@
+{
+  "doc_id": "G_0028",
+  "stratum": "G",
+  "rank": 28,
+  "key": "https://github.com/ggml-org/llama.cpp/discussions/31699",
+  "title": "[RFC / Benchmarks] Fitting 284B DeepSeek-V4-Flash in 57.61 GiB RAM (256K ctx, 0 GPUs): SwiGLU-H2 Hessian Quantization, AVX-512BW _1x8 Register Tiling (+77.1% pp), & _MM_HINT_NTA L3 Isolation",
+  "year": 2026,
+  "venue_or_source": "llama.cpp discussions",
+  "fulltext_url": "https://github.com/ggml-org/llama.cpp/discussions/31699",
+  "fulltext_version": "web page",
+  "fulltext_sha256": "ab229a6bdfa05a8329451553597d2a740fe519426751fe1c39638a73d3871818",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "laptop_desktop",
+  "accelerator": "cpu",
+  "runtimes": "llama.cpp fork (synchopate/llama-modchip v2.3.0 baseline, v2.4.0 patched)",
+  "doc_type": "report",
+  "n_devices": 1,
+  "items": {
+    "I1": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: thread, core, -t, nthreads, num_threads, affinity, big cores (thread/core mentioned only as kernel design, e.g. token-to-core affinity; no count)"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+    },
+    "I5": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA rule: no inference latency metric reported (prefill tok/s, file size, VmRSS; kernel cycles/block only)"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA rule: CPU desktop/workstation, no battery or selectable power mode discussed"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, performance governor, locked, turbo"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet ('L3 Isolation' refers to cache hints, not background load)"
+    },
+    "I10": {
+      "code": 1,
+      "evidence": "**`pp = 403` (Slot-0 Warm)**",
+      "location": "Sec. 2 prefill table"
+    },
+    "I11": {
+      "code": 1,
+      "evidence": "custom **64-weight block `GGML_TYPE_Q2_0` (`3.75 bpw`, 30 bytes/64 weights)**",
+      "location": "Sec. 1"
+    },
+    "I12": {
+      "code": 1,
+      "evidence": "| Prompt Length (`pp`) | Baseline `v2.3.0` (`tok/s`) | Whole-Model 4-Level Cache-Tiled `v2.4.0` (`tok/s`) |",
+      "location": "Sec. 2 prefill table header"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, prefill, decode, output length, generated (prompt lengths pp = 298 to 580 and '256K ctx' stated; no output/generated length)"
+    },
+    "I14": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: device names, SoC, Snapdragon, Dimensity, Apple M, Cortex, Jetson, RTX (only 'dual-channel 64 GB DDR5 CPU workstations' and 'Zen 5' microarchitecture; no CPU model)"
+    },
+    "I15": {
+      "code": 1,
+      "evidence": "All code and clean git patches are available in [`patches/`](https://github.com/synchopate/llama-modchip/tree/main/patches).",
+      "location": "closing paragraph"
+    }
+  },
+  "coder_notes": "Eligibility uncertain on C3: the post says 'standard dual-channel 64 GB DDR5 CPU workstations (0 GPUs)'; coded eligible because dual-channel 64 GB DDR5 with Zen 5 is consumer desktop/laptop class (the linked repo README, current version, names a Ryzen 9 9955HX), but the word 'workstation' may warrant exclusion at adjudication. Coded on the opening post; the linked repo README (now v4.2.0, rewritten after the post) was not used for items. I12 is the fork's own version, no upstream llama.cpp commit."
+}

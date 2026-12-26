@@ -1,0 +1,11 @@
+doc_id,item,code,other_reading,why_ambiguous
+A_0074,I3,1,0,"Runs are on an NVIDIA DGX Spark (integrated GPU, 128 GB unified memory); inclusion criterion 3 names integrated GPUs and consumer desktops but does not say whether this machine qualifies."
+A_0074,I4,1,0,"As above."
+A_0074,I12,1,0,"As above."
+A_0083,I7,1,0,"The sentence names a lab bench supply as the current meter; the device ran from it by implication."
+P_0067,I4,1,0,"The dispersion belongs to the latency of a predictor that is one step of model inference, not to end-to-end inference."
+P_0067,I10,1,0,"The sentence says prefill overhead is mainly determined by the initial weight loading; rule R3 asks for a statement that loading is included or excluded."
+P_0212,I1,1,0,"The core count belongs to the memory-decrypt step of model start-up, not to the inference steps."
+A_0073,I3,0,1,"The table gives requests and prompts per row; the number of repeats per prompt is not stated but could be derived."
+G_0027,I1,NA,0,"Some language-model rows name no processing unit; the NA rule does not cover that case."
+P_0308,I1,NA,0,"The processing unit used on the Jetson Nano is not named; the NA rule does not cover that case."

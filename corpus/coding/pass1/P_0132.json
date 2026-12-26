@@ -1,0 +1,21 @@
+{
+ "doc_id": "P_0132",
+ "stratum": "P",
+ "rank": 132,
+ "key": "W7162799881",
+ "title": "Act Before It’s Too Late: Power-Efficient LLM Inference on Mobile Device",
+ "year": 2026,
+ "venue_or_source": "International Conference on Mobile Systems, Applications, and Services",
+ "fulltext_url": "https://doi.org/10.1145/3745756.3809208",
+ "fulltext_version": "",
+ "fulltext_sha256": "",
+ "eligible": false,
+ "exclusion_reason": "C5-blocked: open access but automated retrieval blocked by a bot check; no arXiv or author copy found",
+ "device_class": "",
+ "accelerator": "",
+ "runtimes": "",
+ "doc_type": "",
+ "n_devices": 0,
+ "items": {},
+ "coder_notes": "Record written by the coordinating coder from the pass-1 coder report."
+}

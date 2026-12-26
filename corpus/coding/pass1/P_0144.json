@@ -1,0 +1,21 @@
+{
+ "doc_id": "P_0144",
+ "stratum": "P",
+ "rank": 144,
+ "key": "W7168139713",
+ "title": "Device-Cloud Collaborative LLM Inference With Multi-Modal, Multi-Task, and Multi-Turn Conversations",
+ "year": 2026,
+ "venue_or_source": "IEEE Transactions on Networking",
+ "fulltext_url": "https://arxiv.org/pdf/2502.11007",
+ "fulltext_version": "arxiv (latest version at fetch)",
+ "fulltext_sha256": "b9d1a7eea85c286ee9880ca2dfd33e3e9ba9b9d9a70ffd4b22afca74d01de233",
+ "eligible": false,
+ "exclusion_reason": "EXCL: on-device latency is modelled from FLOPs and device peak TFLOPS (Sec. IV-E, Table IV); experiments run on an NVIDIA A100 GPU only",
+ "device_class": "",
+ "accelerator": "",
+ "runtimes": "",
+ "doc_type": "",
+ "n_devices": 0,
+ "items": {},
+ "coder_notes": "Venue (IEEE ToN) version closed; arXiv 2502.11007 coded. Jetson/Raspberry Pi/iPhone appear only as spec-sheet parameters in a latency model."
+}

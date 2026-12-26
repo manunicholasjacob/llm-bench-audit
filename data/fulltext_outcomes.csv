@@ -1,0 +1,135 @@
+doc_id,stratum,rank,eligible,exclusion_reason,fulltext_version
+A_0004,A,4,True,,arxiv v1
+A_0016,A,16,True,,arxiv v1
+A_0031,A,31,True,,arxiv v1
+A_0032,A,32,False,"C2: no measured performance number (on-device cost is reported only as reasoning token counts; no latency, throughput, energy or memory measurement, no hardware named)",arxiv v3
+A_0044,A,44,True,,arxiv v3
+A_0049,A,49,True,,arxiv v1
+A_0053,A,53,True,,arxiv v2
+A_0054,A,54,True,,arxiv v1
+A_0056,A,56,False,"C2/C3: no on-device performance number for a generative LM; on-device components are vision-only (blur, text detection, OCR) and the Video LLM runs server-side; wearable power is reported only relative to a streaming baseline",arxiv v1
+A_0057,A,57,True,,arxiv v2
+A_0058,A,58,False,EXCL: simulation only (throughput and energy come from a simulated device-edge system averaged over 1000 simulation rounds; only acceptance rates are profiled),arxiv v1
+A_0060,A,60,True,,arxiv v1
+A_0064,A,64,False,"C2: no performance number for a generative transformer LM on device; the on-device latency (109.9 ms) is for classical planners plus a Bradley-Terry reward model, and the LLM baselines (GPT-5, Claude Opus 4.5, Gemini 3 Pro) are cloud APIs evaluated for feasibility only",arxiv v1
+A_0073,A,73,True,,arxiv v1
+A_0074,A,74,True,,arxiv v2
+A_0083,A,83,True,,arxiv v4
+A_0089,A,89,True,,arxiv v2
+A_0090,A,90,True,,arxiv v2
+A_0093,A,93,True,,arxiv v1
+A_0094,A,94,False,"C3: only an NVIDIA RTX 5090 (32 GB) desktop GPU, above the 16 GB consumer-GPU limit",arxiv v1
+A_0095,A,95,False,"EXCL: vision-only; on-device latency is measured only for LLM-generated INT8 CNN classifiers (TFLite), the LLM itself runs on a workstation GPU",arxiv v1
+A_0097,A,97,True,,arxiv v1
+A_0099,A,99,True,,arxiv v1
+A_0101,A,101,True,,arxiv v1
+A_0106,A,106,False,"C3/EXCL: only datacenter GPUs; all timings measured on 2×A100 (80GB) server GPUs, no edge-device run",arxiv v1
+A_0107,A,107,True,,arxiv v3
+A_0108,A,108,True,,arxiv v1
+A_0109,A,109,True,,arxiv v1
+A_0110,A,110,True,,arxiv v1
+G_0001,G,1,False,"C2: only a conv_2d operator microbenchmark (llama.cpp vs PyTorch), no LM inference performance number; RTX 5090 (32 GB) also exceeds C3",web page (GitHub Discussion opening post via gh api graphql)
+G_0005,G,5,False,"C3: only hardware is an RTX 3090 (24 GB), a consumer GPU above 16 GB",web page (GitHub Discussion opening post via gh api graphql)
+G_0008,G,8,True,,web page (browser-rendered text; direct fetch 403)
+G_0009,G,9,True,,web page (opening post via gh api graphql + linked Benchmarks/README.md at 8b7702b)
+G_0011,G,11,True,,web page (GitHub Discussion opening post via gh api graphql)
+G_0013,G,13,True,,web page (blog via fetch_fulltext.py + linked repo README at 4658db7)
+G_0019,G,19,False,"C2: resource list (papers, frameworks, apps, models); no measured performance number, only qualitative speed remarks",web page (GitHub Discussion opening post via gh api graphql)
+G_0024,G,24,True,,"web page (page content JSON <url>.model.json, HTML stripped)"
+G_0027,G,27,True,,web page
+G_0028,G,28,True,,web page
+G_0029,G,29,True,,web page
+G_0030,G,30,True,,web page
+G_0033,G,33,False,"C2/scope: question thread, not a report (Q&A category; asks why FP16 prefill speed fluctuates on BPI-F3)",web page
+G_0037,G,37,True,,web page
+G_0038,G,38,False,C3: only an AMD Radeon RX 7900 XTX 24 GB GPU (exceeds the 16 GB consumer GPU cap); single workstation,web page
+G_0040,G,40,True,,web page
+P_0001,P,1,False,"C5: no free full text found (searched venue/DOI landing page, OpenAlex and Semantic Scholar OA fields, arXiv API by title, web search for author copy)",
+P_0006,P,6,False,"C5: no free full text found (searched venue/DOI landing page, OpenAlex and Semantic Scholar OA fields, arXiv API by title, web search for author copy)",
+P_0010,P,10,False,"C5: no free full text found (searched venue/DOI landing page, OpenAlex and Semantic Scholar OA fields, arXiv API by title, web search for author copy)",
+P_0011,P,11,False,C5-blocked: open access but automated retrieval blocked by a bot check; no arXiv or author copy found,
+P_0020,P,20,False,"C5: no free full text found (searched venue/DOI landing page, OpenAlex and Semantic Scholar OA fields, arXiv API by title, web search for author copy)",
+P_0029,P,29,False,"C3: LLM latency (about 0.92 s per decision) measured on unspecified hardware (""CUDA-capable GPU when available; otherwise CPU""); no device named, so edge-class hardware cannot be established",venue
+P_0041,P,41,True,,arxiv v2
+P_0042,P,42,True,,arxiv v1
+P_0043,P,43,False,C2: no measured inference performance number (only adapter parameter counts and storage in MB; no device run reported),venue
+P_0051,P,51,False,"C5: no free full text found (searched venue/DOI landing page, OpenAlex and Semantic Scholar OA fields, arXiv API by title, web search for author copy)",
+P_0055,P,55,False,"C2: only relative latency/energy gains (percent vs FCFS) from a combined event-driven simulation and prototype; the LLM is an unnamed ""compact transformer-based LLM"" with no size, and no device is identified",author copy
+P_0059,P,59,False,"C5: no free full text found (searched DOI landing page, Semantic Scholar and OpenAlex OA status: closed, arXiv API by title and abstract keywords, web search for author copy)",
+P_0060,P,60,True,,arxiv v2
+P_0062,P,62,False,"C5: no free full text found (searched DOI landing page, Semantic Scholar and OpenAlex OA status: closed, arXiv API by title and abstract keywords, web search for author copy)",
+P_0063,P,63,False,"C5: no free full text found (searched DOI landing page, Semantic Scholar and OpenAlex OA status: closed, arXiv API by title and abstract keywords, web search for author copy)",
+P_0065,P,65,True,,venue
+P_0067,P,67,True,,arxiv v2
+P_0072,P,72,False,"C5: no free full text found (searched DOI landing page, Semantic Scholar and OpenAlex OA status: closed, arXiv API by title and abstract keywords, web search for author copy)",
+P_0073,P,73,True,,venue
+P_0074,P,74,False,"C5: no free full text found (searched DOI landing page, Semantic Scholar and OpenAlex OA status: closed, arXiv API by title and abstract keywords, web search for author copy); project page rao-sanaullah.github.io/MindGuard links no paper PDF (placeholder); Bielefeld repository record returned 403",
+P_0077,P,77,False,"C5: no free full text found (searched venue DOI landing, Semantic Scholar openAccessPdf=closed, OpenAlex oa_status=closed, arXiv title and author queries, web search)",
+P_0078,P,78,False,"C5: no free full text found (searched venue DOI landing, Semantic Scholar openAccessPdf=closed, OpenAlex oa_status=closed, arXiv title and author queries, web search)",
+P_0085,P,85,False,"C5: no free full text found (searched venue DOI landing, Semantic Scholar openAccessPdf=closed, OpenAlex oa_status=closed, arXiv title and author queries, web search)",
+P_0091,P,91,False,"C5: no free full text found (searched venue DOI landing, Semantic Scholar openAccessPdf=closed, OpenAlex oa_status=closed, arXiv title and author queries, web search)",
+P_0094,P,94,False,"C5: no free full text found (searched venue DOI landing, Semantic Scholar openAccessPdf=closed, OpenAlex oa_status=closed, arXiv title and author queries, web search)",
+P_0102,P,102,True,,arxiv v1
+P_0105,P,105,False,"C5: no free full text found (searched venue DOI landing, Semantic Scholar openAccessPdf=closed, OpenAlex oa_status=closed, arXiv title and author queries, web search)",
+P_0107,P,107,False,"C5: no free full text found (searched venue DOI landing, Semantic Scholar openAccessPdf=closed, OpenAlex oa_status=closed, arXiv title and author queries, web search)",
+P_0117,P,117,True,,arxiv v1
+P_0123,P,123,False,"C5: no free full text found (searched venue DOI landing, Semantic Scholar openAccessPdf=closed, OpenAlex oa_status=closed, arXiv title and author queries, web search)",
+P_0131,P,131,False,"C2: measurements are on synthetic decoder stacks with attention and positional encodings omitted (Sec. 8, Sec. 10), not a generative transformer language model",venue
+P_0132,P,132,False,C5-blocked: open access but automated retrieval blocked by a bot check; no arXiv or author copy found,
+P_0137,P,137,False,C3/EXCL: only server hardware measured (Intel Xeon Silver 4210R CPU and NVIDIA H800 GPU),venue
+P_0139,P,139,False,C2: only an attention operator (FlashAttention kernel with Llama3.1-1B or BERT dimensions) is measured; no inference number for a generative language model,arxiv v1
+P_0143,P,143,True,,author copy
+P_0144,P,144,False,"EXCL: on-device latency is modelled from FLOPs and device peak TFLOPS (Sec. IV-E, Table IV); experiments run on an NVIDIA A100 GPU only",arxiv (latest version at fetch)
+P_0145,P,145,False,C5-blocked: open access but automated retrieval blocked by a bot check; no arXiv or author copy found,
+P_0147,P,147,True,,arxiv v3
+P_0150,P,150,False,"C5: no free full text found (searched IEEE venue/DOI landing, Semantic Scholar and OpenAlex/Unpaywall OA locations, arXiv title search, web search)",
+P_0154,P,154,True,,venue
+P_0157,P,157,True,,arxiv v1
+P_0162,P,162,False,"C5: no free full text found (searched venue/DOI landing page, OpenAlex and Semantic Scholar OA fields, arXiv API by title, web search for author copy)",
+P_0165,P,165,False,"C5: no free full text found (searched venue/DOI landing page, OpenAlex and Semantic Scholar OA fields, arXiv API by title, web search for author copy)",
+P_0166,P,166,False,"C5: no free full text found (searched venue/DOI landing page, OpenAlex and Semantic Scholar OA fields, arXiv API by title, web search for author copy)",
+P_0168,P,168,True,,venue
+P_0170,P,170,True,,venue
+P_0174,P,174,True,,venue
+P_0186,P,186,True,,venue
+P_0191,P,191,True,,arxiv v1
+P_0195,P,195,False,"C5: no free full text found (searched venue/DOI landing page, OpenAlex and Semantic Scholar OA fields, arXiv API by title, web search for author copy)",
+P_0196,P,196,False,"C5: no free full text found (searched venue/DOI landing page, OpenAlex and Semantic Scholar OA fields, arXiv API by title, web search for author copy)",
+P_0205,P,205,False,C5-blocked: open access but automated retrieval blocked by a bot check,
+P_0209,P,209,False,"C5: no free full text found (searched venue/DOI landing page, OpenAlex and Semantic Scholar OA fields, arXiv API by title, web search for author copy)",
+P_0210,P,210,False,C5-blocked: open access but automated retrieval blocked by a bot check,
+P_0211,P,211,False,"C5: no free full text found (searched venue/DOI landing page, OpenAlex and Semantic Scholar OA fields, arXiv API by title, web search for author copy)",
+P_0212,P,212,True,,arxiv v3
+P_0218,P,218,False,C5-blocked: open access but automated retrieval blocked by a bot check,
+P_0229,P,229,True,,arxiv v2
+P_0230,P,230,False,C5-blocked: open access but automated retrieval blocked by a bot check,
+P_0233,P,233,True,,arxiv v2
+P_0237,P,237,False,"C5: no free full text found (searched venue, arXiv, Semantic Scholar, OpenAlex)",
+P_0239,P,239,True,,arxiv v1
+P_0241,P,241,False,"C5: no free full text found (searched venue, arXiv, Semantic Scholar, OpenAlex)",
+P_0244,P,244,True,,arxiv v1
+P_0259,P,259,False,C5-blocked: open access but automated retrieval blocked by a bot check,
+P_0261,P,261,True,,arxiv v1
+P_0262,P,262,True,,arxiv v1
+P_0263,P,263,False,C5-blocked: open access but automated retrieval blocked by a bot check,
+P_0264,P,264,False,C3: LLM performance numbers measured only on an NVIDIA A100 server GPU; edge drafting devices are emulated by a workload simulator,arxiv v2
+P_0268,P,268,True,,author copy
+P_0273,P,273,False,C5-blocked: open access but automated retrieval blocked by a bot check,
+P_0280,P,280,False,"C5: no free full text found (searched venue, arXiv, Semantic Scholar, Unpaywall, web)",
+P_0284,P,284,False,"C5: no free full text found (searched venue, arXiv, Semantic Scholar, Unpaywall, web)",
+P_0286,P,286,False,"C5: no free full text found (searched DOI landing page, OpenAlex and Semantic Scholar OA fields, arXiv API by title and abstract terms, web search for author copy)",
+P_0295,P,295,False,C5-blocked: open access but automated retrieval blocked by a bot check,
+P_0303,P,303,False,"C5: no free full text found (searched DOI landing page, OpenAlex and Semantic Scholar OA fields, arXiv API by title and abstract terms, web search for author copy)",
+P_0307,P,307,True,,venue
+P_0308,P,308,True,,arxiv v4
+P_0313,P,313,True,,arxiv v2
+P_0322,P,322,False,C3: the 'on-device' Llama 3-8B runs only on a local A100 GPU (plus cloud GPT-4o API); no edge-class hardware,arxiv v1
+P_0324,P,324,True,,venue
+P_0325,P,325,False,"C5: no free full text found (searched IEEE Xplore DOI landing, Semantic Scholar: CLOSED, OpenAlex: closed, arXiv title search, web search)",
+P_0336,P,336,False,"C5: no free full text found (searched IEEE Xplore DOI landing, Semantic Scholar: CLOSED, OpenAlex: closed, arXiv title search, web search)",
+P_0341,P,341,False,"C3: all edge-side computation runs on a single NVIDIA RTX 3090 (24 GB), above the 16 GB consumer GPU limit; cloud side is GPT-4.1 API",venue
+P_0344,P,344,True,,arxiv (latest at retrieval)
+P_0346,P,346,False,"C5: no free full text found (searched IEEE Xplore DOI landing, Semantic Scholar: CLOSED, OpenAlex: closed, arXiv title and author search, web search)",
+P_0350,P,350,True,,arxiv (latest at retrieval)
+P_0353,P,353,False,"C2: the measured system is a TF-IDF extractive QA pipeline (no generative LM); SLM latency, memory and energy are estimated from llama.cpp documentation, not measured",venue
+P_0356,P,356,True,,venue

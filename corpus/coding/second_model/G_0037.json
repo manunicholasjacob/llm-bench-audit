@@ -1,0 +1,74 @@
+{
+ "doc_id": "G_0037",
+ "items": {
+  "I1": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA rule: all eligible numbers run on GPU or NPU with no CPU compute stage reported."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I3": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "Demo 2 reports first-token latency; no percentile or distribution."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": "Package power limits listed; no thermal statement."
+  },
+  "I7": {
+   "code": 1,
+   "quotes": [
+    "Power Plan: Balanced, Power Mode (Win 11 Feature): Best Performance"
+   ],
+   "note": "Product and Performance Information."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": "Only rated memory speeds (MHz) in hardware lists; no clock or governor setting."
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": "Defender listed as running."
+  },
+  "I10": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I11": {
+   "code": 0,
+   "quotes": [],
+   "note": "Figures 1 and 2 give int4-mix / int4-gptq; no model size or bits per weight."
+  },
+  "I12": {
+   "code": 1,
+   "quotes": [
+    "Key Software Version: OpenVINO 2025.2.0-dev20250427"
+   ],
+   "note": "Configuration section."
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": "Edge figures give input size 1024 only; output lengths appear only in the Gaudi table."
+  }
+ }
+}

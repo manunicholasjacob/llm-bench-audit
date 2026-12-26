@@ -1,0 +1,97 @@
+{
+  "doc_id": "A_0054",
+  "stratum": "A",
+  "rank": 54,
+  "key": "arXiv:2501.02438",
+  "title": "Efficient Deployment of Large Language Models on Resource-constrained Devices",
+  "year": 2025,
+  "venue_or_source": "arXiv",
+  "fulltext_url": "https://arxiv.org/pdf/2501.02438",
+  "fulltext_version": "arxiv v1",
+  "fulltext_sha256": "d67b00908c62b6a66b990759d5f7c9f287cb0e024a85e19cf6086311e83ff343",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "embedded_gpu",
+  "accelerator": "gpu",
+  "runtimes": "PyTorch (FedPETuning, Docker Swarm, MPI)",
+  "doc_type": "method_eval",
+  "n_devices": 3,
+  "items": {
+    "I1": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA rule I1: inference runs in PyTorch on Jetson GPUs; no CPU compute stage reported for the inference numbers"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence (random mode changes and device shuffling concern the training simulation, not measurement order)"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": 1,
+      "evidence": "TX2 supports four configurable modes, while NX and AGX offer eight modes. Devices working in different modes exhibit diverse capabilities.",
+      "location": "Sec. 5.1 Simulation of System Heterogeneity"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, locked (modes said to change CPU/GPU frequency levels; no settings given)"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, other processes"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA rule I11: no quantized model is measured (structured pruning only)"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build (PyTorch, FedPETuning, Docker Swarm named without versions)"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, prefill, decode, output length, generated (only inference batch size stated)"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "including 30 Jetson TX2 kits, 40 Jetson NX kits, and 10 Jetson AGX kits",
+      "location": "Sec. 5.1; GPUs in Table 2"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement"
+    }
+  },
+  "coder_notes": "Federated fine-tuning paper; inference time and peak memory of pruned LLaMA-7B are reported (Table 1 absolute, Table 4 relative) and said to be per device, but the device behind Table 1 (17.6 GB memory) is not named and TX2/NX have 8 GB, so the edge location of the inference measurements is uncertain. I7 coded 1 on the stated Jetson power-mode scheme, which governs the training-time numbers; the mode used for inference numbers is not given."
+}

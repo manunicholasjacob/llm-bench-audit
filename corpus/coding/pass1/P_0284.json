@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0284",
+  "stratum": "P",
+  "rank": 284,
+  "key": "W7169520487",
+  "title": "Efficient 4-bit Quantized Inference for LLMs on RISC-V via RVV-Based GGUF Weight Layout Reconfiguration",
+  "year": 2026,
+  "venue_or_source": "Lecture notes in computer science",
+  "fulltext_url": "",
+  "fulltext_version": "",
+  "fulltext_sha256": "",
+  "eligible": false,
+  "exclusion_reason": "C5: no free full text found (searched venue, arXiv, Semantic Scholar, Unpaywall, web)",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "Springer LNCS (ICIC 2026) chapter is closed access per Semantic Scholar, OpenAlex and Unpaywall; arXiv title searches and a web search found only a researchr.org metadata listing."
+}

@@ -1,0 +1,97 @@
+{
+  "doc_id": "A_0044",
+  "stratum": "A",
+  "rank": 44,
+  "key": "W4417009330",
+  "title": "Menta: A Small Language Model for On-Device Mental Health Prediction",
+  "year": 2025,
+  "venue_or_source": "arXiv",
+  "fulltext_url": "https://arxiv.org/abs/2512.02716",
+  "fulltext_version": "arxiv v3",
+  "fulltext_sha256": "404f3aedfe48672b757e04391270268b17b44eaf6d51d2e16e2c7ed256631df8",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "phone_tablet",
+  "accelerator": "mixed",
+  "runtimes": "llama.cpp (GGUF, Metal, iOS app)",
+  "doc_type": "method_eval",
+  "n_devices": 1,
+  "items": {
+    "I1": {
+      "code": 1,
+      "evidence": "Thread-level parallelism (up to 8 threads) is managed through llama.cpp's built-in thread scheduling API",
+      "location": "Sec. 3.3 On-Device Deployment"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, nvpmodel, MAXN, power saving, AC, performance mode"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, performance governor, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": 1,
+      "evidence": "4-bit quantization (Q4 K M) for efficient CPU and GPU execution",
+      "location": "Sec. 3.3 (sizes in same section: \"our fine-tuned Menta (2.33 GB), Phi-4 Mini (2.40 GB), and Qwen-3 (2.30GB)\")"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build, b followed by digits"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, prefill, decode, output length, generated"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "on an iPhone 15 Pro Max (A17 Pro chip, 8GB RAM) with open-sourced code",
+      "location": "Sec. 3.3 On-Device Deployment"
+    },
+    "I15": {
+      "code": 1,
+      "evidence": "on an iPhone 15 Pro Max (A17 Pro chip, 8GB RAM) with open-sourced code2",
+      "location": "Sec. 3.3, footnote 2 (https://anonymous.4open.science/r/Menta-6CAF)"
+    }
+  },
+  "coder_notes": "I1 coded 1 on a cap ('up to 8 threads') rather than a fixed count; inference uses Metal with CPU fallback. 'Five separate runs per setting' (Sec. 4.2) and +/- values apply to accuracy, not to deployment performance, so I3/I4 are 0. Input lengths appear only as dataset average post lengths; no output length, so I13 is 0. Model weights memory-mapped with lazy loading, but cold/warm state of the measured runs is not stated (I10 0). Coded from saved corpus/fulltext/A_0044.txt."
+}

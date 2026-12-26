@@ -1,0 +1,70 @@
+{
+ "doc_id": "P_0229",
+ "items": {
+  "I1": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA rule: Jetson inference on the on-board GPU; no CPU compute stage reported, no smartphone numbers."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I3": {
+   "code": 0,
+   "quotes": [],
+   "note": "100 queries stated; no repeat count for performance numbers."
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": "Error bars appear only on cloud network latency (Fig. 1), not on edge inference."
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "TTFT reported; no percentile or distribution for edge devices."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": "Jetson power mode not stated."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I10": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I11": {
+   "code": 0,
+   "quotes": [],
+   "note": "Quantization of the measured models not stated (mentioned only as a general technique). Uncertain 0 vs NA."
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": "No inference runtime named."
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": "48 input tokens given; the 249-token output is for cloud GPT-4; edge output length not stated."
+  }
+ }
+}

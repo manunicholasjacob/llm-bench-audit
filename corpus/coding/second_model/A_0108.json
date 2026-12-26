@@ -1,0 +1,72 @@
+{
+ "doc_id": "A_0108",
+ "items": {
+  "I1": {
+   "code": "NA",
+   "quotes": [],
+   "note": "I1 NA rule: reported platforms are Nvidia GPUs and Jetson; no CPU compute stage reported for generation"
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I3": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "Fig. 10 latency comparison; no percentile or distribution plot described"
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I10": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I11": {
+   "code": 0,
+   "quotes": [],
+   "note": "Q4, Q8, F16 formats named; no model size in bytes or bits per weight stated for them in the text"
+  },
+  "I12": {
+   "code": 1,
+   "quotes": [
+    "-transformers 4.33.2"
+   ],
+   "note": "Fig. 8 text; also PyTorch 2.0.1 and bitsandbytes 0.41.1"
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  }
+ }
+}

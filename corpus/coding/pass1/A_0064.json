@@ -1,0 +1,21 @@
+{
+  "doc_id": "A_0064",
+  "stratum": "A",
+  "rank": 64,
+  "key": "W7169779841",
+  "title": "From Feasibility to Desirability: Plan, Learn, Adapt (PLA) Framework for Personalized On-Device Itinerary Generation",
+  "year": 2026,
+  "venue_or_source": "arXiv",
+  "fulltext_url": "https://arxiv.org/pdf/2607.15552",
+  "fulltext_version": "arxiv v1",
+  "fulltext_sha256": "9f628a0e1f53939965470be667b130160b04ab8264b6ec5966dd6734bb18f345",
+  "eligible": false,
+  "exclusion_reason": "C2: no performance number for a generative transformer LM on device; the on-device latency (109.9 ms) is for classical planners plus a Bradley-Terry reward model, and the LLM baselines (GPT-5, Claude Opus 4.5, Gemini 3 Pro) are cloud APIs evaluated for feasibility only",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "On-device system is an iOS app with heuristic/DP/search planners; no language model runs on device."
+}

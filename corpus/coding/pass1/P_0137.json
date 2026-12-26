@@ -1,0 +1,21 @@
+{
+ "doc_id": "P_0137",
+ "stratum": "P",
+ "rank": 137,
+ "key": "W4411309330",
+ "title": "HAPE: Hardware-Aware LLM Pruning For Efficient On-Device Inference Optimization",
+ "year": 2025,
+ "venue_or_source": "ACM Transactions on Design Automation of Electronic Systems",
+ "fulltext_url": "https://dl.acm.org/doi/10.1145/3744244",
+ "fulltext_version": "venue",
+ "fulltext_sha256": "1fd54144b7b79d8a3ea54b6d197cb60eb7fc3442ee369e91cba302670ae0a2a6",
+ "eligible": false,
+ "exclusion_reason": "C3/EXCL: only server hardware measured (Intel Xeon Silver 4210R CPU and NVIDIA H800 GPU)",
+ "device_class": "",
+ "accelerator": "",
+ "runtimes": "",
+ "doc_type": "",
+ "n_devices": 0,
+ "items": {},
+ "coder_notes": "Open-access ACM full-text HTML read in Chrome (automated fetch got a bot check that cleared without interaction); page text saved to corpus/fulltext. Saved text may be cut at 65,536 characters, past the reference list."
+}

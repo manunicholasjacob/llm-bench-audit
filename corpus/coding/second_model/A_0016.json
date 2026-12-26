@@ -1,0 +1,82 @@
+{
+ "doc_id": "A_0016",
+ "items": {
+  "I1": {
+   "code": 1,
+   "quotes": [
+    "thread count set to be half",
+    "of the host's logical CPUs (os.cpu_count() // 2) unless otherwise specified."
+   ],
+   "note": "Sec 3.6 Reproducibility; host has 4 logical CPUs (Table 1)."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": "No run order statement for Table 4 comparisons."
+  },
+  "I3": {
+   "code": 1,
+   "quotes": [
+    "prompt set, and repeat count (n = 15 runs per method)."
+   ],
+   "note": "Sec 4.9; also three runs per backend in Sec 4."
+  },
+  "I4": {
+   "code": 1,
+   "quotes": [
+    "Error bars denote 95% confidence"
+   ],
+   "note": "Fig. 8 caption; Table 3 standard deviations are simulation."
+  },
+  "I5": {
+   "code": 1,
+   "quotes": [
+    "P95 ITLs peak at 2,242, 2,089, and 1,806 ms, while P99 ITLs reach 3,366, 2,634, and 2,388 ms."
+   ],
+   "note": "Sec 4, Fig. 6."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": "Thermal throttling and headroom mentioned only in general discussion."
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": "Laptop; no power plan or charging state."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": "Table 1 gives nominal CPU 2.60 GHz and RAM 2133 MHz as hardware specification; no setting or governor stated."
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": "Unpinned threads and possible background processes mentioned; no control or monitoring of other activity."
+  },
+  "I10": {
+   "code": 1,
+   "quotes": [
+    "preceded by a",
+    "warmup pass to flush cold-start latency artifacts."
+   ],
+   "note": "Sec 3.1."
+  },
+  "I11": {
+   "code": 0,
+   "quotes": [],
+   "note": "Q4_K_XL and Q4_0 formats stated; no model size in bytes or bits per weight."
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": "llama-cpp-python named; Sec 3.6 says the exact build was not captured. Python version is not the framework."
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": "128-token budget given; input prompt length not stated."
+  }
+ }
+}

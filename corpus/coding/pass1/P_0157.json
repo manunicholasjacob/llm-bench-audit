@@ -1,0 +1,97 @@
+{
+  "doc_id": "P_0157",
+  "stratum": "P",
+  "rank": 157,
+  "key": "W7206176683",
+  "title": "mzCache: On-Device LLM Memory Management under Multitasking",
+  "year": 2026,
+  "venue_or_source": "ACM Annual International Conference on Mobile Computing and Networking (MobiCom)",
+  "fulltext_url": "https://arxiv.org/pdf/2609.01338",
+  "fulltext_version": "arxiv v1",
+  "fulltext_sha256": "a6237ddfbe25e88e1c088fde009d6a2a81b58f24f586bae13ebb7571b6956797",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "phone_tablet",
+  "accelerator": "mixed",
+  "runtimes": "llama.cpp (modified, OpenCL GPU kernels, ARM NEON CPU kernels)",
+  "doc_type": "method_eval",
+  "n_devices": 2,
+  "items": {
+    "I1": {
+      "code": 1,
+      "evidence": "On OnePlus 12 [40], we distribute workloads across the six higher-performance cores, excluding the two little cores.",
+      "location": "Sec. 6.1 Devices"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence (random-out is an eviction policy; interleave refers to app usage in Sec. 6.6, not run order)"
+    },
+    "I3": {
+      "code": 1,
+      "evidence": "random-out, averaged over 10 runs.",
+      "location": "Sec. 6.3 Impact of eviction ordering"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR (variance mentioned only qualitatively, Sec. 6.2)"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot (TTFT reported as single values)"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl (thermal throttling discussed only as a limitation in Sec. 7, not as a measurement condition)"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, power saving, performance mode (battery current/voltage read from sysfs for power; charging state not stated; measurements via ADB)"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, locked (CPU frequency mentioned only as future work, Sec. 7)"
+    },
+    "I9": {
+      "code": 1,
+      "evidence": "For OS Paging, we evict data by running a memory-intensive dummy process to induce OS-level reclamation.",
+      "location": "Sec. 6.2"
+    },
+    "I10": {
+      "code": 1,
+      "evidence": "Remaining in memory denotes the percentage of weights and KV cache that stays resident in memory after eviction.",
+      "location": "Sec. 6.2"
+    },
+    "I11": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA: no quantized model weights measured (weights 1.2 GB for Qwen3-0.6B; 8-bit quantization applies to the KV cache only)"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build (llama.cpp named without version or commit)"
+    },
+    "I13": {
+      "code": 1,
+      "evidence": "We fix the input sequence length to 8 tokens to model a short follow-up query against the accumulated context.",
+      "location": "Sec. 6.1 Number of tokens (context lengths of 8k, 16k, and 32k tokens stated in the same paragraph)"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "Galaxy S25+ Adreno 830 UFS 4.0",
+      "location": "Table 3"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement (GitHub links only for third-party tools)"
+    }
+  },
+  "coder_notes": "Venue version (ACM MobiCom, CC BY) returned HTTP 403 to automated retrieval, so arXiv v1 was coded. I9 is borderline: it rests on the stated dummy process used to create memory pressure (plus real app interleaving in Sec. 6.6). Several evidence spans run across PDF column breaks and line-end hyphens in the extracted text; they are verbatim in reading order. I13 coded 1 because all reported numbers are TTFT, defined in Sec. 2.1 as prefill latency, so no decode length applies; I14 Table 3 also lists CPU cores (Oryon, Cortex-X4) for both phones."
+}

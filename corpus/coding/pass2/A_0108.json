@@ -1,0 +1,97 @@
+{
+  "doc_id": "A_0108",
+  "stratum": "A",
+  "rank": 108,
+  "key": "W4392489977",
+  "title": "MedAide: Leveraging Large Language Models for On-Premise Medical Assistance on Edge Devices",
+  "year": 2024,
+  "venue_or_source": "arXiv",
+  "fulltext_url": "https://arxiv.org/abs/2403.00830v1",
+  "fulltext_version": "arxiv v1",
+  "fulltext_sha256": "2795a430fe9dcc2269e11333b2cc5f2e80913d66a6306aebf89010c942b743fd",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "mixed",
+  "accelerator": "gpu",
+  "runtimes": "PyTorch 2.0.1, transformers 4.33.2, bitsandbytes 0.41.1 (CUDA 11.8)",
+  "doc_type": "method_eval",
+  "n_devices": 6,
+  "items": {
+    "I1": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA rule I1: all reported performance numbers run on NVIDIA GPUs (desktop, laptop, Jetson); no CPU compute stage reported"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot (latency reported in Fig. 10)"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, nvpmodel, MAXN, power saving, AC, performance mode (Jetson AGX Xavier and laptop measured)"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, quiet"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Q4, Q8, INT4, INT8, GGUF, quant, bits per weight, bpw, GB, MB, model size"
+    },
+    "I12": {
+      "code": 1,
+      "evidence": "-PyTorch 2.0.1",
+      "location": "Fig. 8 (Libraries)"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, prefill, decode, output length, generated"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "ranging from high-end models like RTX 6000 Ada to embedded solutions like Jetson AGX Xavier",
+      "location": "Sec. 4"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement"
+    }
+  },
+  "coder_notes": "Coded from text alone; figure contents (Fig. 9 memory, Fig. 10 latency) are not in the extracted text, so values inside figures could not be checked. I11: formats given only as Q4/Q8/F16 with bit widths, no byte sizes in text, coded 0. I14 relies on Jetson AGX Xavier (named module); Fig. 8 also lists a Lambda Tensorbook laptop with RTX 3080-Ti-m."
+}

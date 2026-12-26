@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0336",
+  "stratum": "P",
+  "rank": 336,
+  "key": "W4404955183",
+  "title": "Estimating the Carbon Footprint of Small Language Models Powering Edge Device Applications",
+  "year": 2024,
+  "venue_or_source": "Conference on AI, Science, Engineering, and Technology (AIxSET)",
+  "fulltext_url": "",
+  "fulltext_version": "",
+  "fulltext_sha256": "",
+  "eligible": false,
+  "exclusion_reason": "C5: no free full text found (searched IEEE Xplore DOI landing, Semantic Scholar: CLOSED, OpenAlex: closed, arXiv title search, web search)",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "IEEE conference paper with no open-access or author copy located."
+}

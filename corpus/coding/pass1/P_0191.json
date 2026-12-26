@@ -1,0 +1,97 @@
+{
+  "doc_id": "P_0191",
+  "stratum": "P",
+  "rank": 191,
+  "key": "W7140285488",
+  "title": "MoE 2: Optimizing Collaborative Inference for Edge Large Language Models",
+  "year": 2026,
+  "venue_or_source": "IEEE Transactions on Networking",
+  "fulltext_url": "https://arxiv.org/pdf/2501.09410",
+  "fulltext_version": "arxiv v1",
+  "fulltext_sha256": "f873fd8ba2cce8346784b025e59d989a5300c1a19cd60867eb144abc92c1010b",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "mixed",
+  "accelerator": "gpu",
+  "runtimes": "not stated",
+  "doc_type": "method_eval",
+  "n_devices": 2,
+  "items": {
+    "I1": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: thread, core, -t, nthreads, num_threads, affinity, big cores (execution unit and runtime not stated, so GPU-only NA rule not applied)"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence ('Random' refers only to a baseline selection method)"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot (edge delay shown vs prompt length in Fig. 5 only)"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, nvpmodel, MAXN, power saving, AC, performance mode (Jetson AGX Orin power mode not stated)"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, quiet"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Q4, INT4, INT8, GGUF, quant, bits per weight, bpw, GB, MB, model size (only '4-bit quantization' stated; no exact scheme and no model size in bytes; 1.7GB refers to the gating network)"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build; no inference framework named"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, prefill, decode, output length, generated (prompt length varied in Fig. 5; output length not stated)"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "the remaining edge servers (3, 4, 5, 6, 7) are deployed on NVIDIA Jetson AGX Orin 64GB devices",
+      "location": "Sec. VI-A"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement"
+    }
+  },
+  "coder_notes": "Venue version closed; coded arXiv v1 (Jan 2025, 'Submitted to IEEE/ACM Transactions on Networking'), which may differ from the published version. Measured edge delay and energy vs prompt length on Jetson AGX Orin 64GB and RTX 4090 (Fig. 5) qualify via the Jetson; how energy was measured is not described."
+}

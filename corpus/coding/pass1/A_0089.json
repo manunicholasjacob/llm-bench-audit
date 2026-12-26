@@ -1,0 +1,97 @@
+{
+  "doc_id": "A_0089",
+  "stratum": "A",
+  "rank": 89,
+  "key": "arXiv:2603.01661",
+  "title": "HeRo: Adaptive Orchestration of Agentic RAG on Heterogeneous Mobile SoC",
+  "year": 2026,
+  "venue_or_source": "arXiv",
+  "fulltext_url": "https://arxiv.org/pdf/2603.01661",
+  "fulltext_version": "arxiv v2",
+  "fulltext_sha256": "82949fdf12c097f581e016dce517112783228bf0ad3d8e8d7bea756563e82743",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "phone_tablet",
+  "accelerator": "mixed",
+  "runtimes": "llama.cpp (CPU, OpenCL); PowerServe (QNN NPU); Faiss",
+  "doc_type": "method_eval",
+  "n_devices": 2,
+  "items": {
+    "I1": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: thread, core, -t, nthreads, num_threads, affinity, big cores (only '8-core' SoC spec in Table 2)"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot (average end-to-end latency only)"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, power saving, AC, performance mode"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, locked (only 'up to 3.4 GHz' / 'up to 4.5 GHz' hardware specs)"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet ('background contention levels' only in regression-model training data)"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: INT8, Q8, Q4, GGUF, quant, bits per weight, bpw, GB, MB, model size (INT8 stated; model size in bytes not stated)"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, prefill, decode, output length, generated (input query/context lengths stated; output length not stated)"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "Redmi K80 (Snapdragon 8 Gen 3 SoC) CPU GPU NPU Memory Kryo, 8-core, up to 3.4 GHz Adreno 750",
+      "location": "Table 2"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement (only third-party llama.cpp/PowerServe repos cited)"
+    }
+  },
+  "coder_notes": "has venue version: DAC 2026 (arXiv comment 'Will appear in DAC 2026'; PDF carries DOI 10.1145/3770743.3804310). Performance metric is end-to-end RAG workflow latency including LLM stages (Qwen3, Llama-3.1-8B)."
+}

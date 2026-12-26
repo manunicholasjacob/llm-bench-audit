@@ -1,0 +1,2278 @@
+[
+ {
+  "doc_id": "A_0016",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "\"version\" of the monitor or implementation, not a runtime version"
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "\"version\" of the monitor or implementation, not a runtime version"
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "\"version\" of the monitor or implementation, not a runtime version"
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "Python interpreter version; inference framework llama-cpp-python has no version"
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "\"commit\" means accepting tokens into output, not a code commit"
+   },
+   {
+    "n": 6,
+    "decision": "SENSE",
+    "reason": "\"commit\" means accepting tokens into output, not a code commit"
+   },
+   {
+    "n": 7,
+    "decision": "SENSE",
+    "reason": "\"commit\" means accepting tokens into output, not a code commit"
+   },
+   {
+    "n": 8,
+    "decision": "SENSE",
+    "reason": "\"commit\" means accepting tokens into output, not a code commit"
+   },
+   {
+    "n": 9,
+    "decision": "SENSE",
+    "reason": "\"commit\" means accepting tokens into output, not a code commit"
+   },
+   {
+    "n": 10,
+    "decision": "SENSE",
+    "reason": "\"commit\" means accepting tokens into output, not a code commit"
+   },
+   {
+    "n": 11,
+    "decision": "SENSE",
+    "reason": "\"commit\" means accepting tokens into output, not a code commit"
+   },
+   {
+    "n": 12,
+    "decision": "SENSE",
+    "reason": "\"commit\" means accepting tokens into output, not a code commit"
+   },
+   {
+    "n": 13,
+    "decision": "SENSE",
+    "reason": "\"commit\" means accepting tokens into output, not a code commit"
+   },
+   {
+    "n": 14,
+    "decision": "SENSE",
+    "reason": "\"commit\" means accepting tokens into output, not a code commit"
+   },
+   {
+    "n": 15,
+    "decision": "SENSE",
+    "reason": "\"commit\" means accepting tokens into output, not a code commit"
+   },
+   {
+    "n": 16,
+    "decision": "SENSE",
+    "reason": "\"commit\" means accepting tokens into output, not a code commit"
+   },
+   {
+    "n": 17,
+    "decision": "SENSE",
+    "reason": "\"commit\" means accepting tokens into output, not a code commit"
+   },
+   {
+    "n": 18,
+    "decision": "SENSE",
+    "reason": "\"commit\" means accepting tokens into output, not a code commit"
+   },
+   {
+    "n": 19,
+    "decision": "SENSE",
+    "reason": "\"commit\" means accepting tokens into output, not a code commit"
+   },
+   {
+    "n": 20,
+    "decision": "SENSE",
+    "reason": "\"commit\" means accepting tokens into output, not a code commit"
+   },
+   {
+    "n": 21,
+    "decision": "SENSE",
+    "reason": "\"commit\" means accepting tokens into output, not a code commit"
+   },
+   {
+    "n": 22,
+    "decision": "OTHER-WORK",
+    "reason": "other methods' networks were not released; no runtime version"
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0031",
+  "item": "I6",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "REF",
+    "reason": "author name \"Fan Zhang\" inside a citation"
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0044",
+  "item": "I6",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "REF",
+    "reason": "author name \"Fan\" in the reference list"
+   },
+   {
+    "n": 2,
+    "decision": "REF",
+    "reason": "author name \"Fan\" in the reference list"
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0049",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "section heading \"Background\""
+   },
+   {
+    "n": 2,
+    "decision": "DESIGN",
+    "reason": "layers pinned in DRAM is the system's memory mechanism, not activity control"
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0054",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "section numbers or table digits, not a version string"
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "section numbers or table digits, not a version string"
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "section numbers or table digits, not a version string"
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "section numbers or table digits, not a version string"
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "section numbers or table digits, not a version string"
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0057",
+  "item": "I11",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "VAGUE",
+    "reason": "general statement that Q4_K_M is a de facto standard; no model size"
+   },
+   {
+    "n": 2,
+    "decision": "PARTIAL",
+    "reason": "Q4_K_M or 4-bit stated but no model size in bytes or bpw anywhere"
+   },
+   {
+    "n": 3,
+    "decision": "OTHER-WORK",
+    "reason": "cited background on INT4/INT8 quantization benefits"
+   },
+   {
+    "n": 4,
+    "decision": "OTHER-WORK",
+    "reason": "cited background on INT4/INT8 quantization benefits"
+   },
+   {
+    "n": 5,
+    "decision": "OTHER-WORK",
+    "reason": "cited background on INT4/INT8 quantization benefits"
+   },
+   {
+    "n": 6,
+    "decision": "SPEC",
+    "reason": "accelerator INT8/INT4 TOPS rating in hardware table"
+   },
+   {
+    "n": 7,
+    "decision": "SPEC",
+    "reason": "accelerator INT8/INT4 TOPS rating in hardware table"
+   },
+   {
+    "n": 8,
+    "decision": "SPEC",
+    "reason": "accelerator INT8/INT4 TOPS rating in hardware table"
+   },
+   {
+    "n": 9,
+    "decision": "PARTIAL",
+    "reason": "Q4_K_M or 4-bit stated but no model size in bytes or bpw anywhere"
+   },
+   {
+    "n": 10,
+    "decision": "OTHER-WORK",
+    "reason": "describes the LEAF study"
+   },
+   {
+    "n": 11,
+    "decision": "REF",
+    "reason": "reference list entry"
+   },
+   {
+    "n": 12,
+    "decision": "REF",
+    "reason": "reference list entry"
+   },
+   {
+    "n": 13,
+    "decision": "REF",
+    "reason": "reference list entry"
+   },
+   {
+    "n": 14,
+    "decision": "SPEC",
+    "reason": "device RAM, accelerator memory or bandwidth in hardware table, not model size"
+   },
+   {
+    "n": 15,
+    "decision": "SPEC",
+    "reason": "device RAM, accelerator memory or bandwidth in hardware table, not model size"
+   },
+   {
+    "n": 16,
+    "decision": "SPEC",
+    "reason": "device RAM, accelerator memory or bandwidth in hardware table, not model size"
+   },
+   {
+    "n": 17,
+    "decision": "SPEC",
+    "reason": "device RAM, accelerator memory or bandwidth in hardware table, not model size"
+   },
+   {
+    "n": 18,
+    "decision": "SPEC",
+    "reason": "device RAM, accelerator memory or bandwidth in hardware table, not model size"
+   },
+   {
+    "n": 19,
+    "decision": "SPEC",
+    "reason": "device RAM, accelerator memory or bandwidth in hardware table, not model size"
+   },
+   {
+    "n": 20,
+    "decision": "SPEC",
+    "reason": "device RAM, accelerator memory or bandwidth in hardware table, not model size"
+   },
+   {
+    "n": 21,
+    "decision": "SPEC",
+    "reason": "device RAM, accelerator memory or bandwidth in hardware table, not model size"
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0060",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "section heading \"Background\""
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0073",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "section heading \"Background and Motivation\""
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "\"isolated regression problem\" framing, unrelated to background load"
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "\"isolate the contribution\" of predictor components"
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "\"isolated regression problem\" framing, unrelated to background load"
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0083",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "\"conversions\" matched; no runtime version"
+   },
+   {
+    "n": 2,
+    "decision": "REF",
+    "reason": "kernel.org documentation URL in a citation"
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "section numbers, not a version"
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "section numbers, not a version"
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "section numbers, not a version"
+   },
+   {
+    "n": 6,
+    "decision": "SENSE",
+    "reason": "section numbers, not a version"
+   },
+   {
+    "n": 7,
+    "decision": "SENSE",
+    "reason": "section numbers, not a version"
+   },
+   {
+    "n": 8,
+    "decision": "SENSE",
+    "reason": "garbled figure tick values, not a version number"
+   },
+   {
+    "n": 9,
+    "decision": "SENSE",
+    "reason": "garbled figure tick values, not a version number"
+   },
+   {
+    "n": 10,
+    "decision": "SENSE",
+    "reason": "garbled figure tick values, not a version number"
+   },
+   {
+    "n": 11,
+    "decision": "SENSE",
+    "reason": "section numbers, not a version"
+   },
+   {
+    "n": 12,
+    "decision": "SENSE",
+    "reason": "section numbers, not a version"
+   },
+   {
+    "n": 13,
+    "decision": "SENSE",
+    "reason": "section numbers, not a version"
+   },
+   {
+    "n": 14,
+    "decision": "SENSE",
+    "reason": "section numbers, not a version"
+   },
+   {
+    "n": 15,
+    "decision": "SENSE",
+    "reason": "section numbers, not a version"
+   },
+   {
+    "n": 16,
+    "decision": "SENSE",
+    "reason": "section numbers, not a version"
+   },
+   {
+    "n": 17,
+    "decision": "SENSE",
+    "reason": "section numbers, not a version"
+   },
+   {
+    "n": 18,
+    "decision": "SENSE",
+    "reason": "section numbers, not a version"
+   },
+   {
+    "n": 19,
+    "decision": "SENSE",
+    "reason": "section numbers, not a version"
+   },
+   {
+    "n": 20,
+    "decision": "SENSE",
+    "reason": "section numbers, not a version"
+   },
+   {
+    "n": 21,
+    "decision": "SENSE",
+    "reason": "section numbers, not a version"
+   },
+   {
+    "n": 22,
+    "decision": "SENSE",
+    "reason": "section numbers, not a version"
+   },
+   {
+    "n": 23,
+    "decision": "SENSE",
+    "reason": "section numbers, not a version"
+   },
+   {
+    "n": 24,
+    "decision": "SENSE",
+    "reason": "garbled figure numbers"
+   },
+   {
+    "n": 25,
+    "decision": "SENSE",
+    "reason": "garbled figure numbers"
+   },
+   {
+    "n": 26,
+    "decision": "SENSE",
+    "reason": "garbled figure numbers"
+   },
+   {
+    "n": 27,
+    "decision": "SENSE",
+    "reason": "garbled figure numbers"
+   },
+   {
+    "n": 28,
+    "decision": "VAGUE",
+    "reason": "\"llama.cpp commits from March 2026\" names no specific commit or version"
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0089",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "model name version (bge-large-en-v1.5)"
+   },
+   {
+    "n": 2,
+    "decision": "REF",
+    "reason": "\"Committee\" in a reference"
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0090",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "VAGUE",
+    "reason": "promises software versions; Ollama version number never given"
+   },
+   {
+    "n": 2,
+    "decision": "REF",
+    "reason": "reference title"
+   },
+   {
+    "n": 3,
+    "decision": "VAGUE",
+    "reason": "\"Version used: latest, May 2026\" gives no version number"
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "\"released\" means batch release or FDA guidance"
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "\"released\" means batch release or FDA guidance"
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0093",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "section heading \"Background and Related Work\""
+   },
+   {
+    "n": 2,
+    "decision": "OTHER-WORK",
+    "reason": "describes what prior approaches do with idle gaps"
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "\"idle gaps\" between cloud calls are the studied effect, not system idleness"
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "\"idle gaps\" between cloud calls are the studied effect, not system idleness"
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "controlled idle-gap experiment injects waits; not background-load control"
+   },
+   {
+    "n": 6,
+    "decision": "SENSE",
+    "reason": "\"idle gaps\" between cloud calls are the studied effect, not system idleness"
+   },
+   {
+    "n": 7,
+    "decision": "SENSE",
+    "reason": "\"idle gaps/intervals\" in the split-inference pipeline"
+   },
+   {
+    "n": 8,
+    "decision": "SENSE",
+    "reason": "\"idle gaps\" between cloud calls are the studied effect, not system idleness"
+   },
+   {
+    "n": 9,
+    "decision": "SENSE",
+    "reason": "\"idle gaps/intervals\" in the split-inference pipeline"
+   },
+   {
+    "n": 10,
+    "decision": "SENSE",
+    "reason": "\"idle gaps\" between cloud calls are the studied effect, not system idleness"
+   },
+   {
+    "n": 11,
+    "decision": "SENSE",
+    "reason": "\"idle gaps\" between cloud calls are the studied effect, not system idleness"
+   },
+   {
+    "n": 12,
+    "decision": "SENSE",
+    "reason": "controlled idle-gap experiment injects waits; not background-load control"
+   },
+   {
+    "n": 13,
+    "decision": "SENSE",
+    "reason": "controlled idle-gap experiment injects waits; not background-load control"
+   },
+   {
+    "n": 14,
+    "decision": "SENSE",
+    "reason": "\"idle gaps/intervals\" in the split-inference pipeline"
+   },
+   {
+    "n": 15,
+    "decision": "SENSE",
+    "reason": "\"idle gaps\" between cloud calls are the studied effect, not system idleness"
+   },
+   {
+    "n": 16,
+    "decision": "SENSE",
+    "reason": "\"idle gaps\" between cloud calls are the studied effect, not system idleness"
+   },
+   {
+    "n": 17,
+    "decision": "SENSE",
+    "reason": "\"idle gaps\" between cloud calls are the studied effect, not system idleness"
+   },
+   {
+    "n": 18,
+    "decision": "SENSE",
+    "reason": "idle interval in pipeline; mixed with a citation"
+   },
+   {
+    "n": 19,
+    "decision": "SENSE",
+    "reason": "\"isolate\" an effect analytically, unrelated to background processes"
+   },
+   {
+    "n": 20,
+    "decision": "SENSE",
+    "reason": "\"isolate\" an effect analytically, unrelated to background processes"
+   },
+   {
+    "n": 21,
+    "decision": "VAGUE",
+    "reason": "testbed isolates scheduling from WAN variation; says nothing about other activity"
+   },
+   {
+    "n": 22,
+    "decision": "SENSE",
+    "reason": "\"isolate\" an effect analytically, unrelated to background processes"
+   },
+   {
+    "n": 23,
+    "decision": "SENSE",
+    "reason": "\"isolate\" an effect analytically, unrelated to background processes"
+   },
+   {
+    "n": 24,
+    "decision": "SENSE",
+    "reason": "\"isolate\" an effect analytically, unrelated to background processes"
+   },
+   {
+    "n": 25,
+    "decision": "SENSE",
+    "reason": "\"isolate\" an effect analytically, unrelated to background processes"
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0099",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "\"version\" of a model size or quantization level"
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "\"version\" of a model size or quantization level"
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "\"conversion\" matched; no runtime version"
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "\"version\" of a model size or quantization level"
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "accelerated vs non-accelerated \"versions\" of the build, no version number"
+   },
+   {
+    "n": 6,
+    "decision": "SENSE",
+    "reason": "accelerated vs non-accelerated \"versions\" of the build, no version number"
+   },
+   {
+    "n": 7,
+    "decision": "SENSE",
+    "reason": "accelerated vs non-accelerated \"versions\" of the build, no version number"
+   },
+   {
+    "n": 8,
+    "decision": "SENSE",
+    "reason": "section numbers"
+   },
+   {
+    "n": 9,
+    "decision": "SENSE",
+    "reason": "section numbers"
+   },
+   {
+    "n": 10,
+    "decision": "SENSE",
+    "reason": "release of LLaMA models"
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0101",
+  "item": "I5",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "2.5th percentile of query retention, not a latency percentile"
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0107",
+  "item": "I8",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "VAGUE",
+    "reason": "DVFS offered as explanation of latency rise; no setting stated"
+   }
+  ]
+ },
+ {
+  "doc_id": "G_0013",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "\"version\" means short summary or model quant variant"
+   },
+   {
+    "n": 2,
+    "decision": "VAGUE",
+    "reason": "caveat that software versions affect results; no llama.cpp version"
+   },
+   {
+    "n": 3,
+    "decision": "VAGUE",
+    "reason": "BIOS and driver versions \"to be confirmed\"; not the runtime"
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "README fetch metadata for the audit, not a runtime version"
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "\"version\" means short summary or model quant variant"
+   },
+   {
+    "n": 6,
+    "decision": "VAGUE",
+    "reason": "caveat that software versions affect results; no llama.cpp version"
+   },
+   {
+    "n": 7,
+    "decision": "VAGUE",
+    "reason": "caveat that software versions affect results; no llama.cpp version"
+   },
+   {
+    "n": 8,
+    "decision": "PARTIAL",
+    "reason": "llama.cpp named without version; ROCm 10.0.0 is a GPU stack, not the framework"
+   },
+   {
+    "n": 9,
+    "decision": "PARTIAL",
+    "reason": "llama.cpp named without version; ROCm 10.0.0 is a GPU stack, not the framework"
+   },
+   {
+    "n": 10,
+    "decision": "SENSE",
+    "reason": "graphics driver version, not the inference framework version"
+   },
+   {
+    "n": 11,
+    "decision": "SENSE",
+    "reason": "graphics driver version, not the inference framework version"
+   },
+   {
+    "n": 12,
+    "decision": "SENSE",
+    "reason": "IP address digits in launch commands"
+   },
+   {
+    "n": 13,
+    "decision": "SENSE",
+    "reason": "IP address digits in launch commands"
+   },
+   {
+    "n": 14,
+    "decision": "SENSE",
+    "reason": "IP address digits in launch commands"
+   },
+   {
+    "n": 15,
+    "decision": "SENSE",
+    "reason": "\"released\" means public data release"
+   },
+   {
+    "n": 16,
+    "decision": "SENSE",
+    "reason": "\"released\" means public data release"
+   }
+  ]
+ },
+ {
+  "doc_id": "G_0027",
+  "item": "I11",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "PARTIAL",
+    "reason": "INT4 precision stated for LLM; no model size in bytes or bpw anywhere"
+   },
+   {
+    "n": 2,
+    "decision": "PARTIAL",
+    "reason": "INT4 precision stated for LLM; no model size in bytes or bpw anywhere"
+   },
+   {
+    "n": 3,
+    "decision": "PARTIAL",
+    "reason": "INT4 precision stated for LLM; no model size in bytes or bpw anywhere"
+   },
+   {
+    "n": 4,
+    "decision": "PARTIAL",
+    "reason": "INT4 precision stated for LLM; no model size in bytes or bpw anywhere"
+   },
+   {
+    "n": 5,
+    "decision": "PARTIAL",
+    "reason": "INT4 precision stated for LLM; no model size in bytes or bpw anywhere"
+   },
+   {
+    "n": 6,
+    "decision": "PARTIAL",
+    "reason": "INT4 precision stated for LLM; no model size in bytes or bpw anywhere"
+   },
+   {
+    "n": 7,
+    "decision": "PARTIAL",
+    "reason": "INT4 precision stated for LLM; no model size in bytes or bpw anywhere"
+   },
+   {
+    "n": 8,
+    "decision": "SERVER",
+    "reason": "Procyon computer-vision INT8 score, non-LLM workload out of scope"
+   },
+   {
+    "n": 9,
+    "decision": "SERVER",
+    "reason": "Procyon computer-vision INT8 score, non-LLM workload out of scope"
+   },
+   {
+    "n": 10,
+    "decision": "SERVER",
+    "reason": "Procyon computer-vision INT8 score, non-LLM workload out of scope"
+   },
+   {
+    "n": 11,
+    "decision": "SERVER",
+    "reason": "Procyon computer-vision INT8 score, non-LLM workload out of scope"
+   },
+   {
+    "n": 12,
+    "decision": "SERVER",
+    "reason": "Procyon computer-vision INT8 score, non-LLM workload out of scope"
+   },
+   {
+    "n": 13,
+    "decision": "SERVER",
+    "reason": "Procyon computer-vision INT8 score, non-LLM workload out of scope"
+   },
+   {
+    "n": 14,
+    "decision": "SERVER",
+    "reason": "Procyon computer-vision INT8 score, non-LLM workload out of scope"
+   },
+   {
+    "n": 15,
+    "decision": "SERVER",
+    "reason": "Procyon computer-vision INT8 score, non-LLM workload out of scope"
+   },
+   {
+    "n": 16,
+    "decision": "SERVER",
+    "reason": "Procyon computer-vision INT8 score, non-LLM workload out of scope"
+   },
+   {
+    "n": 17,
+    "decision": "SERVER",
+    "reason": "ResNet50 INT8 measurement, non-LLM workload out of scope"
+   },
+   {
+    "n": 18,
+    "decision": "SERVER",
+    "reason": "quantized Int8 ResNet sparse network, non-LLM workload"
+   },
+   {
+    "n": 19,
+    "decision": "SERVER",
+    "reason": "ResNet50 INT8 measurement, non-LLM workload out of scope"
+   },
+   {
+    "n": 20,
+    "decision": "SERVER",
+    "reason": "ResNet50 INT8 measurement, non-LLM workload out of scope"
+   },
+   {
+    "n": 21,
+    "decision": "SERVER",
+    "reason": "ResNet50 INT8 measurement, non-LLM workload out of scope"
+   },
+   {
+    "n": 22,
+    "decision": "SERVER",
+    "reason": "ResNet50 INT8 measurement, non-LLM workload out of scope"
+   },
+   {
+    "n": 23,
+    "decision": "SERVER",
+    "reason": "ResNet50 INT8 measurement, non-LLM workload out of scope"
+   },
+   {
+    "n": 24,
+    "decision": "SERVER",
+    "reason": "Stable Diffusion INT8 image generation, non-LLM workload"
+   },
+   {
+    "n": 25,
+    "decision": "SERVER",
+    "reason": "Stable Diffusion INT8 image generation, non-LLM workload"
+   },
+   {
+    "n": 26,
+    "decision": "SERVER",
+    "reason": "Procyon computer-vision INT8 score, non-LLM workload out of scope"
+   },
+   {
+    "n": 27,
+    "decision": "SERVER",
+    "reason": "Procyon computer-vision INT8 score, non-LLM workload out of scope"
+   },
+   {
+    "n": 28,
+    "decision": "SERVER",
+    "reason": "Procyon computer-vision INT8 score, non-LLM workload out of scope"
+   },
+   {
+    "n": 29,
+    "decision": "SERVER",
+    "reason": "Procyon computer-vision INT8 score, non-LLM workload out of scope"
+   },
+   {
+    "n": 30,
+    "decision": "SERVER",
+    "reason": "Procyon computer-vision INT8 score, non-LLM workload out of scope"
+   },
+   {
+    "n": 31,
+    "decision": "SERVER",
+    "reason": "Procyon computer-vision INT8 score, non-LLM workload out of scope"
+   },
+   {
+    "n": 32,
+    "decision": "SERVER",
+    "reason": "Procyon computer-vision INT8 score, non-LLM workload out of scope"
+   },
+   {
+    "n": 33,
+    "decision": "SERVER",
+    "reason": "Procyon computer-vision INT8 score, non-LLM workload out of scope"
+   },
+   {
+    "n": 34,
+    "decision": "SERVER",
+    "reason": "Procyon computer-vision INT8 score, non-LLM workload out of scope"
+   },
+   {
+    "n": 35,
+    "decision": "SERVER",
+    "reason": "ResNet50 INT8 measurement, non-LLM workload out of scope"
+   },
+   {
+    "n": 36,
+    "decision": "SERVER",
+    "reason": "ResNet50 INT8 measurement, non-LLM workload out of scope"
+   },
+   {
+    "n": 37,
+    "decision": "SERVER",
+    "reason": "ResNet50 INT8 measurement, non-LLM workload out of scope"
+   },
+   {
+    "n": 38,
+    "decision": "SERVER",
+    "reason": "ResNet50 INT8 measurement, non-LLM workload out of scope"
+   },
+   {
+    "n": 39,
+    "decision": "SERVER",
+    "reason": "ResNet50 INT8 measurement, non-LLM workload out of scope"
+   },
+   {
+    "n": 40,
+    "decision": "SERVER",
+    "reason": "ResNet50 INT8 measurement, non-LLM workload out of scope"
+   },
+   {
+    "n": 41,
+    "decision": "SERVER",
+    "reason": "Stable Diffusion INT8 image generation, non-LLM workload"
+   },
+   {
+    "n": 42,
+    "decision": "SERVER",
+    "reason": "Stable Diffusion INT8 image generation, non-LLM workload"
+   },
+   {
+    "n": 43,
+    "decision": "SERVER",
+    "reason": "Procyon computer-vision INT8 score, non-LLM workload out of scope"
+   },
+   {
+    "n": 44,
+    "decision": "SERVER",
+    "reason": "Procyon computer-vision INT8 score, non-LLM workload out of scope"
+   },
+   {
+    "n": 45,
+    "decision": "SERVER",
+    "reason": "Procyon computer-vision INT8 score, non-LLM workload out of scope"
+   },
+   {
+    "n": 46,
+    "decision": "SERVER",
+    "reason": "Procyon computer-vision INT8 score, non-LLM workload out of scope"
+   },
+   {
+    "n": 47,
+    "decision": "SERVER",
+    "reason": "Procyon computer-vision INT8 score, non-LLM workload out of scope"
+   },
+   {
+    "n": 48,
+    "decision": "SERVER",
+    "reason": "Procyon computer-vision INT8 score, non-LLM workload out of scope"
+   },
+   {
+    "n": 49,
+    "decision": "SERVER",
+    "reason": "Procyon computer-vision INT8 score, non-LLM workload out of scope"
+   },
+   {
+    "n": 50,
+    "decision": "SERVER",
+    "reason": "Procyon computer-vision INT8 score, non-LLM workload out of scope"
+   },
+   {
+    "n": 51,
+    "decision": "SERVER",
+    "reason": "Procyon computer-vision INT8 score, non-LLM workload out of scope"
+   },
+   {
+    "n": 52,
+    "decision": "SERVER",
+    "reason": "ResNet50 INT8 measurement, non-LLM workload out of scope"
+   },
+   {
+    "n": 53,
+    "decision": "SERVER",
+    "reason": "ResNet50 INT8 measurement, non-LLM workload out of scope"
+   },
+   {
+    "n": 54,
+    "decision": "SERVER",
+    "reason": "ResNet50 INT8 measurement, non-LLM workload out of scope"
+   },
+   {
+    "n": 55,
+    "decision": "SERVER",
+    "reason": "ResNet50 INT8 measurement, non-LLM workload out of scope"
+   },
+   {
+    "n": 56,
+    "decision": "SERVER",
+    "reason": "ResNet50 INT8 measurement, non-LLM workload out of scope"
+   },
+   {
+    "n": 57,
+    "decision": "SERVER",
+    "reason": "ResNet50 INT8 measurement, non-LLM workload out of scope"
+   },
+   {
+    "n": 58,
+    "decision": "SERVER",
+    "reason": "Stable Diffusion INT8 image generation, non-LLM workload"
+   },
+   {
+    "n": 59,
+    "decision": "SERVER",
+    "reason": "Stable Diffusion INT8 image generation, non-LLM workload"
+   },
+   {
+    "n": 60,
+    "decision": "PARTIAL",
+    "reason": "INT4 precision stated for LLM; no model size in bytes or bpw anywhere"
+   },
+   {
+    "n": 61,
+    "decision": "SERVER",
+    "reason": "Stable Diffusion INT4 is a non-LLM workload, out of scope"
+   },
+   {
+    "n": 62,
+    "decision": "PARTIAL",
+    "reason": "INT4 precision stated for LLM; no model size in bytes or bpw anywhere"
+   },
+   {
+    "n": 63,
+    "decision": "PARTIAL",
+    "reason": "INT4 precision stated for LLM; no model size in bytes or bpw anywhere"
+   },
+   {
+    "n": 64,
+    "decision": "SERVER",
+    "reason": "3DMark/Procyon INT8 scores, non-LLM workload out of scope"
+   },
+   {
+    "n": 65,
+    "decision": "SERVER",
+    "reason": "3DMark/Procyon INT8 scores, non-LLM workload out of scope"
+   },
+   {
+    "n": 66,
+    "decision": "SERVER",
+    "reason": "3DMark/Procyon INT8 scores, non-LLM workload out of scope"
+   },
+   {
+    "n": 67,
+    "decision": "SERVER",
+    "reason": "3DMark/Procyon INT8 scores, non-LLM workload out of scope"
+   },
+   {
+    "n": 68,
+    "decision": "SERVER",
+    "reason": "3DMark/Procyon INT8 scores, non-LLM workload out of scope"
+   },
+   {
+    "n": 69,
+    "decision": "SERVER",
+    "reason": "3DMark/Procyon INT8 scores, non-LLM workload out of scope"
+   },
+   {
+    "n": 70,
+    "decision": "SERVER",
+    "reason": "3DMark/Procyon INT8 scores, non-LLM workload out of scope"
+   },
+   {
+    "n": 71,
+    "decision": "SERVER",
+    "reason": "3DMark/Procyon INT8 scores, non-LLM workload out of scope"
+   },
+   {
+    "n": 72,
+    "decision": "SERVER",
+    "reason": "3DMark/Procyon INT8 scores, non-LLM workload out of scope"
+   },
+   {
+    "n": 73,
+    "decision": "SERVER",
+    "reason": "3DMark/Procyon INT8 scores, non-LLM workload out of scope"
+   },
+   {
+    "n": 74,
+    "decision": "SERVER",
+    "reason": "3DMark/Procyon INT8 scores, non-LLM workload out of scope"
+   },
+   {
+    "n": 75,
+    "decision": "SERVER",
+    "reason": "3DMark/Procyon INT8 scores, non-LLM workload out of scope"
+   },
+   {
+    "n": 76,
+    "decision": "SERVER",
+    "reason": "3DMark/Procyon INT8 scores, non-LLM workload out of scope"
+   },
+   {
+    "n": 77,
+    "decision": "SERVER",
+    "reason": "3DMark/Procyon INT8 scores, non-LLM workload out of scope"
+   },
+   {
+    "n": 78,
+    "decision": "SERVER",
+    "reason": "3DMark/Procyon INT8 scores, non-LLM workload out of scope"
+   },
+   {
+    "n": 79,
+    "decision": "SERVER",
+    "reason": "ResNet50 INT8 measurement, non-LLM workload out of scope"
+   },
+   {
+    "n": 80,
+    "decision": "SERVER",
+    "reason": "quantized Int8 ResNet sparse network, non-LLM workload"
+   },
+   {
+    "n": 81,
+    "decision": "SERVER",
+    "reason": "ResNet50 INT8 measurement, non-LLM workload out of scope"
+   },
+   {
+    "n": 82,
+    "decision": "SERVER",
+    "reason": "ResNet50 INT8 measurement, non-LLM workload out of scope"
+   },
+   {
+    "n": 83,
+    "decision": "SERVER",
+    "reason": "ResNet50 INT8 measurement, non-LLM workload out of scope"
+   },
+   {
+    "n": 84,
+    "decision": "SERVER",
+    "reason": "ResNet50 INT8 measurement, non-LLM workload out of scope"
+   },
+   {
+    "n": 85,
+    "decision": "SERVER",
+    "reason": "ResNet50 INT8 measurement, non-LLM workload out of scope"
+   },
+   {
+    "n": 86,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   },
+   {
+    "n": 87,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   },
+   {
+    "n": 88,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   },
+   {
+    "n": 89,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   },
+   {
+    "n": 90,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   },
+   {
+    "n": 91,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   },
+   {
+    "n": 92,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   },
+   {
+    "n": 93,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   },
+   {
+    "n": 94,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   },
+   {
+    "n": 95,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   },
+   {
+    "n": 96,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   },
+   {
+    "n": 97,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   },
+   {
+    "n": 98,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   },
+   {
+    "n": 99,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   },
+   {
+    "n": 100,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   },
+   {
+    "n": 101,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   },
+   {
+    "n": 102,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   },
+   {
+    "n": 103,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   },
+   {
+    "n": 104,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   },
+   {
+    "n": 105,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   },
+   {
+    "n": 106,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   },
+   {
+    "n": 107,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   },
+   {
+    "n": 108,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   },
+   {
+    "n": 109,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   },
+   {
+    "n": 110,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   },
+   {
+    "n": 111,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   },
+   {
+    "n": 112,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   },
+   {
+    "n": 113,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   },
+   {
+    "n": 114,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   },
+   {
+    "n": 115,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   },
+   {
+    "n": 116,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   },
+   {
+    "n": 117,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   },
+   {
+    "n": 118,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   },
+   {
+    "n": 119,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   },
+   {
+    "n": 120,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   },
+   {
+    "n": 121,
+    "decision": "SPEC",
+    "reason": "system RAM, storage or cache size in configuration list, not model size"
+   }
+  ]
+ },
+ {
+  "doc_id": "G_0030",
+  "item": "I11",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "PARTIAL",
+    "reason": "Q4_0 stated; no model size in bytes or bpw in the document"
+   },
+   {
+    "n": 2,
+    "decision": "PARTIAL",
+    "reason": "Q4_0 file or table heading; no model size in bytes"
+   },
+   {
+    "n": 3,
+    "decision": "PARTIAL",
+    "reason": "Q4_0 file or table heading; no model size in bytes"
+   },
+   {
+    "n": 4,
+    "decision": "PARTIAL",
+    "reason": "Q4_0 file or table heading; no model size in bytes"
+   },
+   {
+    "n": 5,
+    "decision": "PARTIAL",
+    "reason": "Q4_0 file or table heading; no model size in bytes"
+   },
+   {
+    "n": 6,
+    "decision": "PARTIAL",
+    "reason": "Q4_0 file or table heading; no model size in bytes"
+   },
+   {
+    "n": 7,
+    "decision": "VAGUE",
+    "reason": "\"small enough to fit on a 4GB GPU\" bounds VRAM, not the model size"
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0041",
+  "item": "I6",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "VAGUE",
+    "reason": "\"thermal budgets\" as motivation for NPUs; no thermal state of runs"
+   },
+   {
+    "n": 2,
+    "decision": "VAGUE",
+    "reason": "\"thermal budgets\" as motivation for NPUs; no thermal state of runs"
+   },
+   {
+    "n": 3,
+    "decision": "VAGUE",
+    "reason": "\"thermal budgets\" as motivation for NPUs; no thermal state of runs"
+   },
+   {
+    "n": 4,
+    "decision": "VAGUE",
+    "reason": "thermal design mentioned as a possible cause; no measurement condition"
+   },
+   {
+    "n": 5,
+    "decision": "VAGUE",
+    "reason": "power/thermal behavior listed as possible explanation only"
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0060",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "unquantized \"version\" of the model"
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "model version names (Imp-v1.5, LLaVA-v1.5)"
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "model version names (Imp-v1.5, LLaVA-v1.5)"
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "model version names (Imp-v1.5, LLaVA-v1.5)"
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "model version names (Imp-v1.5, LLaVA-v1.5)"
+   },
+   {
+    "n": 6,
+    "decision": "SENSE",
+    "reason": "model version names (Imp-v1.5, LLaVA-v1.5)"
+   },
+   {
+    "n": 7,
+    "decision": "SENSE",
+    "reason": "\"commitment\" in example image text"
+   },
+   {
+    "n": 8,
+    "decision": "SENSE",
+    "reason": "model release on HuggingFace"
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0065",
+  "item": "I8",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "REF",
+    "reason": "77 GHz radar in a reference"
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0073",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "\"release of efficient\" models; no runtime version"
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0102",
+  "item": "I6",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "REF",
+    "reason": "author name \"Fan, J.\" in references"
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0147",
+  "item": "I11",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "PARTIAL",
+    "reason": "ChatGLM2-6B-INT4 names a format only; no model size in bytes"
+   },
+   {
+    "n": 2,
+    "decision": "PARTIAL",
+    "reason": "6GB GPU memory requirement is not the model size in bytes"
+   },
+   {
+    "n": 3,
+    "decision": "SPEC",
+    "reason": "GPU or host memory capacity"
+   },
+   {
+    "n": 4,
+    "decision": "OTHER-WORK",
+    "reason": "LLaMA-2-13B KV cache and weight sizes as a motivating example"
+   },
+   {
+    "n": 5,
+    "decision": "OTHER-WORK",
+    "reason": "LLaMA-2-13B KV cache and weight sizes as a motivating example"
+   },
+   {
+    "n": 6,
+    "decision": "SPEC",
+    "reason": "GPU or host memory capacity"
+   },
+   {
+    "n": 7,
+    "decision": "SPEC",
+    "reason": "GPU or host memory capacity"
+   },
+   {
+    "n": 8,
+    "decision": "PARTIAL",
+    "reason": "6GB GPU memory requirement is not the model size in bytes"
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0154",
+  "item": "I5",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "violin plots of evapotranspiration values, not latency"
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "violin plots of evapotranspiration values, not latency"
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "violin plots of evapotranspiration values, not latency"
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0157",
+  "item": "I7",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "VAGUE",
+    "reason": "battery current/voltage read for power; charging state not stated"
+   },
+   {
+    "n": 2,
+    "decision": "VAGUE",
+    "reason": "battery-constrained devices as motivation; no power state"
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0170",
+  "item": "I11",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "DESIGN",
+    "reason": "generic list of techniques the engine employs; no measured format and size"
+   },
+   {
+    "n": 2,
+    "decision": "DESIGN",
+    "reason": "generic list of techniques the engine employs; no measured format and size"
+   },
+   {
+    "n": 3,
+    "decision": "DESIGN",
+    "reason": "generic list of techniques the engine employs; no measured format and size"
+   },
+   {
+    "n": 4,
+    "decision": "PARTIAL",
+    "reason": "GGUF/ONNX format named; no exact scheme or model size"
+   },
+   {
+    "n": 5,
+    "decision": "SPEC",
+    "reason": "phone RAM capacity, not model size"
+   },
+   {
+    "n": 6,
+    "decision": "SPEC",
+    "reason": "phone RAM capacity, not model size"
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0174",
+  "item": "I4",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "standard deviation of sensor readings, not a performance number"
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0191",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "section heading \"Background and Motivations\""
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0229",
+  "item": "I3",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "\"times\" as a ratio, not a repetition count"
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "\"times\" as a ratio, not a repetition count"
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0239",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "model size \"versions\" (7B, 13B, 70B)"
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "Llama2 release by Meta"
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0244",
+  "item": "I4",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "bootstrap CIs for MCC and F1 accuracy, not inference performance"
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "\"95%\" precision value, not dispersion"
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "small-model variance in predictions, not a performance dispersion"
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0261",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "methodology \"isolates\" overheads analytically; not background control"
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "methodology \"isolates\" overheads analytically; not background control"
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0268",
+  "item": "I4",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "mean and std over 3 runs are for accuracy metrics (EM, BLEU, MAE)"
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "mean and std over 3 runs are for accuracy metrics (EM, BLEU, MAE)"
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "95% CI error bars on BLEU-4 and MAE accuracy, not latency or memory"
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "95% CI error bars on BLEU-4 and MAE accuracy, not latency or memory"
+   },
+   {
+    "n": 5,
+    "decision": "DESIGN",
+    "reason": "activation covariance in the compression method"
+   },
+   {
+    "n": 6,
+    "decision": "DESIGN",
+    "reason": "activation covariance in the compression method"
+   },
+   {
+    "n": 7,
+    "decision": "DESIGN",
+    "reason": "activation covariance in the compression method"
+   },
+   {
+    "n": 8,
+    "decision": "DESIGN",
+    "reason": "activation covariance in the compression method"
+   },
+   {
+    "n": 9,
+    "decision": "DESIGN",
+    "reason": "activation covariance in the compression method"
+   },
+   {
+    "n": 10,
+    "decision": "DESIGN",
+    "reason": "activation covariance in the compression method"
+   },
+   {
+    "n": 11,
+    "decision": "DESIGN",
+    "reason": "activation covariance in the compression method"
+   },
+   {
+    "n": 12,
+    "decision": "SENSE",
+    "reason": "variance of accuracy statistics, not performance"
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0307",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "abstract heading \"Background\""
+   },
+   {
+    "n": 2,
+    "decision": "OTHER-WORK",
+    "reason": "cited cloud per-prompt energy figure including idle power"
+   },
+   {
+    "n": 3,
+    "decision": "OTHER-WORK",
+    "reason": "cited cloud per-prompt energy figure including idle power"
+   },
+   {
+    "n": 4,
+    "decision": "OTHER-WORK",
+    "reason": "cited cloud per-prompt energy figure including idle power"
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "MCP \"isolates\" context provided to the model"
+   },
+   {
+    "n": 6,
+    "decision": "SENSE",
+    "reason": "MCP \"isolates\" context provided to the model"
+   },
+   {
+    "n": 7,
+    "decision": "SENSE",
+    "reason": "\"isolate routing performance\" by design of utterances"
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0313",
+  "item": "I11",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SPEC",
+    "reason": "hardware INT8 compute throughput, not a model quantization format"
+   },
+   {
+    "n": 2,
+    "decision": "SPEC",
+    "reason": "microbenchmark figure labels for compute data types"
+   },
+   {
+    "n": 3,
+    "decision": "SPEC",
+    "reason": "hardware INT8 compute throughput, not a model quantization format"
+   },
+   {
+    "n": 4,
+    "decision": "SPEC",
+    "reason": "hardware INT8 compute throughput, not a model quantization format"
+   },
+   {
+    "n": 5,
+    "decision": "SPEC",
+    "reason": "hardware INT8 compute throughput, not a model quantization format"
+   },
+   {
+    "n": 6,
+    "decision": "VAGUE",
+    "reason": "activation quantization benefit in general; no format and size"
+   },
+   {
+    "n": 7,
+    "decision": "PARTIAL",
+    "reason": "W4 4-bit weight quantization stated; no model size in bytes or per-runtime format"
+   },
+   {
+    "n": 8,
+    "decision": "PARTIAL",
+    "reason": "KV cache precision only; no model size"
+   },
+   {
+    "n": 9,
+    "decision": "PARTIAL",
+    "reason": "W4 4-bit weight quantization stated; no model size in bytes or per-runtime format"
+   },
+   {
+    "n": 10,
+    "decision": "PARTIAL",
+    "reason": "W4 vs W4A16 named; no model size"
+   },
+   {
+    "n": 11,
+    "decision": "REF",
+    "reason": "reference list entry"
+   },
+   {
+    "n": 12,
+    "decision": "REF",
+    "reason": "reference list entry"
+   },
+   {
+    "n": 13,
+    "decision": "PARTIAL",
+    "reason": "w4a16 label in table or figure; no model size in bytes"
+   },
+   {
+    "n": 14,
+    "decision": "PARTIAL",
+    "reason": "w4a16 label in table or figure; no model size in bytes"
+   },
+   {
+    "n": 15,
+    "decision": "PARTIAL",
+    "reason": "w4a16 label in table or figure; no model size in bytes"
+   },
+   {
+    "n": 16,
+    "decision": "PARTIAL",
+    "reason": "w4a16 label in table or figure; no model size in bytes"
+   },
+   {
+    "n": 17,
+    "decision": "PARTIAL",
+    "reason": "w4a16 label in table or figure; no model size in bytes"
+   },
+   {
+    "n": 18,
+    "decision": "PARTIAL",
+    "reason": "w4a16 label in table or figure; no model size in bytes"
+   },
+   {
+    "n": 19,
+    "decision": "PARTIAL",
+    "reason": "w4a16 label in table or figure; no model size in bytes"
+   },
+   {
+    "n": 20,
+    "decision": "PARTIAL",
+    "reason": "w4a16 label in table or figure; no model size in bytes"
+   },
+   {
+    "n": 21,
+    "decision": "PARTIAL",
+    "reason": "w4a16 label in table or figure; no model size in bytes"
+   },
+   {
+    "n": 22,
+    "decision": "PARTIAL",
+    "reason": "w4a16 label in table or figure; no model size in bytes"
+   },
+   {
+    "n": 23,
+    "decision": "PARTIAL",
+    "reason": "w4a16 label in table or figure; no model size in bytes"
+   },
+   {
+    "n": 24,
+    "decision": "PARTIAL",
+    "reason": "GENIE activation scheme described; no model size"
+   },
+   {
+    "n": 25,
+    "decision": "PARTIAL",
+    "reason": "W4A16 results; format only, no model size"
+   },
+   {
+    "n": 26,
+    "decision": "PARTIAL",
+    "reason": "W4A16 results; format only, no model size"
+   },
+   {
+    "n": 27,
+    "decision": "PARTIAL",
+    "reason": "W4A16 results; format only, no model size"
+   },
+   {
+    "n": 28,
+    "decision": "SPEC",
+    "reason": "cache or VTCM capacity of the SoC"
+   },
+   {
+    "n": 29,
+    "decision": "SENSE",
+    "reason": "\"GB\" of measured bandwidth (GB/s), not model size"
+   },
+   {
+    "n": 30,
+    "decision": "SPEC",
+    "reason": "cache or VTCM capacity of the SoC"
+   },
+   {
+    "n": 31,
+    "decision": "SPEC",
+    "reason": "cache or VTCM capacity of the SoC"
+   },
+   {
+    "n": 32,
+    "decision": "SPEC",
+    "reason": "cache or VTCM capacity of the SoC"
+   },
+   {
+    "n": 33,
+    "decision": "SPEC",
+    "reason": "cache or VTCM capacity of the SoC"
+   },
+   {
+    "n": 34,
+    "decision": "SENSE",
+    "reason": "\"GB\" of measured bandwidth (GB/s), not model size"
+   },
+   {
+    "n": 35,
+    "decision": "SENSE",
+    "reason": "\"GB\" of measured bandwidth (GB/s), not model size"
+   },
+   {
+    "n": 36,
+    "decision": "SPEC",
+    "reason": "phone DRAM capacity"
+   },
+   {
+    "n": 37,
+    "decision": "SPEC",
+    "reason": "phone DRAM capacity"
+   },
+   {
+    "n": 38,
+    "decision": "SPEC",
+    "reason": "phone DRAM capacity"
+   },
+   {
+    "n": 39,
+    "decision": "SPEC",
+    "reason": "phone DRAM capacity"
+   },
+   {
+    "n": 40,
+    "decision": "SPEC",
+    "reason": "phone DRAM capacity"
+   },
+   {
+    "n": 41,
+    "decision": "SENSE",
+    "reason": "\"GB\" of measured bandwidth (GB/s), not model size"
+   },
+   {
+    "n": 42,
+    "decision": "SPEC",
+    "reason": "cache or VTCM capacity of the SoC"
+   },
+   {
+    "n": 43,
+    "decision": "SPEC",
+    "reason": "cache or VTCM capacity of the SoC"
+   },
+   {
+    "n": 44,
+    "decision": "SENSE",
+    "reason": "memory region size in a microbenchmark, not model size"
+   },
+   {
+    "n": 45,
+    "decision": "SENSE",
+    "reason": "memory region size in a microbenchmark, not model size"
+   },
+   {
+    "n": 46,
+    "decision": "SENSE",
+    "reason": "memory region size in a microbenchmark, not model size"
+   },
+   {
+    "n": 47,
+    "decision": "SPEC",
+    "reason": "cache or VTCM capacity of the SoC"
+   },
+   {
+    "n": 48,
+    "decision": "SENSE",
+    "reason": "\"GB\" of measured bandwidth (GB/s), not model size"
+   },
+   {
+    "n": 49,
+    "decision": "SENSE",
+    "reason": "\"GB\" of measured bandwidth (GB/s), not model size"
+   },
+   {
+    "n": 50,
+    "decision": "SENSE",
+    "reason": "\"GB\" of measured bandwidth (GB/s), not model size"
+   },
+   {
+    "n": 51,
+    "decision": "SENSE",
+    "reason": "\"GB\" of measured bandwidth (GB/s), not model size"
+   },
+   {
+    "n": 52,
+    "decision": "SENSE",
+    "reason": "\"GB\" of measured bandwidth (GB/s), not model size"
+   },
+   {
+    "n": 53,
+    "decision": "SENSE",
+    "reason": "\"GB\" of measured bandwidth (GB/s), not model size"
+   },
+   {
+    "n": 54,
+    "decision": "SENSE",
+    "reason": "memory region size in a microbenchmark, not model size"
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0324",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "image \"background\" in field photos"
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "image \"background\" in field photos"
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "image \"background\" in field photos"
+   }
+  ]
+ }
+]

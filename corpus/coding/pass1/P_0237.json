@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0237",
+  "stratum": "P",
+  "rank": 237,
+  "key": "W7212279364",
+  "title": "SWIFT: Spatial-Window Integrated Frequency-Aware Token Pruning for Efficient MLLMs on Edge Devices",
+  "year": 2026,
+  "venue_or_source": "Lecture notes in computer science",
+  "fulltext_url": "",
+  "fulltext_version": "",
+  "fulltext_sha256": "",
+  "eligible": false,
+  "exclusion_reason": "C5: no free full text found (searched venue, arXiv, Semantic Scholar, OpenAlex)",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "Springer LNCS (ECCV 2026 per DBLP) chapter; OpenAlex and Semantic Scholar mark it closed; arXiv title searches ('Spatial-Window', 'Frequency-Aware Token Pruning') returned nothing."
+}

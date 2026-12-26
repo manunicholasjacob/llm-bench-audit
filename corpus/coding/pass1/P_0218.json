@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0218",
+  "stratum": "P",
+  "rank": 218,
+  "key": "W4416756395",
+  "title": "Small and Fast LLMs on Commodity Hardware: Post-Training Quantization in llama. cpp",
+  "year": 2025,
+  "venue_or_source": "IEEE International Conference on Data Science and Advanced Analytics (DSAA)",
+  "fulltext_url": "",
+  "fulltext_version": "",
+  "fulltext_sha256": "",
+  "eligible": false,
+  "exclusion_reason": "C5-blocked: open access but automated retrieval blocked by a bot check",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "IEEE DSAA version closed (OpenAlex is_oa false). Repository records at bonndoc (Univ. Bonn, hdl 20.500.11811/13751) and Fraunhofer Publica both returned an Anubis bot check, so whether they host an OA PDF could not be confirmed; Lamarr Institute page links only IEEE Xplore; no arXiv copy found."
+}

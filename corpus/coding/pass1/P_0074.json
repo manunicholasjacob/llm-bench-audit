@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0074",
+  "stratum": "P",
+  "rank": 74,
+  "key": "W7171544598",
+  "title": "MindGuard: Embedded agentic VLM for real-time multimodal threat detection in physical AI",
+  "year": 2026,
+  "venue_or_source": "Neurocomputing",
+  "fulltext_url": "",
+  "fulltext_version": "",
+  "fulltext_sha256": "",
+  "eligible": false,
+  "exclusion_reason": "C5: no free full text found (searched DOI landing page, Semantic Scholar and OpenAlex OA status: closed, arXiv API by title and abstract keywords, web search for author copy); project page rao-sanaullah.github.io/MindGuard links no paper PDF (placeholder); Bielefeld repository record returned 403",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "Neurocomputing 2026 (Elsevier, closed). Project page and GitHub repo exist with test cases and results CSVs, but no paper text; not coded."
+}

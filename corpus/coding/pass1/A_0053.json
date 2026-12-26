@@ -1,0 +1,97 @@
+{
+  "doc_id": "A_0053",
+  "stratum": "A",
+  "rank": 53,
+  "key": "W7160150330",
+  "title": "Silicon Showdown: Performance, Efficiency, and Ecosystem Barriers in Consumer-Grade LLM Inference",
+  "year": 2026,
+  "venue_or_source": "arXiv",
+  "fulltext_url": "https://arxiv.org/pdf/2605.00519",
+  "fulltext_version": "arxiv v2",
+  "fulltext_sha256": "ccc00b231f2519192b1b33a5223de91e711dc8ee8ef551cd9723ed3003e9a2b5",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "laptop_desktop",
+  "accelerator": "mixed",
+  "runtimes": "TensorRT-LLM v1.1.0, MLX v0.30.6, llama.cpp (GGUF)",
+  "doc_type": "benchmark_study",
+  "n_devices": 12,
+  "items": {
+    "I1": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: thread, core, -t, nthreads, num_threads, affinity (llama.cpp CPU offloading runs report CPU compute; thread count not stated)"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence (\"three consecutive timed runs\"; no order control)"
+    },
+    "I3": {
+      "code": 1,
+      "evidence": "We report the average of three consecutive timed runs for the following metrics:",
+      "location": "Sec. 3.3"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot"
+    },
+    "I6": {
+      "code": 1,
+      "evidence": "a Act. = Active (fan); Pas. = Passive (fanless/silent).",
+      "location": "Table 2 footnote (cooling row)"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, power plan, AC, low power, performance mode (laptops among devices)"
+    },
+    "I8": {
+      "code": 1,
+      "evidence": "To mitigate the impact of dynamic frequency scaling (DFS) and thermal throttling, each benchmark run was preceded by a \"warmup\" phase",
+      "location": "Sec. 3.3"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, other processes (only a general statement about isolating from transient system noise)"
+    },
+    "I10": {
+      "code": 1,
+      "evidence": "each benchmark run was preceded by a \"warmup\" phase consisting of two untimed generation cycles",
+      "location": "Sec. 3.3"
+    },
+    "I11": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Q4, INT4, INT8, GGUF, quant, bits per weight, bpw, GB, MB, model size (formats NVFP4, Q4_K_M, IQ3_XXS, Q2_K_XL, MLX 4-bit stated; no model sizes in bytes)"
+    },
+    "I12": {
+      "code": 1,
+      "evidence": "we utilized TensorRT-LLM v1.1.0 [9] on the Nvidia platform and MLX v0.30.6 [6] on Apple Silicon",
+      "location": "Sec. 3.1"
+    },
+    "I13": {
+      "code": 1,
+      "evidence": "Short (≈16 tokens), Medium (≈300 tokens), and Long (≈496 tokens). [...] all benchmarks were configured to produce a fixed output length of 256 tokens",
+      "location": "Sec. 3.3"
+    },
+    "I14": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: device names, SoC, Apple M, RTX, MacBook, Mac Studio (chip and GPU names only, e.g. M3 Ultra, RTX 5090; host device models not named)"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement"
+    }
+  },
+  "coder_notes": "Eligible via in-scope devices (RTX 5080 16 GB, laptop RTX 4050/3050, Apple M-series Macs); RTX 5090/4090 exceed the 16 GB bound. I8 coded 1 on the explicit statement that DFS was active and mitigated by warm-up (no clock setting given); I14 coded 0 because only chip/GPU names appear (\"M2 (Air)\" label is the closest to a device model)."
+}

@@ -1,0 +1,2093 @@
+[
+ {
+  "doc_id": "A_0016",
+  "item": "I11",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "PARTIAL",
+    "reason": "States formats UD-Q4_K_XL and Q4_0; model size in bytes or bpw is not stated anywhere."
+   },
+   {
+    "n": 2,
+    "decision": "DESIGN",
+    "reason": "INT8 quantization of the method's KV cache, not the measured model's weight format."
+   },
+   {
+    "n": 3,
+    "decision": "DESIGN",
+    "reason": "INT8 quantization of the method's KV cache, not the measured model's weight format."
+   },
+   {
+    "n": 4,
+    "decision": "DESIGN",
+    "reason": "INT8 quantization of the method's KV cache, not the measured model's weight format."
+   },
+   {
+    "n": 5,
+    "decision": "DESIGN",
+    "reason": "INT8 quantization of the method's KV cache, not the measured model's weight format."
+   },
+   {
+    "n": 6,
+    "decision": "DESIGN",
+    "reason": "INT8 quantization of the method's KV cache, not the measured model's weight format."
+   },
+   {
+    "n": 7,
+    "decision": "DESIGN",
+    "reason": "INT8 quantization of the method's KV cache, not the measured model's weight format."
+   },
+   {
+    "n": 8,
+    "decision": "DESIGN",
+    "reason": "INT8 quantization of the method's KV cache, not the measured model's weight format."
+   },
+   {
+    "n": 9,
+    "decision": "REF",
+    "reason": "Reference-list entry; author name or cited title."
+   },
+   {
+    "n": 10,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 11,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 12,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 13,
+    "decision": "DESIGN",
+    "reason": "Describes the engine's backend fallback hierarchy, not a quantization setting."
+   },
+   {
+    "n": 14,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 15,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 16,
+    "decision": "DESIGN",
+    "reason": "Describes entropy fallback in the controller for the GGUF backend."
+   },
+   {
+    "n": 17,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 18,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 19,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 20,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 21,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 22,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 23,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 24,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 25,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 26,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 27,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 28,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 29,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 30,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 31,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 32,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 33,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 34,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 35,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 36,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 37,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 38,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 39,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 40,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 41,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 42,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 43,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 44,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 45,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 46,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 47,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 48,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 49,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 50,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 51,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 52,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 53,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 54,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 55,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 56,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 57,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 58,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 59,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 60,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 61,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 62,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 63,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 64,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 65,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 66,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 67,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 68,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 69,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 70,
+    "decision": "VAGUE",
+    "reason": "Names the GGUF backend only; no exact quantization scheme or model size stated."
+   },
+   {
+    "n": 71,
+    "decision": "SENSE",
+    "reason": "500 MB/s is a memory-bandwidth threshold of the controller, not model size."
+   },
+   {
+    "n": 72,
+    "decision": "SENSE",
+    "reason": "500 MB/s is a controller bandwidth threshold, not model size."
+   },
+   {
+    "n": 73,
+    "decision": "SPEC",
+    "reason": "24 GB is host RAM in the hardware table."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0031",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Section number 5.2.1, not a runtime version."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "Section number 5.2.2, not a runtime version."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0044",
+  "item": "I4",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Statistic applies to accuracy or task metrics, not to a performance number."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "Standard deviation of balanced accuracy, not of a performance number."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0049",
+  "item": "I6",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "VAGUE",
+    "reason": "Thermal limits mentioned as SoC motivation; no measurement thermal condition."
+   },
+   {
+    "n": 2,
+    "decision": "REF",
+    "reason": "Reference-list entry; author name or cited title."
+   },
+   {
+    "n": 3,
+    "decision": "REF",
+    "reason": "Reference-list entry; author name or cited title."
+   },
+   {
+    "n": 4,
+    "decision": "REF",
+    "reason": "Reference-list entry; author name or cited title."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0053",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Section heading 'Background and Related Work'."
+   },
+   {
+    "n": 2,
+    "decision": "VAGUE",
+    "reason": "Lead-in to protocol; following text covers warm-up and seed, not background activity control."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "'Isolates' describes what a metric captures."
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "'Isolates' describes what a metric captures."
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "'Isolate' means separating hardware characteristics via a light workload."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0054",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "'Idle' is waiting time within federated rounds, not background-load control."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "'Idle' is waiting time within federated rounds, not background-load control."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "'Idle' is waiting time within federated rounds, not background-load control."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0060",
+  "item": "I6",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "REF",
+    "reason": "Reference-list entry; author name or cited title."
+   },
+   {
+    "n": 2,
+    "decision": "REF",
+    "reason": "Reference-list entry; author name or cited title."
+   },
+   {
+    "n": 3,
+    "decision": "REF",
+    "reason": "Reference-list entry; author name or cited title."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0073",
+  "item": "I8",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "VAGUE",
+    "reason": "Lists DVFS as a latency factor; no frequency or governor setting stated."
+   },
+   {
+    "n": 2,
+    "decision": "VAGUE",
+    "reason": "Lists DVFS as a dynamic factor; no setting stated."
+   },
+   {
+    "n": 3,
+    "decision": "VAGUE",
+    "reason": "Keywords and intro mention DVFS; no setting stated."
+   },
+   {
+    "n": 4,
+    "decision": "VAGUE",
+    "reason": "Says DVFS affects edge performance; no setting stated."
+   },
+   {
+    "n": 5,
+    "decision": "REF",
+    "reason": "Reference-list entry; author name or cited title."
+   },
+   {
+    "n": 6,
+    "decision": "REF",
+    "reason": "Reference-list entry; author name or cited title."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0083",
+  "item": "I11",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "PARTIAL",
+    "reason": "Q4_K_S format stated; model size in bytes or bpw not stated anywhere."
+   },
+   {
+    "n": 2,
+    "decision": "PARTIAL",
+    "reason": "Explains Q4_K_S format; no model size stated."
+   },
+   {
+    "n": 3,
+    "decision": "PARTIAL",
+    "reason": "Q4_K_S format only; no model size."
+   },
+   {
+    "n": 4,
+    "decision": "SPEC",
+    "reason": "Lists hardware-supported data types, not a measured model format."
+   },
+   {
+    "n": 5,
+    "decision": "OTHER-WORK",
+    "reason": "Describes weight formats another system supports."
+   },
+   {
+    "n": 6,
+    "decision": "REF",
+    "reason": "Reference-list entry; author name or cited title."
+   },
+   {
+    "n": 7,
+    "decision": "PARTIAL",
+    "reason": "AWQ W4A16 kernels named; model size not stated."
+   },
+   {
+    "n": 8,
+    "decision": "OTHER-WORK",
+    "reason": "Describes Qualcomm NPU limitations reported in other work."
+   },
+   {
+    "n": 9,
+    "decision": "OTHER-WORK",
+    "reason": "Explains how a prior system's baseline was emulated."
+   },
+   {
+    "n": 10,
+    "decision": "PARTIAL",
+    "reason": "AWQ W4A16 models named; no model size in bytes or bpw."
+   },
+   {
+    "n": 11,
+    "decision": "REF",
+    "reason": "Reference-list entry; author name or cited title."
+   },
+   {
+    "n": 12,
+    "decision": "OTHER-WORK",
+    "reason": "Describes Qualcomm NPU limitations reported in other work."
+   },
+   {
+    "n": 13,
+    "decision": "OTHER-WORK",
+    "reason": "Describes QNN versus AutoAWQ accuracy from other work."
+   },
+   {
+    "n": 14,
+    "decision": "OTHER-WORK",
+    "reason": "Describes Qualcomm AI Hub deployment results."
+   },
+   {
+    "n": 15,
+    "decision": "DESIGN",
+    "reason": "Compares the method's iGPU kernels with W4A16 implementations; no size."
+   },
+   {
+    "n": 16,
+    "decision": "OTHER-WORK",
+    "reason": "Describes llama.cpp and ScalingNPU in related work."
+   },
+   {
+    "n": 17,
+    "decision": "OTHER-WORK",
+    "reason": "Describes llama.cpp formats and HeteroInfer in related work."
+   },
+   {
+    "n": 18,
+    "decision": "SPEC",
+    "reason": "128 GB/s is nominal memory bandwidth."
+   },
+   {
+    "n": 19,
+    "decision": "SPEC",
+    "reason": "128 GB/s is nominal memory bandwidth."
+   },
+   {
+    "n": 20,
+    "decision": "SPEC",
+    "reason": "256 GB/s is nominal memory bandwidth."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0089",
+  "item": "I11",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SPEC",
+    "reason": "INT8 TOPS is a nominal NPU specification."
+   },
+   {
+    "n": 2,
+    "decision": "SPEC",
+    "reason": "INT8 TOPS and RAM are nominal specifications."
+   },
+   {
+    "n": 3,
+    "decision": "PARTIAL",
+    "reason": "States models quantized to INT8; model size in bytes not stated anywhere."
+   },
+   {
+    "n": 4,
+    "decision": "SPEC",
+    "reason": "12GB is device RAM."
+   },
+   {
+    "n": 5,
+    "decision": "SPEC",
+    "reason": "24GB is device RAM."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0090",
+  "item": "I1",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SPEC",
+    "reason": "CPU core and thread count of the hardware, not threads used for inference."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0093",
+  "item": "I8",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "OTHER-WORK",
+    "reason": "Cites prior work on DVFS sensitivity; no setting for these measurements."
+   },
+   {
+    "n": 2,
+    "decision": "OTHER-WORK",
+    "reason": "Cites prior work on GPU DVFS costs."
+   },
+   {
+    "n": 3,
+    "decision": "REF",
+    "reason": "Reference-list entry; author name or cited title."
+   },
+   {
+    "n": 4,
+    "decision": "REF",
+    "reason": "Reference-list entry; author name or cited title."
+   },
+   {
+    "n": 5,
+    "decision": "SERVER",
+    "reason": "Clock locking tried only on the A6000 cloud test, not edge devices."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0097",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "DESIGN",
+    "reason": "'Background' is the method's own memory-construction worker, not other system activity."
+   },
+   {
+    "n": 2,
+    "decision": "DESIGN",
+    "reason": "'Background' is the method's own memory-construction worker, not other system activity."
+   },
+   {
+    "n": 3,
+    "decision": "DESIGN",
+    "reason": "'Background' is the method's own memory-construction worker, not other system activity."
+   },
+   {
+    "n": 4,
+    "decision": "DESIGN",
+    "reason": "'Background' is the method's own memory-construction worker, not other system activity."
+   },
+   {
+    "n": 5,
+    "decision": "DESIGN",
+    "reason": "'Background' is the method's own memory-construction worker, not other system activity."
+   },
+   {
+    "n": 6,
+    "decision": "SENSE",
+    "reason": "'Isolates' the benefit of a design choice."
+   },
+   {
+    "n": 7,
+    "decision": "SENSE",
+    "reason": "Isolated Mem0 store per sample, a baseline data setup."
+   },
+   {
+    "n": 8,
+    "decision": "DESIGN",
+    "reason": "Source isolation in the prompt design."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0101",
+  "item": "I4",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Standard deviation of a gate threshold across splits, not a performance number."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "Statistic applies to accuracy or task metrics, not to a performance number."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "Statistic applies to accuracy or task metrics, not to a performance number."
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "Statistic applies to accuracy or task metrics, not to a performance number."
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "Statistic applies to accuracy or task metrics, not to a performance number."
+   },
+   {
+    "n": 6,
+    "decision": "SENSE",
+    "reason": "Statistic applies to accuracy or task metrics, not to a performance number."
+   },
+   {
+    "n": 7,
+    "decision": "SENSE",
+    "reason": "Statistic applies to accuracy or task metrics, not to a performance number."
+   },
+   {
+    "n": 8,
+    "decision": "SENSE",
+    "reason": "Statistic applies to accuracy or task metrics, not to a performance number."
+   },
+   {
+    "n": 9,
+    "decision": "SENSE",
+    "reason": "Percentage share of model time, not a confidence interval."
+   }
+  ]
+ },
+ {
+  "doc_id": "A_0107",
+  "item": "I3",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "'20 times faster' is a speed ratio, not repetitions."
+   }
+  ]
+ },
+ {
+  "doc_id": "G_0011",
+  "item": "I11",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "PARTIAL",
+    "reason": "Q4_0 format stated; model file size or bpw not stated."
+   },
+   {
+    "n": 2,
+    "decision": "PARTIAL",
+    "reason": "Q4_0 format stated; model file size or bpw not stated."
+   },
+   {
+    "n": 3,
+    "decision": "PARTIAL",
+    "reason": "Q4_0 format stated; model file size or bpw not stated."
+   },
+   {
+    "n": 4,
+    "decision": "PARTIAL",
+    "reason": "Q4_0 format stated; model file size or bpw not stated."
+   },
+   {
+    "n": 5,
+    "decision": "PARTIAL",
+    "reason": "Q4_0 format stated; model file size or bpw not stated."
+   },
+   {
+    "n": 6,
+    "decision": "PARTIAL",
+    "reason": "Q4_0 format stated; model file size or bpw not stated."
+   },
+   {
+    "n": 7,
+    "decision": "PARTIAL",
+    "reason": "Q4_0 format stated; model file size or bpw not stated."
+   },
+   {
+    "n": 8,
+    "decision": "VAGUE",
+    "reason": "'Small enough to fit on a 4GB GPU' bounds, not states, the model size."
+   },
+   {
+    "n": 9,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 10,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 11,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 12,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 13,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 14,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 15,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 16,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 17,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 18,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 19,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 20,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 21,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 22,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 23,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 24,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 25,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 26,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 27,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 28,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 29,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 30,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 31,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 32,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 33,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 34,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 35,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 36,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 37,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 38,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 39,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 40,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 41,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 42,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 43,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 44,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 45,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 46,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 47,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 48,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 49,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 50,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 51,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 52,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 53,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 54,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 55,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 56,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 57,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 58,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 59,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 60,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 61,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 62,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 63,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 64,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 65,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 66,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 67,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 68,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 69,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 70,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 71,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 72,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 73,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 74,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 75,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 76,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 77,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 78,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 79,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 80,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 81,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 82,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 83,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 84,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 85,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 86,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 87,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 88,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 89,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 90,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 91,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 92,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 93,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 94,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 95,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 96,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 97,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 98,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 99,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 100,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 101,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 102,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 103,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 104,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 105,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 106,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 107,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 108,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 109,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 110,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 111,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 112,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 113,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 114,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 115,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 116,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 117,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 118,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 119,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   },
+   {
+    "n": 120,
+    "decision": "SPEC",
+    "reason": "GPU memory capacity in a device table, not model size."
+   }
+  ]
+ },
+ {
+  "doc_id": "G_0027",
+  "item": "I10",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Time to first token is a metric; no warm-up, cold start, or cache state stated."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "Time to first token is a metric; no warm-up, cold start, or cache state stated."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "Time to first token is a metric; no warm-up, cold start, or cache state stated."
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "Time to first token is a metric; no warm-up, cold start, or cache state stated."
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "Time to first token is a metric; no warm-up, cold start, or cache state stated."
+   },
+   {
+    "n": 6,
+    "decision": "SENSE",
+    "reason": "Time to first token is a metric; no warm-up, cold start, or cache state stated."
+   },
+   {
+    "n": 7,
+    "decision": "SENSE",
+    "reason": "Time to first token is a metric; no warm-up, cold start, or cache state stated."
+   }
+  ]
+ },
+ {
+  "doc_id": "G_0029",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "'Version' of the model, not of the runtime."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "'About this version' refers to the model; llama.cpp named without version."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "'About this version' refers to the model; llama.cpp named without version."
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "'About this version' refers to the model; llama.cpp named without version."
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "Converted 'version' of the model."
+   },
+   {
+    "n": 6,
+    "decision": "SENSE",
+    "reason": "Model conversion statement, not runtime version."
+   },
+   {
+    "n": 7,
+    "decision": "SENSE",
+    "reason": "Model conversion statement, not runtime version."
+   },
+   {
+    "n": 8,
+    "decision": "SENSE",
+    "reason": "'Commit' means a support promise."
+   },
+   {
+    "n": 9,
+    "decision": "SENSE",
+    "reason": "'Release' of the model, not of llama.cpp."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0041",
+  "item": "I3",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "DESIGN",
+    "reason": "Dequantization 'repeated many times' describes kernel mechanism, not run repetitions."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0060",
+  "item": "I11",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "PARTIAL",
+    "reason": "'16/8/4-bit' gives bit width, not an exact scheme; size in Table 4 lacks a named format."
+   },
+   {
+    "n": 2,
+    "decision": "PARTIAL",
+    "reason": "Table row gives bit width (and size for SD rows) but no exact quantization scheme."
+   },
+   {
+    "n": 3,
+    "decision": "PARTIAL",
+    "reason": "Table row gives bit width (and size for SD rows) but no exact quantization scheme."
+   },
+   {
+    "n": 4,
+    "decision": "PARTIAL",
+    "reason": "Table row gives bit width (and size for SD rows) but no exact quantization scheme."
+   },
+   {
+    "n": 5,
+    "decision": "PARTIAL",
+    "reason": "Table row gives bit width (and size for SD rows) but no exact quantization scheme."
+   },
+   {
+    "n": 6,
+    "decision": "PARTIAL",
+    "reason": "Table row gives bit width (and size for SD rows) but no exact quantization scheme."
+   },
+   {
+    "n": 7,
+    "decision": "PARTIAL",
+    "reason": "Table row gives bit width (and size for SD rows) but no exact quantization scheme."
+   },
+   {
+    "n": 8,
+    "decision": "PARTIAL",
+    "reason": "Bit widths only, no exact llama.cpp quantization scheme named."
+   },
+   {
+    "n": 9,
+    "decision": "VAGUE",
+    "reason": "Says quantization degrades latency slightly; no format or size."
+   },
+   {
+    "n": 10,
+    "decision": "PARTIAL",
+    "reason": "'4-bit quantization' without exact scheme."
+   },
+   {
+    "n": 11,
+    "decision": "SERVER",
+    "reason": "A100 40GB training server, out of scope."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0065",
+  "item": "I6",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "'Thermal' refers to thermal cameras or images, not device temperature."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "'Thermal' refers to thermal cameras or images, not device temperature."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "'Thermal' refers to thermal cameras or images, not device temperature."
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "'Thermal' refers to thermal cameras or images, not device temperature."
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "'Thermal' refers to thermal cameras or images, not device temperature."
+   },
+   {
+    "n": 6,
+    "decision": "SENSE",
+    "reason": "'Thermal' refers to thermal cameras or images, not device temperature."
+   },
+   {
+    "n": 7,
+    "decision": "SENSE",
+    "reason": "'Thermal' refers to thermal cameras or images, not device temperature."
+   },
+   {
+    "n": 8,
+    "decision": "SENSE",
+    "reason": "'Thermal' refers to thermal cameras or images, not device temperature."
+   },
+   {
+    "n": 9,
+    "decision": "SENSE",
+    "reason": "'Thermal' refers to thermal cameras or images, not device temperature."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0067",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "DESIGN",
+    "reason": "'Idle' refers to processor idle time inside the streaming design."
+   },
+   {
+    "n": 2,
+    "decision": "DESIGN",
+    "reason": "'Idle' refers to processor idle time inside the streaming design."
+   },
+   {
+    "n": 3,
+    "decision": "DESIGN",
+    "reason": "'Idle' refers to processor idle time inside the streaming design."
+   },
+   {
+    "n": 4,
+    "decision": "DESIGN",
+    "reason": "'Idle' refers to processor idle time inside the streaming design."
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "'Isolate' refers to ablation of components."
+   },
+   {
+    "n": 6,
+    "decision": "SENSE",
+    "reason": "'Pinned' means weights resident in DRAM, not CPU pinning."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0102",
+  "item": "I4",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "DESIGN",
+    "reason": "Mean and standard deviation of relevance scores are optimizer context features."
+   },
+   {
+    "n": 2,
+    "decision": "DESIGN",
+    "reason": "Mean and standard deviation of relevance scores are optimizer context features."
+   },
+   {
+    "n": 3,
+    "decision": "DESIGN",
+    "reason": "Mean and standard deviation of relevance scores are optimizer context features."
+   },
+   {
+    "n": 4,
+    "decision": "DESIGN",
+    "reason": "Mean and standard deviation of relevance scores are optimizer context features."
+   },
+   {
+    "n": 5,
+    "decision": "DESIGN",
+    "reason": "Feature-set ablation row (Mean+Std), not dispersion of a performance number."
+   },
+   {
+    "n": 6,
+    "decision": "DESIGN",
+    "reason": "Feature-set ablation row (Mean+Std), not dispersion of a performance number."
+   },
+   {
+    "n": 7,
+    "decision": "DESIGN",
+    "reason": "Feature-set ablation row (Mean+Std), not dispersion of a performance number."
+   },
+   {
+    "n": 8,
+    "decision": "DESIGN",
+    "reason": "Feature-set ablation row (Mean+Std), not dispersion of a performance number."
+   },
+   {
+    "n": 9,
+    "decision": "DESIGN",
+    "reason": "Feature-set ablation row (Mean+Std), not dispersion of a performance number."
+   },
+   {
+    "n": 10,
+    "decision": "DESIGN",
+    "reason": "Feature-set ablation row (Mean+Std), not dispersion of a performance number."
+   },
+   {
+    "n": 11,
+    "decision": "SENSE",
+    "reason": "'About 95%' of accuracy, not a confidence interval."
+   },
+   {
+    "n": 12,
+    "decision": "DESIGN",
+    "reason": "GP predictive variance in the optimizer."
+   },
+   {
+    "n": 13,
+    "decision": "DESIGN",
+    "reason": "Observation noise variance in the optimizer."
+   },
+   {
+    "n": 14,
+    "decision": "DESIGN",
+    "reason": "Min and max relevance scores as optimizer features."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0143",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "'Version' of the self-archived article."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "'Version' of the self-archived article."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "'Version' of the self-archived article."
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "'Version' of the self-archived article."
+   },
+   {
+    "n": 5,
+    "decision": "SENSE",
+    "reason": "Model name with footnote marker; no runtime version."
+   },
+   {
+    "n": 6,
+    "decision": "SENSE",
+    "reason": "Ubuntu OS version; no inference framework named."
+   },
+   {
+    "n": 7,
+    "decision": "REF",
+    "reason": "Reference-list entry; author name or cited title."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0154",
+  "item": "I4",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Interquartile spread of evapotranspiration values, not performance."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "Variance of evapotranspiration distributions, not performance."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0157",
+  "item": "I6",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "VAGUE",
+    "reason": "Thermal throttling named as a limitation heading; no measurement thermal condition."
+   },
+   {
+    "n": 2,
+    "decision": "VAGUE",
+    "reason": "Says throttling could shift throughput; no thermal condition stated."
+   },
+   {
+    "n": 3,
+    "decision": "REF",
+    "reason": "Reference-list entry; author name or cited title."
+   },
+   {
+    "n": 4,
+    "decision": "REF",
+    "reason": "Reference-list entry; author name or cited title."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0168",
+  "item": "I8",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SPEC",
+    "reason": "Nominal 2.4 GHz processor clock."
+   },
+   {
+    "n": 2,
+    "decision": "SPEC",
+    "reason": "Nominal 2.4 GHz clock in the hardware table."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0174",
+  "item": "I3",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "'Two times the rank' is a LoRA hyperparameter."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0191",
+  "item": "I6",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "REF",
+    "reason": "Reference-list entry; author name or cited title."
+   },
+   {
+    "n": 2,
+    "decision": "REF",
+    "reason": "Reference-list entry; author name or cited title."
+   },
+   {
+    "n": 3,
+    "decision": "REF",
+    "reason": "Reference-list entry; author name or cited title."
+   },
+   {
+    "n": 4,
+    "decision": "REF",
+    "reason": "Reference-list entry; author name or cited title."
+   },
+   {
+    "n": 5,
+    "decision": "REF",
+    "reason": "Reference-list entry; author name or cited title."
+   },
+   {
+    "n": 6,
+    "decision": "REF",
+    "reason": "Reference-list entry; author name or cited title."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0229",
+  "item": "I2",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "'Alternative configurations' as future work, not run order."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0233",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Section heading 'Background and Related Works'."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0244",
+  "item": "I12",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "VAGUE",
+    "reason": "Says commit hashes are released; no inference framework named with a version."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "Dataset release by other authors."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "Model releases, not runtime version."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0261",
+  "item": "I7",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "VAGUE",
+    "reason": "Reports battery drain; no charging state, battery level, or power mode stated."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0268",
+  "item": "I3",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Three runs apply to accuracy metrics (EM, BLEU, ROUGE, MAE), not performance."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0307",
+  "item": "I4",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Confidence intervals for classification metrics, not energy or latency."
+   },
+   {
+    "n": 2,
+    "decision": "SENSE",
+    "reason": "Confidence intervals for classification metrics, not energy or latency."
+   },
+   {
+    "n": 3,
+    "decision": "SENSE",
+    "reason": "Confidence intervals for classification metrics, not energy or latency."
+   },
+   {
+    "n": 4,
+    "decision": "SENSE",
+    "reason": "Confidence intervals for classification metrics, not energy or latency."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0308",
+  "item": "I9",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "'Isolate' refers to ablation of design choices."
+   }
+  ]
+ },
+ {
+  "doc_id": "P_0324",
+  "item": "I5",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "Histogram equalization is image preprocessing, not a latency distribution."
+   }
+  ]
+ }
+]

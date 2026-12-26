@@ -1,0 +1,21 @@
+{
+  "doc_id": "A_0032",
+  "stratum": "A",
+  "rank": 32,
+  "key": "W7171857237",
+  "title": "Think Short, Defer Smart, Act, and Repeat: Calibrated Reasoning and Uncertainty-Aware Deferral for Edge LLM Agents",
+  "year": 2026,
+  "venue_or_source": "arXiv",
+  "fulltext_url": "https://arxiv.org/pdf/2607.26865",
+  "fulltext_version": "arxiv v3",
+  "fulltext_sha256": "538707bb0e677b383e729f06f23ebeae2b3c1939228f1553614da237613bef16",
+  "eligible": false,
+  "exclusion_reason": "C2: no measured performance number (on-device cost is reported only as reasoning token counts; no latency, throughput, energy or memory measurement, no hardware named)",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "Searched for latency, tokens/s, energy, memory, GPU, device and hardware terms; only token-count costs and accuracy/deferral metrics found."
+}

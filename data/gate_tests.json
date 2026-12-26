@@ -1,0 +1,243 @@
+{
+ "known_wrong": [
+  {
+   "doc_id": "A_0053",
+   "item": "I8",
+   "final": "0",
+   "quote_passes": true
+  },
+  {
+   "doc_id": "A_0057",
+   "item": "I13",
+   "final": "0",
+   "quote_passes": true
+  },
+  {
+   "doc_id": "A_0083",
+   "item": "I3",
+   "final": "0",
+   "quote_passes": true
+  },
+  {
+   "doc_id": "A_0083",
+   "item": "I4",
+   "final": "0",
+   "quote_passes": true
+  },
+  {
+   "doc_id": "A_0093",
+   "item": "I2",
+   "final": "0",
+   "quote_passes": true
+  },
+  {
+   "doc_id": "A_0093",
+   "item": "I3",
+   "final": "0",
+   "quote_passes": true
+  },
+  {
+   "doc_id": "A_0093",
+   "item": "I4",
+   "final": "0",
+   "quote_passes": true
+  },
+  {
+   "doc_id": "A_0093",
+   "item": "I5",
+   "final": "0",
+   "quote_passes": true
+  },
+  {
+   "doc_id": "A_0093",
+   "item": "I8",
+   "final": "0",
+   "quote_passes": false
+  },
+  {
+   "doc_id": "A_0097",
+   "item": "I12",
+   "final": "0",
+   "quote_passes": false
+  },
+  {
+   "doc_id": "G_0009",
+   "item": "I3",
+   "final": "0",
+   "quote_passes": true
+  },
+  {
+   "doc_id": "G_0009",
+   "item": "I11",
+   "final": "0",
+   "quote_passes": false
+  },
+  {
+   "doc_id": "G_0037",
+   "item": "I8",
+   "final": "0",
+   "quote_passes": true
+  },
+  {
+   "doc_id": "G_0037",
+   "item": "I13",
+   "final": "0",
+   "quote_passes": true
+  },
+  {
+   "doc_id": "P_0042",
+   "item": "I9",
+   "final": "0",
+   "quote_passes": true
+  },
+  {
+   "doc_id": "P_0157",
+   "item": "I9",
+   "final": "0",
+   "quote_passes": false
+  },
+  {
+   "doc_id": "P_0157",
+   "item": "I13",
+   "final": "0",
+   "quote_passes": true
+  },
+  {
+   "doc_id": "P_0212",
+   "item": "I11",
+   "final": "0",
+   "quote_passes": false
+  },
+  {
+   "doc_id": "P_0307",
+   "item": "I3",
+   "final": "0",
+   "quote_passes": true
+  },
+  {
+   "doc_id": "P_0308",
+   "item": "I12",
+   "final": "0",
+   "quote_passes": true
+  },
+  {
+   "doc_id": "P_0344",
+   "item": "I3",
+   "final": "0",
+   "quote_passes": true
+  },
+  {
+   "doc_id": "A_0073",
+   "item": "I3",
+   "final": "0",
+   "source": "pass2",
+   "quote_passes": true
+  },
+  {
+   "doc_id": "G_0027",
+   "item": "I9",
+   "final": "0",
+   "source": "pass2",
+   "quote_passes": true
+  },
+  {
+   "doc_id": "G_0037",
+   "item": "I9",
+   "final": "0",
+   "source": "pass2",
+   "quote_passes": true
+  },
+  {
+   "doc_id": "P_0073",
+   "item": "I13",
+   "final": "0",
+   "source": "pass2",
+   "quote_passes": true
+  }
+ ],
+ "known_wrong_n": 25,
+ "known_wrong_pass": 20,
+ "recall_by_item": {
+  "I1": [
+   12,
+   10,
+   8
+  ],
+  "I2": [
+   0,
+   0,
+   0
+  ],
+  "I3": [
+   17,
+   14,
+   9
+  ],
+  "I4": [
+   8,
+   8,
+   7
+  ],
+  "I5": [
+   3,
+   3,
+   3
+  ],
+  "I6": [
+   11,
+   11,
+   10
+  ],
+  "I7": [
+   8,
+   7,
+   3
+  ],
+  "I8": [
+   3,
+   3,
+   1
+  ],
+  "I9": [
+   3,
+   3,
+   2
+  ],
+  "I10": [
+   21,
+   15,
+   13
+  ],
+  "I11": [
+   14,
+   13,
+   5
+  ],
+  "I12": [
+   18,
+   18,
+   11
+  ],
+  "I13": [
+   17,
+   10,
+   6
+  ]
+ },
+ "recall_doc": [
+  115,
+  135
+ ],
+ "recall_quote": [
+  78,
+  135
+ ],
+ "wrong_doc_rejected": [
+  7418,
+  7434
+ ],
+ "wrong_item_passes": [
+  1093,
+  1093
+ ]
+}

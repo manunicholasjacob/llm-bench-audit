@@ -1,0 +1,15 @@
+{"doc_id":"G_0008","items":{
+"I1":{"code":0,"quotes":[],"note":"Core count of the device given (8-core); threads or cores used not stated."},
+"I2":{"code":0,"quotes":[],"note":"No order statement."},
+"I3":{"code":1,"quotes":["Runs / Warmup\n20/5"],"note":"Configuration."},
+"I4":{"code":0,"quotes":[],"note":"Delta values only; no dispersion."},
+"I5":{"code":0,"quotes":[],"note":"Only p50 latency."},
+"I6":{"code":0,"quotes":[],"note":""},
+"I7":{"code":0,"quotes":[],"note":"Phone; no power or battery state."},
+"I8":{"code":0,"quotes":[],"note":""},
+"I9":{"code":0,"quotes":[],"note":""},
+"I10":{"code":1,"quotes":["Warmup runs 5"],"note":"Comparability table."},
+"I11":{"code":1,"quotes":["quantized to Q4_K_M GGUF for the llama.cpp runtime","Model Size\n1,274.4 MB"],"note":"Header and model card."},
+"I12":{"code":0,"quotes":[],"note":"llama.cpp named without version."},
+"I13":{"code":1,"quotes":["Prompt length 128","Generation length 128"],"note":"Comparability table."}
+}}

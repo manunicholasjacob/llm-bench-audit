@@ -1,0 +1,73 @@
+{
+ "doc_id": "P_0239",
+ "items": {
+  "I1": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA rule: Jetson devices; no CPU compute stage or CPU inference reported."
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I3": {
+   "code": 0,
+   "quotes": [],
+   "note": "Averages mentioned; no run count."
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": "The 20% variance refers to the set network bandwidth."
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "Average latency only (Table IV)."
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": "Jetson power mode not stated."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": "Network bandwidth controlled; nothing on other device activity."
+  },
+  "I10": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I11": {
+   "code": "NA",
+   "quotes": [],
+   "note": "NA rule: no quantized model measured ('full-precision model inference', Sec. V-A)."
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I13": {
+   "code": 1,
+   "quotes": [
+    "with the length of input tokens as 32 and generate 96 tokens.",
+    "with the length of input tokens as 32 and generate 96 tokens."
+   ],
+   "note": "Sec. V-A."
+  }
+ }
+}

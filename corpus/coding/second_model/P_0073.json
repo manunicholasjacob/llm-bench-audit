@@ -1,0 +1,75 @@
+{
+ "doc_id": "P_0073",
+ "items": {
+  "I1": {
+   "code": "NA",
+   "quotes": [],
+   "note": "I1 NA rule: generation reported as using only the integrated GPU; no CPU compute stage reported for generation"
+  },
+  "I2": {
+   "code": "NA",
+   "quotes": [],
+   "note": "I2 NA rule: only one configuration of the generative model measured"
+  },
+  "I3": {
+   "code": 1,
+   "quotes": [
+    "A set of 90 queries was constructed across three",
+    "Average generation time 44.7 � 31.8 s (median 38.2 s)"
+   ],
+   "note": "Sec. 4; average over 90 queries taken as trials; no repeats per query stated"
+  },
+  "I4": {
+   "code": 1,
+   "quotes": [
+    "Average generation time 44.7 � 31.8 s (median 38.2 s)"
+   ],
+   "note": "Table 2"
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "Median only"
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I10": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I11": {
+   "code": "NA",
+   "quotes": [],
+   "note": "I11 NA rule: no quantized model is stated; quantization mentioned only as a possible remedy"
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": "Ollama named without version"
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": "Answer length in characters; input length per query not stated"
+  }
+ }
+}

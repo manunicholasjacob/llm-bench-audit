@@ -1,0 +1,97 @@
+{
+  "doc_id": "A_0074",
+  "stratum": "A",
+  "rank": 74,
+  "key": "arXiv:2610.38210",
+  "title": "GAAC: Lossless KV Compression for Bandwidth-Efficient LLM Inference on Personal Devices",
+  "year": 2026,
+  "venue_or_source": "arXiv",
+  "fulltext_url": "https://arxiv.org/pdf/2610.38210",
+  "fulltext_version": "arxiv v2",
+  "fulltext_sha256": "eebc82ca0db8703c07b942e04bbfa423d3952c5aee115a0089c1597f0d7f008a",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "laptop_desktop",
+  "accelerator": "gpu",
+  "runtimes": "vLLM 0.17.1; custom CUDA kernels; Metal (Apple M4); FlashAttention-2 baseline",
+  "doc_type": "method_eval",
+  "n_devices": 2,
+  "items": {
+    "I1": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA rule: all reported numbers run on GPU (DGX Spark GB10 CUDA, Apple M4 Metal); no CPU compute stage reported"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence ('measured in the same process' only; drift hits refer to RoPE positional drift)"
+    },
+    "I3": {
+      "code": 1,
+      "evidence": "We report the mean and standard deviation of the median per-call latency across five runs.",
+      "location": "App. E, Table 10"
+    },
+    "I4": {
+      "code": 1,
+      "evidence": "We report the mean and standard deviation of the median per-call latency across five runs.",
+      "location": "App. E, Table 10 (e.g. 1114.2±2.1)"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot (median only)"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, power saving, AC, performance mode (Apple M4 host type not stated)"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, other processes, quiet"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Q4, INT4, AWQ, GGUF, quant, bits per weight, bpw, GB, model size (AWQ 4-bit W4A16 stated; weight size in bytes or bpw not stated; bits per element refer to KV cache)"
+    },
+    "I12": {
+      "code": 1,
+      "evidence": "For serving, we use the same vLLM (vLLM Team, 2026) 0.17.1 engine with a BF16 paged KV cache as the baseline.",
+      "location": "Sec. 4.1"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, context, tokens, prefill, decode, output length, generated (context lengths 32K/64K/128K stated; output length not stated)"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "We primarily evaluate GAAC on an NVIDIA DGX Spark equipped with a GB10 GPU, 48 SMs, and 128 GB of unified LPDDR5x memory.",
+      "location": "Sec. 4.1"
+    },
+    "I15": {
+      "code": 1,
+      "evidence": "Code is available at https://github.com/ Intelligent-Microsystems-Lab/GAAC.",
+      "location": "Abstract"
+    }
+  },
+  "coder_notes": "Eligibility borderline on C3: main device is NVIDIA DGX Spark (desktop, integrated GB10 GPU, 128 GB unified memory, not a <=16 GB consumer GPU); Apple M4 16 GB results are attention-kernel speedups only. Coded as eligible treating DGX Spark as a desktop with integrated GPU."
+}

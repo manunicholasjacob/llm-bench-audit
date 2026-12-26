@@ -1,0 +1,76 @@
+{
+ "doc_id": "P_0261",
+ "items": {
+  "I1": {
+   "code": 1,
+   "quotes": [
+    "CPU threads are set to 6, batch size"
+   ],
+   "note": "Sec. III"
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I3": {
+   "code": 1,
+   "quotes": [
+    "Each configuration is executed 10�15 times and results"
+   ],
+   "note": "Sec. III"
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": "IQR used only for outlier filtering; no dispersion reported in text"
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "Latencies reported as means; no percentile or distribution plot described"
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I10": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I11": {
+   "code": 0,
+   "quotes": [],
+   "note": "Q4_0 format named; model size in bytes or bits per weight not stated"
+  },
+  "I12": {
+   "code": 1,
+   "quotes": [
+    "using llama.cpp [18] (tag: b7588)."
+   ],
+   "note": "Sec. III"
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": "Prompt length stated; output length not stated"
+  }
+ }
+}

@@ -1,0 +1,38 @@
+doc_id,item,pass1,final,source,rationale
+G_0037,I1,0,NA,pass-2 disagreement,Every edge-class number on the page runs on the integrated GPU or NPU; the NA rule applies.
+G_0037,I8,1,0,pass-2 disagreement,The clock statement belongs to a Xeon server section; items are coded on the eligible edge-class measurements only (rule R1).
+G_0027,I9,0,0,pass-2 disagreement; revised 24 Dec 2026,A statement that background security software was running says the background was not removed and was not monitored; under the codebook definition (controlled or monitored) this is 0. Rule R2 withdrawn; the broad reading is reported as a sensitivity.
+G_0037,I9,0,0,pass-2 disagreement; revised 24 Dec 2026,A statement that background security software was running says the background was not removed and was not monitored; under the codebook definition (controlled or monitored) this is 0. Rule R2 withdrawn; the broad reading is reported as a sensitivity.
+P_0157,I9,1,0,pass-2 disagreement,The dummy memory process is an experimental manipulation that forces paging; it is not control or monitoring of background activity.
+P_0060,I10,0,1,pass-2 disagreement,"States that model loading time is excluded from the reported time, which states the cold or warm treatment (rule R3)."
+G_0037,I13,1,0,pass-2 disagreement,Input and output lengths are given only in the Gaudi server table (rule R1).
+P_0073,I13,0,0,pass-2 disagreement,Context size is given but no output length; the item needs both.
+A_0073,I14,0,1,pass-2 disagreement,Pixel 8 and Pixel 8 Pro are named; a phone model fixes the SoC (rule R4).
+G_0037,I15,1,0,pass-2 disagreement,The linked benchmarking steps are for the Xeon server section (rule R1).
+P_0212,I14,0,1,consistency sweep,"Names the OnePlus 12, a phone model that fixes the SoC (rule R4)."
+A_0097,I14,0,1,consistency sweep,Names Jetson AGX Orin (rule R4).
+A_0093,I8,1,0,consistency sweep,The clock-locking test is on the cloud GPU; the edge device has no clock statement (rule R1).
+P_0042,I9,1,0,rule R1 and I9 reread, 24 Dec 2026,'All other conditions held constant' does not say how other activity was controlled or monitored.
+P_0308,I12,1,0,rule R1 and I9 reread, 24 Dec 2026,The version statement belongs to the A100 experiments; the Jetson Nano measurements carry no runtime version (rule R1).
+A_0097,I12,1,0,rule R1 and I9 reread, 24 Dec 2026,"vLLM 0.13.0 is stated for the RTX 4090 desktop runs, which are outside criterion C3; the Jetson runs carry no version (rule R1)."
+A_0053,I8,1,0,rule R1 and I9 reread, 24 Dec 2026,A warm-up 'to mitigate the impact of dynamic frequency scaling' states no governor or clock setting.
+P_0212,I1,0,1,exception review 25 Dec 2026,"Table 1 row 'Memory Decrypt (8GB, 4 Cores) 3265.34' states the core count for a reported latency (corpus/EXCEPTION_RULE.md)."
+P_0157,I13,1,0,reread 25 Dec 2026,"Input length (8 tokens) and context depth are stated; no output length is stated, and the item needs both."
+A_0057,I13,1,0,reread 25 Dec 2026,"Output length (100 tokens) is stated; the prompt is quoted but its length is not stated, and the item needs both lengths."
+P_0344,I3,1,0,reread 25 Dec 2026,"51 is a count of cache-population processes, not of repeated measurement runs."
+G_0009,I11,1,0,reread 25 Dec 2026,"Formats are given for the generative models but file sizes only for the embedding model, which is not a generative language model; the item needs both for the measured model."
+A_0093,I2,1,0,second-model recode 26 Dec 2026,"The randomized order is stated for the multi-edge testbed, which runs on one multi-GPU server (RTX PRO 6000 and RTX PRO 4500); the Jetson Orin measurements carry no order statement (rule R1)."
+A_0093,I3,1,0,second-model recode 26 Dec 2026,The six trials belong to the multi-edge server testbed (rule R1); the single-edge study gives a count of distinct inputs only (rule R5).
+A_0093,I4,1,0,second-model recode 26 Dec 2026,The standard deviations in Tables III to VII belong to the multi-edge server testbed (rule R1).
+A_0093,I5,1,0,second-model recode 26 Dec 2026,The 25th to 75th percentile band in Fig. 9 is measured on the RTX A6000 (rule R1).
+A_0073,I3,0,0,second-model recode 26 Dec 2026,"Table 7 counts request-level samples, not repeated runs (rule R5); repeats per prompt are not stated. Earlier change to 1 (pass-2 disagreement) withdrawn."
+P_0307,I3,1,0,second-model recode 26 Dec 2026,"200 replies are distinct inputs, not repeated runs (rule R5)."
+G_0009,I3,1,0,second-model recode 26 Dec 2026,"788 word positions are distinct inputs, not repeated runs (rule R5)."
+P_0262,I3,0,1,second-model recode 26 Dec 2026,"States that the per-token latencies come from one inference run; a stated count of one counts, as in A_0090 and A_0101."
+A_0083,I7,0,1,second-model recode 26 Dec 2026,States that the laptop ran from a lab bench supply while current was measured; coded as in P_0041.
+P_0067,I10,0,1,second-model recode 26 Dec 2026,"""prefill overhead is mainly determined by the initial dense weight loading"": read as saying the reported prefill time includes weight loading (rule R3). In the sensitivity set."
+P_0212,I11,1,0,second-model recode 26 Dec 2026,"Gives a size (7.5 GB) but only a bare INT8 format, coded as in P_0102; the item needs the exact scheme."
+P_0065,I1,0,NA,second-model recode 26 Dec 2026,All in-scope LLM numbers run on the Jetson GPU with no CPU compute stage reported; the NA rule applies.
+G_0027,I1,0,NA,second-model recode 26 Dec 2026,"The LLM rows that name a processing unit name the integrated GPU or NPU; the Procyon and MLPerf Client rows name none. No CPU compute stage is reported, so the NA rule applies. The rule does not cover rows without a named unit, so the cell is in the sensitivity set."
+A_0083,I3,1,0,codebook check 26 Dec 2026,"""Each point is averaged over 1024 GEMM runs, with error bars indicating variation across those repeated runs."" describes a standalone matrix-multiplication microbenchmark; items are coded on eligible measurements only (rule R1), and an eligible measurement is a performance number of a generative language model (PROTOCOL.md, inclusion criterion 2). No repetition count is stated for the language-model results."
+A_0083,I4,1,0,codebook check 26 Dec 2026,"""Each point is averaged over 1024 GEMM runs, with error bars indicating variation across those repeated runs."" describes a standalone matrix-multiplication microbenchmark; items are coded on eligible measurements only (rule R1), and an eligible measurement is a performance number of a generative language model (PROTOCOL.md, inclusion criterion 2). No dispersion statistic is stated for the language-model results."

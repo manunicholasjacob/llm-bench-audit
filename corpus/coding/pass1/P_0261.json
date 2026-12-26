@@ -1,0 +1,97 @@
+{
+  "doc_id": "P_0261",
+  "stratum": "P",
+  "rank": 261,
+  "key": "W7162645558",
+  "title": "When NPUs Are Not Always Faster: A Stage-Level Analysis of Mobile LLM Inference",
+  "year": 2026,
+  "venue_or_source": "IEEE International Conference on Artificial Intelligence Circuits and Systems (AICAS)",
+  "fulltext_url": "https://arxiv.org/pdf/2605.27435",
+  "fulltext_version": "arxiv v1",
+  "fulltext_sha256": "1f7606be8f1a44ec24e33b04cf02e89b145b188363b7f4deac1b5d6a7346b9d5",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "phone_tablet",
+  "accelerator": "mixed",
+  "runtimes": "llama.cpp (Hexagon backend)",
+  "doc_type": "benchmark_study",
+  "n_devices": 1,
+  "items": {
+    "I1": {
+      "code": 1,
+      "evidence": "CPU threads are set to 6, batch size to 128, and prompt length to 1 281 tokens unless other- wise stated.",
+      "location": "Sec. III"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence (offloading ratio and prompt length varied; no statement on run order)"
+    },
+    "I3": {
+      "code": 1,
+      "evidence": "Each configuration is executed 10–15 times and results are reported as arithmetic means after IQR-based outlier filtering.",
+      "location": "Sec. III"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR (IQR used only for outlier filtering; means reported without a dispersion statistic)"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot (per-operator latencies in Tables III and V are means only)"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, nvpmodel, MAXN, power saving, AC, performance mode (battery drain is measured but charging state, battery level and power mode are not stated)"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, performance governor, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Q4, INT4, INT8, GGUF, quant, bits per weight, bpw, GB, MB, model size (format stated ('Q4 0-quantized models') but no model size in bytes or bits per weight)"
+    },
+    "I12": {
+      "code": 1,
+      "evidence": "using llama.cpp [18] (tag: b7588).",
+      "location": "Sec. III"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, prefill, decode, output length, generated (prompt length stated (1 281 tokens) but number of generated tokens not stated)"
+    },
+    "I14": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: device names, SoC, Snapdragon, Dimensity, Apple M, Cortex, Jetson, RTX ('a smartphone equipped with the Snapdragon 8 Gen 3 SoC' names the SoC without the phone model)"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement (only general framework links (llama.cpp, MLC-LLM); no artifact released for this work)"
+    }
+  },
+  "coder_notes": "Venue (AICAS 2026) version not freely readable; coded arXiv v1. I14 coded 0 under the settled rule because the phone model is not named; I13 0 because decode length is not given."
+}

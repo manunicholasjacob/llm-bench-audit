@@ -1,0 +1,72 @@
+{
+ "doc_id": "P_0308",
+ "items": {
+  "I1": {
+   "code": 0,
+   "quotes": [],
+   "note": "Thread count not stated; compute unit used on Jetson Nano not stated"
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I3": {
+   "code": 1,
+   "quotes": [
+    "end latency on 100-token sequences averaged over 10 runs"
+   ],
+   "note": "Sec. V, Table IV; covers Jetson"
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": "Standard deviations are for accuracy only"
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "Mean latency only"
+  },
+  "I6": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I7": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I10": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I11": {
+   "code": 0,
+   "quotes": [],
+   "note": "4-bit bitsandbytes stated; model size in bytes or bits per weight not reported for quantized models"
+  },
+  "I12": {
+   "code": 0,
+   "quotes": [],
+   "note": "PyTorch 2.1 is stated in the A100 setup sentence (R1); no version given for the Jetson run"
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": "100-token sequences stated; input and output lengths not both given"
+  }
+ }
+}

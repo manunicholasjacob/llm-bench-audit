@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0273",
+  "stratum": "P",
+  "rank": 273,
+  "key": "W7225418155",
+  "title": "Pegasus: Personalized and Communication-Efficient Mixture-of-Experts System for Distributed Edge LLM Inference",
+  "year": 2026,
+  "venue_or_source": "ACM/IEEE Design Automation Conference (DAC)",
+  "fulltext_url": "",
+  "fulltext_version": "",
+  "fulltext_sha256": "",
+  "eligible": false,
+  "exclusion_reason": "C5-blocked: open access but automated retrieval blocked by a bot check",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "Hybrid OA (CC BY) at dl.acm.org/doi/pdf/10.1145/3770743.3804242; scripted fetch returned HTTP 403 with a Cloudflare challenge. No arXiv copy (title searches), Semantic Scholar lists no arXiv ID, Unpaywall lists only the publisher copy; web search found no author copy."
+}

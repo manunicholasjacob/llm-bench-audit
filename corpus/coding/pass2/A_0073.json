@@ -1,0 +1,97 @@
+{
+  "doc_id": "A_0073",
+  "stratum": "A",
+  "rank": 73,
+  "key": "W7171389993",
+  "title": "Transferable Latency Prediction for Fast LLM Screening on Heterogeneous Edge Devices",
+  "year": 2026,
+  "venue_or_source": "arXiv",
+  "fulltext_url": "https://arxiv.org/abs/2607.21602",
+  "fulltext_version": "arxiv v1",
+  "fulltext_sha256": "367e76f89b0bfaa671abb747bfd1e95e45a6e0581a2591050d8da88826dadf6f",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "mixed",
+  "accelerator": "mixed",
+  "runtimes": "MLC-LLM; PyTorch/Hugging Face Transformers named as possible backends",
+  "doc_type": "method_eval",
+  "n_devices": 5,
+  "items": {
+    "I1": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: thread, core, -t, nthreads, num_threads, affinity, big cores"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 1,
+      "evidence": "Latency and throughput values are averaged over request-level samples.",
+      "location": "Table 7 caption (Requests column gives counts, e.g. 20 requests over 5 prompts)"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, nvpmodel, MAXN, power saving, AC, performance mode"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, performance governor, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Q4, INT4, INT8, GGUF, quant, bits per weight, bpw, GB, MB, model size"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build, b followed by digits"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, prefill, decode, output length, generated"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "Pixel 8 and Pixel 8 Pro provide the main prediction and transfer evaluation",
+      "location": "Sec. 4.1 Experimental Setup (also Table 1)"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement"
+    }
+  },
+  "coder_notes": "Telemetry (frequency, temperature, utilization, power) is recorded per request as predictor input, but no temperature, clock setting or load level is stated for the reported numbers, so I6, I8, I9 are 0 (uncertain for I6). I3 coded 1 on Table 7 averaging with request counts; Fig. 2 also depicts repeated runs per prompt. I11 0: q4f16_1 format named for the Orange Pi model without size. I14 relies on Pixel 8/8 Pro fixing the SoC (also Jetson Nano, Orange Pi 5 Pro). Some Jetson models (Tiny-GPT2, DistilGPT2) are under 100M parameters; Pixel models are 135M-1.7B. Coded from saved corpus/fulltext/A_0073.txt."
+}

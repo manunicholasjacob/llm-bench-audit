@@ -1,0 +1,97 @@
+{
+  "doc_id": "G_0030",
+  "stratum": "G",
+  "rank": 30,
+  "key": "https://github.com/ggml-org/llama.cpp/discussions/10879",
+  "title": "Performance of llama.cpp with Vulkan",
+  "year": 2024,
+  "venue_or_source": "llama.cpp discussions",
+  "fulltext_url": "https://github.com/ggml-org/llama.cpp/discussions/10879",
+  "fulltext_version": "web page",
+  "fulltext_sha256": "ea51629430a0573d3968e23887e238d2fb0a0ebda4332f962cbb9e448a3cc2fe",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "laptop_desktop",
+  "accelerator": "gpu",
+  "runtimes": "llama.cpp Vulkan backend (llama-bench)",
+  "doc_type": "report",
+  "n_devices": 133,
+  "items": {
+    "I1": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA rule: all scoreboard numbers are Vulkan GPU runs with -ngl 100; no CPU compute stage reported"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+    },
+    "I3": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: runs, repeat, trials, times, iterations, averaged over (llama-bench repetitions not stated)"
+    },
+    "I4": {
+      "code": 1,
+      "evidence": "Nvidia RTX 3060|1815.70 ± 5.85|75.94 ± 0.80|92c0b38|coopmat2|",
+      "location": "Scoreboard, Llama 2 7B Q4_0 no FA"
+    },
+    "I5": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA rule: only throughput (pp512, tg128 t/s) reported"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, nvpmodel, MAXN, power saving, AC, performance mode (laptop GPUs and Steam Deck listed; no power source or mode)"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, performance governor, locked, turbo (only a note that memory speed and channels affect iGPU speed)"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+    },
+    "I11": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Q4, INT4, INT8, GGUF, quant, bits per weight, bpw, GB, MB, model size (Q4_0 stated; model size only as 'small enough to fit on a 4GB GPU')"
+    },
+    "I12": {
+      "code": 1,
+      "evidence": "Share your llama-bench results along with the git hash and Vulkan info string in the comments.",
+      "location": "Instructions; per-row Commit column"
+    },
+    "I13": {
+      "code": 1,
+      "evidence": "| Chip | pp512 t/s | tg128 t/s | Commit| Comments |",
+      "location": "Scoreboard table header"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "Nvidia RTX 3060|1815.70 ± 5.85|75.94 ± 0.80|92c0b38|coopmat2|",
+      "location": "Scoreboard row (discrete GPU: card and GPU model are the same name)"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement (commands are inline; links go to the model file and general llama.cpp releases only)"
+    }
+  },
+  "coder_notes": "Scoreboard opening post (last edited 2026-12-23) mixes consumer GPUs up to 16 GB, iGPUs and handhelds with 24-32 GB cards and datacenter parts (A100, MI50, V100); coded because eligible devices are present. Numbers were submitted by commenters and curated by the poster, so C4 'measured themselves' is arguable. I14 coded 1 on discrete GPU rows where the GPU name is the device; series-level iGPU rows name no exact device."
+}

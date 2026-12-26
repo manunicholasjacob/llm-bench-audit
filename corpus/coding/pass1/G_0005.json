@@ -1,0 +1,21 @@
+{
+  "doc_id": "G_0005",
+  "stratum": "G",
+  "rank": 5,
+  "key": "https://github.com/ggml-org/llama.cpp/discussions/34275",
+  "title": "Benchmark: PR #29887 + #30966 MoE expert cache & DFlash 2 accuracy, VRAM, and NVML GPU energy on RTX 3090 (b13002)",
+  "year": 2026,
+  "venue_or_source": "llama.cpp discussions",
+  "fulltext_url": "https://github.com/ggml-org/llama.cpp/discussions/34275",
+  "fulltext_version": "web page (GitHub Discussion opening post via gh api graphql)",
+  "fulltext_sha256": "ac2622491ea174f0c016502f1a38ba737df101ef5554224c83de56fcf0b87f7d",
+  "eligible": false,
+  "exclusion_reason": "C3: only hardware is an RTX 3090 (24 GB), a consumer GPU above 16 GB",
+  "device_class": "laptop_desktop",
+  "accelerator": "gpu",
+  "runtimes": "llama.cpp b13002",
+  "doc_type": "report",
+  "n_devices": 1,
+  "items": {},
+  "coder_notes": "Saved text checked against a fresh gh api fetch: identical up to whitespace. Linked report/repo not fetched because the title and post name only the RTX 3090."
+}

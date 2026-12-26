@@ -1,0 +1,97 @@
+{
+  "doc_id": "P_0308",
+  "stratum": "P",
+  "rank": 308,
+  "key": "W7171491319",
+  "title": "Multi-Objective Structured Pruning of LLMs for Latency and Model Size Optimization",
+  "year": 2026,
+  "venue_or_source": "IEEE International Conference on Tools with Artificial Intelligence (ICTAI)",
+  "fulltext_url": "https://arxiv.org/abs/2607.22583v4",
+  "fulltext_version": "arxiv v4",
+  "fulltext_sha256": "b15ea9c820d1b890ba3b21355eba37910b8fd04a8ca647168cee7ec9ca89f52b",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "embedded_gpu",
+  "accelerator": "gpu",
+  "runtimes": "PyTorch 2.1, Hugging Face Transformers, bitsandbytes",
+  "doc_type": "method_eval",
+  "n_devices": 1,
+  "items": {
+    "I1": {
+      "code": "NA",
+      "evidence": "",
+      "location": "NA: Jetson Nano latency measured with bitsandbytes 4-bit models on GPU; no CPU compute stage reported"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence; 'reversed order' refers to pruning stages, not run order"
+    },
+    "I3": {
+      "code": 1,
+      "evidence": "IV reports 10-run mean latency for 100-token sequences at 37.5% sparsity.",
+      "location": "Sec. IV"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR; standard deviations reported only for accuracy (Table III)"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, nvpmodel, MAXN, power saving, AC, performance mode; Jetson Nano power mode not stated"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, jetson_clocks, performance governor, locked"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard; '20 warm-up' refers to Bayesian-optimization trials, not inference warm-up"
+    },
+    "I11": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: Q4, INT4, INT8, GGUF, quant, bits per weight, bpw, GB, MB, model size; '4-bit precision using bitsandbytes' stated, no model size in bytes"
+    },
+    "I12": {
+      "code": 1,
+      "evidence": "All experiments were conducted on three NVIDIA A100 80GB GPUs using PyTorch 2.1, Hugging Face Transformers,",
+      "location": "Sec. IV"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, prefill, decode, output length, generated; '100-token sequences' (generation length) and '512-token sequences' for ablations stated, prompt length not stated"
+    },
+    "I14": {
+      "code": 1,
+      "evidence": "For edge benchmarking, we used an NVIDIA Jetson Nano",
+      "location": "Sec. IV"
+    },
+    "I15": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: github, code, artifact, available, zenodo, supplement"
+    }
+  },
+  "coder_notes": "Eligible on the Jetson Nano latency numbers (Table IV); A100 numbers are out of scope hardware. I12 coded 1 on PyTorch 2.1, stated for the A100 setup only; no software version is given for the Jetson runs. sha256 follows fetch_fulltext.py (LF text); raw CRLF file bytes hash to 4f37b216eb20bea1502b6fd732752a5bf696f5ee64f6659946d78f0652439042. fulltext_url inferred from the saved text (DOI or arXiv stamp); evidence pieces joined across two-column line breaks."
+}

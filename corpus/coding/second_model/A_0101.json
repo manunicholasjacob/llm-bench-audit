@@ -1,0 +1,81 @@
+{
+ "doc_id": "A_0101",
+ "items": {
+  "I1": {
+   "code": 1,
+   "quotes": [
+    "one server slot, and four threads;"
+   ],
+   "note": ""
+  },
+  "I2": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I3": {
+   "code": 1,
+   "quotes": [
+    "each question was asked once per configuration, and cache effects were not isolated."
+   ],
+   "note": "Sec 4: median latency over 300 queries per configuration, one pass each; verification time is a median of 20."
+  },
+  "I4": {
+   "code": 0,
+   "quotes": [],
+   "note": "SDs are for retrieval scores; a maximum is given only for pack verification time."
+  },
+  "I5": {
+   "code": 0,
+   "quotes": [],
+   "note": "Median latency only for inference."
+  },
+  "I6": {
+   "code": 1,
+   "quotes": [
+    "and active cooling.",
+    "and no configuration recorded thermal throttling."
+   ],
+   "note": ""
+  },
+  "I7": {
+   "code": "NA",
+   "quotes": [],
+   "note": "I7 NA rule: Raspberry Pi, no battery or selectable power mode."
+  },
+  "I8": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I9": {
+   "code": 0,
+   "quotes": [],
+   "note": ""
+  },
+  "I10": {
+   "code": 1,
+   "quotes": [
+    "No warm-up queries were run."
+   ],
+   "note": ""
+  },
+  "I11": {
+   "code": 0,
+   "quotes": [],
+   "note": "Q4_K_M named; no model file size or bits per weight for it beyond the label '4 bits'."
+  },
+  "I12": {
+   "code": 1,
+   "quotes": [
+    "llama.cpp commit"
+   ],
+   "note": ""
+  },
+  "I13": {
+   "code": 0,
+   "quotes": [],
+   "note": "Output capped at 64 tokens and median answer tokens given; no input token length."
+  }
+ }
+}

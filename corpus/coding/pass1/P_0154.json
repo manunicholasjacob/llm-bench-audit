@@ -1,0 +1,97 @@
+{
+ "doc_id": "P_0154",
+ "stratum": "P",
+ "rank": 154,
+ "key": "W4413865735",
+ "title": "AgroMetLLM: An evapotranspiration and agro-advisory system using localized large language models in resource-constrained edge",
+ "year": 2025,
+ "venue_or_source": "Journal of Agrometeorology",
+ "fulltext_url": "https://journal.agrimetassociation.org/index.php/jam/article/download/3081/1736",
+ "fulltext_version": "venue",
+ "fulltext_sha256": "7d3948dbcb418aff63043585a127c8649e8915408d7cfd55b0c07c09f2be587f",
+ "eligible": true,
+ "exclusion_reason": "",
+ "device_class": "sbc",
+ "accelerator": "cpu",
+ "runtimes": "Ollama v0.9.0",
+ "doc_type": "method_eval",
+ "n_devices": 1,
+ "items": {
+  "I1": {
+   "code": 0,
+   "evidence": "",
+   "location": "searched: thread, core, -t, nthreads, num_threads, affinity, big cores (only 'quad-core' hardware description)"
+  },
+  "I2": {
+   "code": 0,
+   "evidence": "",
+   "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence"
+  },
+  "I3": {
+   "code": 0,
+   "evidence": "",
+   "location": "searched: runs, repeat, trials, times, iterations, averaged over"
+  },
+  "I4": {
+   "code": 0,
+   "evidence": "",
+   "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR (statistics reported concern ET values, not performance)"
+  },
+  "I5": {
+   "code": 0,
+   "evidence": "",
+   "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot (violin plots are of ET values, not latency)"
+  },
+  "I6": {
+   "code": 0,
+   "evidence": "",
+   "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C (temperature hits are weather data)"
+  },
+  "I7": {
+   "code": "NA",
+   "evidence": "",
+   "location": "NA: Raspberry Pi 4B has no battery and no selectable power mode is discussed"
+  },
+  "I8": {
+   "code": 0,
+   "evidence": "",
+   "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, locked"
+  },
+  "I9": {
+   "code": 0,
+   "evidence": "",
+   "location": "searched: background, idle, isolat, pinn, taskset, airplane, other processes, closed apps, quiet"
+  },
+  "I10": {
+   "code": 0,
+   "evidence": "",
+   "location": "searched: warm, cold, first run, load time, cache, preload, discard"
+  },
+  "I11": {
+   "code": 1,
+   "evidence": "the model info bar reports family, parameter count (1.3 B), quantization level (Q8_0) and architecture",
+   "location": "Results and Discussion, p. 323; size 'granite3.1moe1b (1.4GB)' in Materials and Methods, p. 321"
+  },
+  "I12": {
+   "code": 1,
+   "evidence": "A locally-hosted, 4-bit quantized Qwen model ran under the Ollama inference engine (v0.9.0)",
+   "location": "Materials and Methods, Software tools, p. 321"
+  },
+  "I13": {
+   "code": 0,
+   "evidence": "",
+   "location": "searched: prompt, input length, context, tokens, prefill, decode, output length, generated"
+  },
+  "I14": {
+   "code": 1,
+   "evidence": "The AgroMetLLM platform was deployed on a Raspberry Pi 4B-equipped with a quad-core ARM Cortex-A72 processor",
+   "location": "Materials and Methods, Software tools, p. 321"
+  },
+  "I15": {
+   "code": 1,
+   "evidence": "Code availability: https://github.com/ParthaPRay/agrometerology_ ollama_raspberrypi_forecasting",
+   "location": "Back matter, p. 325"
+  }
+ },
+ "coder_notes": "Eligibility is borderline: the only performance numbers are the abstract's advisories 'in 1-2 s', a 3-6W full-load power figure and peak memory 'below the 4GB limit'; no measurement method is described. I2 coded 0 (five LLMs deployed) rather than NA. I11 relies on Q8_0 plus 1.4GB for granite; other models are only '4-bit quantized' with MB sizes."
+}

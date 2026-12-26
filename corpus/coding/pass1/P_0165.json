@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0165",
+  "stratum": "P",
+  "rank": 165,
+  "key": "W7241956415",
+  "title": "EdgeNano: real-time task planning for lightweight language models driven by counterfactual distillation",
+  "year": 2026,
+  "venue_or_source": "",
+  "fulltext_url": "",
+  "fulltext_version": "",
+  "fulltext_sha256": "",
+  "eligible": false,
+  "exclusion_reason": "C5: no free full text found (searched venue/DOI landing page, OpenAlex and Semantic Scholar OA fields, arXiv API by title, web search for author copy)",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "SPIE proceedings (DOI 10.1117/12.3136538), closed (S2 and OpenAlex: CLOSED); no arXiv or author copy found for EdgeNano."
+}

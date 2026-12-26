@@ -1,0 +1,97 @@
+{
+  "doc_id": "A_0090",
+  "stratum": "A",
+  "rank": 90,
+  "key": "W7163214771",
+  "title": "Benchmarking Local LLMs for Natural-Language-to-SQL Querying in Biopharmaceutical Manufacturing: An Empirical Benchmark on Consumer-Grade Hardware",
+  "year": 2026,
+  "venue_or_source": "arXiv",
+  "fulltext_url": "https://arxiv.org/pdf/2606.01338",
+  "fulltext_version": "arxiv v2",
+  "fulltext_sha256": "e6b7b0bca2c3e5bd6b0a85e0acf177183bdfc916e2a56eb3e03da80f16372b9d",
+  "eligible": true,
+  "exclusion_reason": "",
+  "device_class": "laptop_desktop",
+  "accelerator": "mixed",
+  "runtimes": "Ollama (CPU-primary with partial GPU offload)",
+  "doc_type": "benchmark_study",
+  "n_devices": 1,
+  "items": {
+    "I1": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: thread, core, -t, nthreads, num_threads, affinity, big cores (only CPU spec '6 cores / 12 threads'; threads used not stated)"
+    },
+    "I2": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: random, interleav, order, alternat, counterbalanc, drift, sequence (order stated as fixed and models run sequentially; no randomisation or drift check)"
+    },
+    "I3": {
+      "code": 1,
+      "evidence": "Each model was run once per question; no repeated sampling was performed at temperature 0.1, which produces near-deterministic output.",
+      "location": "Sec. 3.8 step 2"
+    },
+    "I4": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: std, standard deviation, ±, +/-, error bar, confidence, interval, variance, IQR (Wilson CIs only for compliance/hallucination rates, not TPS/TTFT)"
+    },
+    "I5": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: p90, p95, p99, percentile, tail, CDF, distribution, box plot (mean TTFT only)"
+    },
+    "I6": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: therm, temperature, cool, fan, heatsink, throttl, °C (temperature hits are sampling temperature)"
+    },
+    "I7": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: battery, charg, plugged, power mode, power plan, power saving, AC, performance mode"
+    },
+    "I8": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: frequency, GHz, MHz, governor, DVFS, clock, turbo (only nominal 2.60 GHz CPU and 2667 MHz RAM specs)"
+    },
+    "I9": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: background, idle, isolat, pinn, taskset, other processes, closed apps, quiet"
+    },
+    "I10": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: warm, cold, first run, load time, cache, preload, discard, keep_alive"
+    },
+    "I11": {
+      "code": 1,
+      "evidence": "Q4_K_M quantisation for Qwen/Llama/Mistral; Q4_0 for Meditron. ... models range from 3.8 GB to 4.9 GB in their quantised on-disk form",
+      "location": "Table 3 caption; Sec. 3.3 note; Table 2 (Size (GB) per model)"
+    },
+    "I12": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: version, v0., commit, release, build (Ollama reference says 'Version used: latest, May 2026'; no version number)"
+    },
+    "I13": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: prompt, input length, context, tokens, prefill, decode, output length, generated (context-window sizes and a <1,000-token truncated schema prompt stated; output length not stated)"
+    },
+    "I14": {
+      "code": 0,
+      "evidence": "",
+      "location": "searched: laptop model, Dell, HP, Lenovo, ASUS, Intel Core, GTX (CPU i7-9750H and GTX 1650 named; laptop model not stated, also not in linked hardware_profile.md)"
+    },
+    "I15": {
+      "code": 1,
+      "evidence": "anonymised benchmark results (benchmark_results.json) are available in the project repository at https://github.com/sbhetwal11/Benchmarki ng-Local-Large-Language-Models-for-Natural-Language-to-SQL.",
+      "location": "Data Availability Statement"
+    }
+  },
+  "coder_notes": "Checked the cited benchmark/hardware_profile.md in the linked repo: no laptop model or Ollama version there either. Inference described as primarily CPU with partial GTX 1650 offload, so accelerator coded mixed."
+}

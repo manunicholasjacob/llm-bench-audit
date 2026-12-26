@@ -1,0 +1,21 @@
+{
+  "doc_id": "P_0263",
+  "stratum": "P",
+  "rank": 263,
+  "key": "W7163405438",
+  "title": "OfflineRealtimeTranslator: A fully offline android application for Russian-to-Chinese simultaneous interpretation using on-device LLM inference",
+  "year": 2026,
+  "venue_or_source": "SoftwareX",
+  "fulltext_url": "",
+  "fulltext_version": "",
+  "fulltext_sha256": "",
+  "eligible": false,
+  "exclusion_reason": "C5-blocked: open access but automated retrieval blocked by a bot check",
+  "device_class": "",
+  "accelerator": "",
+  "runtimes": "",
+  "doc_type": "",
+  "n_devices": 0,
+  "items": {},
+  "coder_notes": "Gold OA (CC BY) at sciencedirect.com/science/article/pii/S2352711026002566/pdf; scripted fetch of PDF and article page returned HTTP 403 with a captcha/'Are you a robot' page. No arXiv copy (title search) and no repository copy in Unpaywall/OpenAlex; web search found no author copy."
+}
