@@ -2,31 +2,31 @@
  "totals": {
   "pos_confirmed": 126,
   "pos_unconfirmed": 9,
-  "neg_confirmed": 362,
-  "neg_exception": 232,
-  "neg_resolved": 231,
-  "na": 51,
-  "scored_cells": 729,
-  "confirmed": 488
+  "neg_confirmed": 364,
+  "neg_exception": 234,
+  "neg_resolved": 234,
+  "na": 47,
+  "scored_cells": 733,
+  "confirmed": 490
  },
  "by_item": {
   "I1": {
-   "n": 39,
+   "n": 43,
    "pos_confirmed": 9,
    "pos_unconfirmed": 3,
-   "neg_confirmed": 22,
-   "neg_exception": 5,
-   "neg_resolved": 5,
-   "na": 21,
-   "prev_all": 0.3076923076923077,
-   "prev_confirmed_subset": 0.2903225806451613,
+   "neg_confirmed": 24,
+   "neg_exception": 7,
+   "neg_resolved": 7,
+   "na": 17,
+   "prev_all": 0.27906976744186046,
+   "prev_confirmed_subset": 0.2727272727272727,
    "ci_confirmed": [
-    0.16095800079274927,
-    0.4659232947267443
+    0.15067440813206434,
+    0.44217559142060436
    ],
-   "n_confirmed_subset": 31,
-   "lower_bound": 0.23076923076923078,
-   "upper_bound": 0.4358974358974359
+   "n_confirmed_subset": 33,
+   "lower_bound": 0.20930232558139536,
+   "upper_bound": 0.4418604651162791
   },
   "I2": {
    "n": 58,
@@ -52,7 +52,7 @@
    "pos_unconfirmed": 0,
    "neg_confirmed": 23,
    "neg_exception": 20,
-   "neg_resolved": 19,
+   "neg_resolved": 20,
    "na": 0,
    "prev_all": 0.2833333333333333,
    "prev_confirmed_subset": 0.425,

@@ -1,11 +1,10 @@
 doc_id,item,cause,rule_applied
-A_0060,I10,two-column text interleaves the span with a neighbouring line,kept: a phrase search of the saved text finds the statement (verify/SPAN_CHECK.md)
-A_0083,I1,"two-column text interleaves the span (""there- work-dispatch"")",kept: a phrase search of the saved text finds the statement (verify/SPAN_CHECK.md)
-A_0097,I7,"hyphenation across a line break (""Jet-/son"")",kept: a phrase search of the saved text finds the statement (verify/SPAN_CHECK.md)
-A_0099,I11,table cells extracted out of order,kept: a phrase search of the saved text finds the statement (verify/SPAN_CHECK.md)
-A_0108,I12,list layout split across columns,kept: a phrase search of the saved text finds the statement (verify/SPAN_CHECK.md)
-P_0067,I4,table cells with a plus-minus sign that the text extraction mangles,kept: a phrase search of the saved text finds the statement (verify/SPAN_CHECK.md)
-P_0067,I6,"hyphenation across a line break (""ther-/mal"")",kept: a phrase search of the saved text finds the statement (verify/SPAN_CHECK.md)
-P_0157,I1,two-column text interleaves the span,kept: a phrase search of the saved text finds the statement (verify/SPAN_CHECK.md)
-P_0212,I11,"two-column text interleaves the span (""zation requires 7.5GB"")",kept: a phrase search of the saved text finds the statement (verify/SPAN_CHECK.md)
-P_0233,I1,two-column text interleaves the span,kept: a phrase search of the saved text finds the statement (verify/SPAN_CHECK.md)
+A_0060,I10,two-column text interleaves the span with a neighbouring line,kept: a phrase search of the saved text finds the statement
+A_0083,I1,"two-column text interleaves the span (""there- work-dispatch"")",kept: a phrase search of the saved text finds the statement
+A_0097,I7,"hyphenation across a line break (""Jet-/son"")",kept: a phrase search of the saved text finds the statement
+A_0099,I11,table cells extracted out of order,kept: a phrase search of the saved text finds the statement
+A_0108,I12,list layout split across columns,kept: a phrase search of the saved text finds the statement
+P_0067,I4,table cells with a plus-minus sign that the text extraction mangles,kept: a phrase search of the saved text finds the statement
+P_0067,I6,"hyphenation across a line break (""ther-/mal"")",kept: a phrase search of the saved text finds the statement
+P_0157,I1,two-column text interleaves the span,kept: a phrase search of the saved text finds the statement
+P_0233,I1,two-column text interleaves the span,kept: a phrase search of the saved text finds the statement

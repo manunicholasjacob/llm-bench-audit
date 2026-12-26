@@ -1716,3 +1716,4 @@ P_0307,I3,2,I3,75 times,clinical pathway is approximately 75 times more energy e
 P_0344,I3,1,I3,"averaged
 over",Each result is averaged over all real queries in,VAGUE,Averages over distinct queries; no number of repeated runs is given.
 A_0083,I3,1,I3,averaged over,"Each point is averaged over 1024 GEMM runs, with",SERVER,"Out-of-scope part of the document (rule R1): a standalone matrix-multiplication microbenchmark, not language-model inference."
+A_0054,I1,1,I1,two core,"FedSpine employs two core strategies, i.e., shows the",SENSE,"""Two core strategies"" are design components of the method, not processor cores."

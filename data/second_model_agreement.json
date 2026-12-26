@@ -165,7 +165,7 @@
  },
  "disagreements": 26,
  "disagreements_changed": 9,
- "changed_total": 15,
+ "changed_total": 17,
  "zeros_before": 589,
  "zeros_read_as_one": 13,
  "zeros_changed_to_one": 3,
@@ -179,7 +179,7 @@
  "either_counts": {
   "I1": [
    12,
-   39
+   43
   ],
   "I2": [
    0,

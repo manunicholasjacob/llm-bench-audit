@@ -64,7 +64,7 @@ A_0049,I10,1,confirmed,"Unless otherwise specified, target-model [...] weights a
 A_0049,I11,0,resolved,
 A_0049,I12,0,confirmed,
 A_0049,I13,0,resolved,
-A_0053,I1,0,resolved,
+A_0053,I1,NA,na,
 A_0053,I2,0,confirmed,
 A_0053,I3,1,confirmed,We report the average of three consecutive timed runs for the following metrics:
 A_0053,I4,0,confirmed,
@@ -77,7 +77,7 @@ A_0053,I10,1,confirmed,"each benchmark run was preceded by a ""warmup"" phase co
 A_0053,I11,0,resolved,
 A_0053,I12,1,confirmed,we utilized TensorRT-LLM v1.1.0 [9] on the Nvidia platform and MLX v0.30.6 [6] on Apple Silicon
 A_0053,I13,1,confirmed,"Short (≈16 tokens), Medium (≈300 tokens), and Long (≈496 tokens). [...] all benchmarks were configured to produce a fixed output length of 256 tokens"
-A_0054,I1,NA,na,
+A_0054,I1,0,resolved,
 A_0054,I2,0,confirmed,
 A_0054,I3,0,resolved,
 A_0054,I4,0,resolved,
@@ -144,7 +144,7 @@ A_0074,I12,1,confirmed,"For serving, we use the same vLLM (vLLM Team, 2026) 0.17
 A_0074,I13,0,confirmed,
 A_0083,I1,1,unconfirmed,"AMD Ryzen™ AI 9 HX 370 use two work-dispatch threads, while the larger AMD Ryzen™ AI Max+ 395 uses three."
 A_0083,I2,0,confirmed,
-A_0083,I3,0,exception,
+A_0083,I3,0,resolved,
 A_0083,I4,0,confirmed,
 A_0083,I5,0,confirmed,
 A_0083,I6,1,confirmed,"the sustained-power regime, where the SoC has moved past short-lived turbo behavior and settles into a lower steady-state throughput under thermal and power"
@@ -181,7 +181,7 @@ A_0090,I10,0,confirmed,
 A_0090,I11,1,confirmed,Q4_K_M quantisation for Qwen/Llama/Mistral; Q4_0 for Meditron. ... models range from 3.8 GB to 4.9 GB in their quantised on-disk form
 A_0090,I12,0,resolved,
 A_0090,I13,0,confirmed,
-A_0093,I1,NA,na,
+A_0093,I1,0,confirmed,
 A_0093,I2,0,resolved,
 A_0093,I3,0,resolved,
 A_0093,I4,0,resolved,
@@ -324,7 +324,7 @@ G_0024,I10,0,confirmed,
 G_0024,I11,0,confirmed,
 G_0024,I12,1,confirmed,pip install mlc_llm_adreno_cpu-0.1.dev0-cp38-cp38-manylinux_2_28_x86_64.whl
 G_0024,I13,1,confirmed,Decode (toks/sec) for 100 | Encode for 256 prompt
-G_0027,I1,NA,na,
+G_0027,I1,0,resolved,
 G_0027,I2,0,confirmed,
 G_0027,I3,0,confirmed,
 G_0027,I4,0,confirmed,
@@ -433,7 +433,7 @@ P_0060,I10,1,confirmed,Note that the model loading time is not counted in the to
 P_0060,I11,0,resolved,
 P_0060,I12,0,resolved,
 P_0060,I13,1,confirmed,all models are fed with the same text prompt (41 tokens) and generate the response with the same length (stops at the 64th token)
-P_0065,I1,NA,na,
+P_0065,I1,0,resolved,
 P_0065,I2,0,confirmed,
 P_0065,I3,0,confirmed,
 P_0065,I4,0,confirmed,
@@ -732,7 +732,7 @@ P_0307,I10,1,confirmed,"sampling the GPU board power at 1 Hz using the NVIDIA Ma
 P_0307,I11,NA,na,
 P_0307,I12,0,resolved,
 P_0307,I13,0,confirmed,
-P_0308,I1,NA,na,
+P_0308,I1,0,confirmed,
 P_0308,I2,0,confirmed,
 P_0308,I3,1,confirmed,Table IV reports 10-run mean latency for 100-token sequences at 37.5% sparsity.
 P_0308,I4,0,resolved,

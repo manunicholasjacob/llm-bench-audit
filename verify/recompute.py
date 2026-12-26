@@ -28,7 +28,6 @@ for s, q in (("P", 30), ("A", 20), ("G", 10)):
 first = {d["doc_id"]: {i: str(d["items"][i]["code"]) for i in I} for d in docs}
 code = {d: dict(v) for d, v in first.items()}
 rec = list(csv.DictReader(open(R / "data/reconciliation.csv", encoding="utf-8")))
-prior = {}
 for r in rec:
     if r["item"] in I:
         assert first[r["doc_id"]][r["item"]] == r["pass1"], r
@@ -71,12 +70,18 @@ def agree(a, b):
 a = agree(first, sec)
 chk("first pass vs second model, %", a[0], "SmFirstPct")
 chk("first pass vs second model, kappa", a[1], "SmFirstK")
-late = [r for r in rec if r["source"].startswith(("second-model recode", "codebook check"))]
+prior = {r["doc_id"]: r for r in csv.DictReader(open(R / "data/codes_before_recode.csv", encoding="utf-8"))}
+late = [(d, i) for d in code for i in I if code[d][i] != prior[d][i]]
 chk("codes changed after the recode", len(late), "SmChanged")
+logged = {(r["doc_id"], r["item"]) for r in rec if r["source"].startswith(("second-model recode", "codebook check", "processor rule"))}
+assert set(late) <= logged, "a change after the recode has no logged reason"
 ch = Counter((r["pass1"], r["final"]) for r in rec if r["item"] in I and r["pass1"] != r["final"])
 chk("1 to 0", ch["1", "0"], "CorrOneZero")
 chk("0 to 1", ch["0", "1"], "CorrZeroOne")
 chk("to NA", sum(v for (_, b), v in ch.items() if b == "NA"), "CorrNA")
+chk("NA to 0", ch["NA", "0"], "CorrFromNA")
+chk("thread count stated", sum(code[d]["I1"] == "1" for d in code), "POnek")
+chk("thread count applicable", sum(code[d]["I1"] != "NA" for d in code), "POnen")
 
 
 def tail(i, r, t=F(1, 10)):

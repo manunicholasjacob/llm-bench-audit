@@ -30,7 +30,7 @@
  "median_completeness_reaches_one_third": {
   "current_median": 0.16025641025641024,
   "flips_needed": 37,
-  "share_of_zero_cells": 0.06228956228956229
+  "share_of_zero_cells": 0.061872909698996656
  },
  "peer_vs_preprint_flips_to_p05": {
   "I1": 4,

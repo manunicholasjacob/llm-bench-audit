@@ -1,0 +1,15 @@
+[
+ {
+  "doc_id": "A_0054",
+  "item": "I1",
+  "verdict": "stays_0",
+  "evidence": "",
+  "sentences": [
+   {
+    "n": 1,
+    "decision": "SENSE",
+    "reason": "\"Two core strategies\" are design components of the method, not processor cores."
+   }
+  ]
+ }
+]

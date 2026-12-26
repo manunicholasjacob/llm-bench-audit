@@ -9,7 +9,7 @@ with evidence attached to every code.
     pip install -r requirements.txt
     python check.py
 
-This takes under a minute. It reruns the analysis in a temporary directory, compares every generated value and table with
+This takes one to three minutes. It reruns the analysis in a temporary directory, compares every generated value and table with
 the ones in the paper (`expected/`), and runs separate recomputations. It ends with `PASS` or a list of failures.
 
 ## How the documents were coded
@@ -23,6 +23,7 @@ settled the differences by rereading the passages against the codebook. Every ch
 
 | Path | Content |
 |---|---|
+| `CHANGES.md` | What changed between versions |
 | `PROTOCOL.md`, `CODEBOOK.md` | Search, selection and coding rules, with dated changes |
 | `corpus/order_*.csv`, `corpus/frame_*.csv` | Sampling frames in their random order |
 | `corpus/screening_log.csv` | Decision and reason for every record screened |
@@ -43,7 +44,8 @@ preprint, G vendor or community) and the position in the random order.
 ## What is not included
 
 - **Full texts.** They belong to their publishers. Each coding record gives the URL and the SHA-256 of the text that was
-  coded (LF line endings).
+  coded. Hashes are for LF line endings, except G_0009, G_0011, G_0013, G_0024, G_0027 and G_0030, which are for the file
+  as saved.
 - **Abstracts and raw API responses.** The frames list identifiers, titles and links; `corpus/search.py` holds the
   queries.
 - **Longer passages.** Evidence spans are at most about 25 words, and matches carry up to four words on each side.
@@ -60,4 +62,4 @@ their authors and publishers and are included for verification only.
 
 ## Citation
 
-Please cite the archived copy: https://doi.org/10.5281/zenodo.25665699. See `CITATION.cff`.
+Please cite the archived copy: https://doi.org/10.5281/zenodo.25665698 (all versions). See `CITATION.cff`.

@@ -125,3 +125,11 @@ document is singled out as an example of poor practice.
    and I4): the repetitions and error bars belong to a standalone matrix-multiplication microbenchmark. Ten cells that the
    codebook leaves open keep their code (data/ambiguous_cells.csv). Reading the seven codes of 1 among them as 0 moves the
    median from 16.0% to 15.4%.
+12. 26 Dec 2026. The codebook allows NA for the thread count only when every reported number runs on a GPU or an NPU. That
+   condition had been read in two ways when the document does not say which processor ran the model. It is now written out as
+   rule R6 and was applied to all 60 documents. Three codes changed from NA to 0 (A_0054, A_0093, P_0308), two earlier changes
+   from 0 to NA were withdrawn (G_0027, P_0065), and one code changed from 0 to NA because its CPU stages belong to
+   out-of-scope hardware (A_0053). Thread count is stated in 12 of 43 documents instead of 12 of 39. The median document still
+   states 16.0% and 52 of 60 documents still state fewer than one third. Reading the eight documents that name a Jetson or a
+   laptop without the processor as NA instead gives 12 of 35, with the same median and the same 52. A_0031 is listed in
+   data/ambiguous_cells.csv.

@@ -123,7 +123,7 @@ Logged in PROTOCOL.md (Deviations) and data/reconciliation.csv.
 Added 26 Dec 2026 (version 1.2), after the second-model recode:
 
 - R5. For I3, a count of distinct prompts, queries or samples is not a count of repeated runs. A stated count of one run
-  is 1. The broader reading is reported as a sensitivity.
+  is 1. The number of documents in which either model coded a repetition is reported as a sensitivity.
 - I7: a statement that the device ran from a lab bench supply is 1.
 - I11: a size with a bare "INT8" or "4-bit" label is 0; the exact scheme is needed.
 
@@ -133,3 +133,9 @@ Added 26 Dec 2026 (version 1.3), after a check of the doubtful codes:
   generative language model. A standalone microbenchmark in the same document, such as repeated matrix multiplications,
   does not count. A step of a model run (loading, attention, a predictor) is not covered by this rule and keeps its code.
 - Cells whose code this codebook leaves open are listed in data/ambiguous_cells.csv with the other reading.
+
+Added 26 Dec 2026 (version 1.4):
+
+- R6. For I1, NA needs a statement that every eligible number ran on a GPU or an NPU: the processing unit, or a backend or
+  runtime that runs only there. When the document does not say which processor ran the model, the code is 0. CPU stages
+  that belong to out-of-scope hardware do not count (rule R1).

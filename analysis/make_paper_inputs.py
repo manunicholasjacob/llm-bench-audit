@@ -96,6 +96,10 @@ def main(out):
     N["NeligCoded"] = sum(r["eligible"] == "True" for r in ft)
     lastrank = {s: max(int(r["rank"]) for r in sample if r["stratum"] == s) for s in "PAG"}
     N["LastP"], N["LastA"], N["LastG"] = lastrank["P"], lastrank["A"], lastrank["G"]
+    # records at or before the rank where each quota was met, and candidates past it that were not examined
+    N["NtoQuota"] = sum(int(r["rank"]) <= lastrank[r["stratum"]] for r in scr)
+    N["NpastQuota"] = N["Ncand"] - N["Nfulltext"]
+    N["NexTitle"] = N["Nscreened"] - N["Ncand"]
     N["Fisherminp"] = f"{min(res['fisher_pr_vs_pp'].values()):.2f}"
 
     def v(hid, nd=1, scale=1.0, absval=False):
@@ -252,12 +256,14 @@ def main(out):
     N["RecDoc"], N["RecN"] = gt["recall_doc"]
     N["RecQuote"] = gt["recall_quote"][0]
     N["RecMiss"] = f"{100 * (1 - gt['recall_doc'][0] / gt['recall_doc'][1]):.0f}"
+    N["RecQuoteMiss"] = f"{100 * (1 - gt['recall_quote'][0] / gt['recall_quote'][1]):.0f}"
     N["WdRej"], N["WdTot"] = (f"{v:,}" for v in gt["wrong_doc_rejected"])
     rec_rows = list(csv.DictReader(open(ROOT / "data" / "reconciliation.csv", encoding="utf-8")))
     sc = {f"I{i}" for i in range(1, 14)}
     N["CorrOneZero"] = sum(r["item"] in sc and r["pass1"] == "1" and r["final"] == "0" for r in rec_rows)
     N["CorrZeroOne"] = sum(r["item"] in sc and r["pass1"] == "0" and r["final"] == "1" for r in rec_rows)
     N["CorrNA"] = sum(r["item"] in sc and r["final"] == "NA" and r["pass1"] != "NA" for r in rec_rows)
+    N["CorrFromNA"] = sum(r["item"] in sc and r["pass1"] == "NA" and r["final"] == "0" for r in rec_rows)
     N["Nread"] = N["Nfulltext"] - N["ExFive"] - N["ExFiveB"]
     N["Nunread"] = N["ExFive"] + N["ExFiveB"]
     sim = json.loads((ROOT / "data" / "miss_simulation.json").read_text())
@@ -285,6 +291,8 @@ def main(out):
     N["SmDis"], N["SmDisChanged"], N["SmChanged"] = sm["disagreements"], sm["disagreements_changed"], sm["changed_total"]
     N["SmZeroOne"], N["SmZeros"] = sm["zeros_read_as_one"], sm["zeros_before"]
     N["SmZeroPct"] = f"{100 * sm['zeros_read_as_one'] / sm['zeros_before']:.0f}"
+    N["SmZeroChanged"] = sm["zeros_changed_to_one"]
+    N["SmZeroChangedPct"] = f"{100 * sm['zeros_changed_to_one'] / sm['zeros_before']:.1f}"
     N["SmMedian"], N["SmEither"] = pct(sm["median"]["second_model"]), pct(sm["median"]["either_model"])
     N["SmEightK"] = f"{sm['corrected']['items']['I8']['kappa']:.2f}"
     N["SmThreeK"] = f"{sm['corrected']['items']['I3']['kappa']:.2f}"
@@ -395,12 +403,13 @@ def main(out):
         for r in sorted(sample, key=lambda r: (r["stratum"], int(r["rank"]))):
             url = r["fulltext_url"]
             m = re.search(r"arxiv\.org/(?:abs|pdf|html)/(\d{4}\.\d{4,5})", url)
-            ident = f"arXiv:{m.group(1)}" if m else url
+            ident = (f"\\href{{https://arxiv.org/abs/{m.group(1)}}}{{\\nolinkurl{{arXiv:{m.group(1)}}}}}" if m
+                     else f"\\url{{{url}}}")
             title = esc(r["title"])
             if len(title) > 95:
                 title = title[:92].rsplit(" ", 1)[0] + "..."
             fh.write(f"{r['doc_id'].replace('_', '-')} & {title} & {esc(r['venue_or_source'])[:38]} & {r['year']} & "
-                     f"\\url{{{ident}}} \\\\\n")
+                     f"{ident} \\\\\n")
     print("wrote", out)
 
 
