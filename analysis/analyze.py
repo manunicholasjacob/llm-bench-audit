@@ -24,8 +24,8 @@ ITEMS = [f"I{i}" for i in range(1, 16)]
 LABEL = {"I1": "Thread count", "I2": "Run order", "I3": "Repetitions", "I4": "Dispersion",
          "I5": "Latency distribution", "I6": "Thermal state", "I7": "Power source or mode",
          "I8": "Frequency or governor", "I9": "Background load", "I10": "Warm-up or cold state",
-         "I11": "Quantization bytes", "I12": "Runtime version", "I13": "Prompt and output length",
-         "I14": "Hardware identity", "I15": "Artifact"}
+         "I11": "Quantization format and size", "I12": "Runtime version", "I13": "Prompt and output length",
+         "I14": "Device and processor", "I15": "Code or data linked"}
 SCORED = ITEMS[:13]  # I14 and I15 are descriptive (CODEBOOK.md)
 
 

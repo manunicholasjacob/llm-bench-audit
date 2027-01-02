@@ -1,9 +1,9 @@
-"""Recompute the measured effects of Table S2 from the raw files in evidence/data and compare them with
+"""Recompute the measured effects of Table S6 from the raw files in evidence/data and compare them with
 evidence/hazard_magnitudes.csv and evidence/extra_effects.csv.
 
     python evidence/table_s2.py
 
-Standard library only. The two rows marked "prose only" in Table S2 (H6) have no raw data and are not recomputed.
+Standard library only. The two rows marked "prose only" in Table S6 (H6) have no raw data and are not recomputed.
 """
 import csv
 import glob

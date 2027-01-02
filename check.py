@@ -5,7 +5,7 @@
 1. Checks every file against SHA256SUMS.
 2. Copies the folder to a temporary directory, reruns the analysis there and compares every generated value and table
    with expected/ (the inputs the paper was typeset from).
-3. Runs the separate recomputations: headline numbers, overturning counts, miss-rate simulation, Table S2.
+3. Runs the separate recomputations: headline numbers, overturning counts, miss-rate simulation, Table S6.
 
 The quote check, the search-list check and the wrong-document test read the full texts, which are not redistributed.
 Their recorded outcomes (data/mechanical_cells.csv, data/gate_tests.json) are used as they are; README.md says how to
@@ -72,8 +72,14 @@ with tempfile.TemporaryDirectory() as tmp:
     report("ALL MATCH" in r.stdout, "separate recomputation of the overturning counts")
     r = run("verify/miss_simulation_check.py")
     report(r.returncode == 0, "separate miss-rate simulation: " + (r.stdout.strip().splitlines() or ["no output"])[-1])
+    report(run("rules/make_rules_tables.py").returncode == 0 and body(W / "rules" / "RULES_EVIDENCE.md") == body(ROOT / "rules" / "RULES_EVIDENCE.md"),
+           "rules/RULES_EVIDENCE.md reproduced from the entries")
+    (W / "gap").mkdir()
+    report(run("analysis/rule_gap.py", "gap").returncode == 0
+           and (W / "gap" / "gap.json").read_text("utf-8") == (ROOT / "expected" / "gap.json").read_text("utf-8"),
+           "comparison with the rules and two-way error simulation reproduced")
     r = run("evidence/table_s2.py")
-    report("differences: 0" in r.stdout, f"Table S2: {r.stdout.count('ok  ')} effects recomputed from raw data")
+    report("differences: 0" in r.stdout, f"Table S6: {r.stdout.count('ok  ')} effects recomputed from raw data")
     v = dict(re.findall(r"\\newcommand\{\\(\w+)\}\{([^}]*)\}", (ROOT / "expected" / "numbers.tex").read_text("utf-8")))
 
 print()

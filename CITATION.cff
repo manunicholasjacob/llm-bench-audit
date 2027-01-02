@@ -6,9 +6,9 @@ authors:
   - family-names: Jacob
     given-names: Manu Nicholas
     affiliation: Independent Researcher
-version: 1.0.1
+version: 1.1.0
 doi: 10.5281/zenodo.25665698
-date-released: 2026-12-26
+date-released: 2027-01-02
 repository-code: https://github.com/manunicholasjacob/llm-bench-audit
 license:
   - MIT

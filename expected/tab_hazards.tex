@@ -5,19 +5,19 @@ H2 & Run order and drift & 17.8\% median & ascending vs descending sweep, one sw
  &  & 14.3\% & drift of one identical reference cell within a session & i7-12700H, LLM & R1 \\
  &  & 0.17\% & same order test, largest of 4 thread counts (no order effect) & Raspberry Pi 5, LLM & R1 \\
 H3 & Spread & CV 0.29 vs 0.17 & between-seed CV of mean latency vs within-run CV (medians over 16 groups) & RTX 3050 Laptop, CNN & R2 \\
- &  & 12.8\% vs 2.4\% & idle power across five days vs within one day; latency of the same cells moved 0.12 to 1.26\% & Raspberry Pi 5, idle power & R3 \\
+ &  & 12.8\% vs 2.4\% & idle power across five jobs on three dates vs within one job; latency of the same cells moved 0.12 to 1.26\% & Raspberry Pi 5, idle power & R3 \\
 H4 & Run-to-run tails & CV 61.6\% vs 5.36\% & run-to-run CV of p95, background jobs vs clean (median of 9 cells) & i7-12700H, CNN & R2 \\
 H5 & Thermal & 1.98$\times$ median (max 3.93$\times$) & throughput spread across seeds started inside a temperature gate (20 cells) & RTX 3050 Laptop, CNN & R2 \\
- &  & 1.22$\times$ median, 38$\times$ worst & worst-tenant p99, same configuration, runs entered at different temperatures (46 repeat groups) & Raspberry Pi 5, CNN & R4 \\
+ &  & 1.22$\times$ median, 38$\times$ worst & worst-tenant p99, largest vs smallest over repeat runs of one configuration (46 groups); in the worst group these two runs started at 55 and 48 \textdegree C & Raspberry Pi 5, CNN & R4 \\
 H6 & Power source & about 45\% (prose only) & SM clock fall over a sweep on battery & RTX 3050 Laptop & R2 \\
- &  & 32\% (prose only) & read bandwidth with background compilation on an idle, charging phone & Galaxy M21 & R10 \\
+ &  & 32\% (prose only) & read bandwidth with a background compilation job running & Galaxy M21 & R10 \\
 H7 & Governor & 0.31\% sustained; duty-cycled median 4.6\% / 2.1\% & on-demand / schedutil vs pinned clock; worst duty-cycled cells 24\% (on-demand) and 49\% (schedutil) & Raspberry Pi 5, CNN & R3 \\
 H8 & Background load & 5.1$\times$ slower & one spinning process, 4 decode threads (3 threads: 0.3\%) & Raspberry Pi 5, LLM & R1 \\
  &  & 84\% lower & two CPU-hog processes, default OpenMP spin-wait (24\% with spin-wait off) & Raspberry Pi 5, LLM & R5 \\
  &  & 2.5\% median & power sampler running beside 4-thread inference (range 0.79 to 3.23\%, 9 models) & Raspberry Pi 5, CNN & R3 \\
 H9 & Cold vs warm & 12.2$\times$ median & first wake with page cache dropped vs warm steady state (range 4.81 to 22.53$\times$, 12 models; per-model summaries) & Raspberry Pi 5, CNN & R6 \\
  &  & 1.03$\times$ / 5.8$\times$ & first inference after load / session creation from cold cache (medians) & Raspberry Pi 5, CNN & R6 \\
-H10 & Quanti\-zation bytes & 42\% & share of streamed bytes in the Q8\_0 output head of a file labelled IQ4\_XS & Qwen2.5-0.5B & R7 \\
+H10 & Quantization format and size & 42\% & share of streamed bytes in the Q8\_0 output head of a file labelled IQ4\_XS & Qwen2.5-0.5B & R7 \\
  &  & 21 of 168 & block weight tensors stored as IQ4\_XS (120 as IQ4\_NL, 27 as Q5 types) & Qwen2.5-0.5B & R7 \\
  &  & 51\% & implied-bandwidth gap between two formats with equal tokens/s (within 2\%), 2 threads, tokens/s times file size & i7-12700H E-cores, LLM & R7 \\
 H11 & Runtime configuration & 1.43$\times$ to 1.61$\times$ & forcing the other llama.cpp CUDA kernel path, batch 8 (four datacenter GPUs outside scope: 0.32 to 1.49$\times$) & RTX 3050 Laptop, LLM & R8 \\

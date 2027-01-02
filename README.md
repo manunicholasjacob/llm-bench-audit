@@ -1,8 +1,9 @@
 # llm-bench-audit
 
-Data and code for "Checkable model-made codes for literature audits, with a worked example on on-device LLM
-benchmarks": 60 reports of on-device language-model performance (2024 to 2026), coded for 13 measurement conditions,
-with evidence attached to every code.
+Data and code for "Do on-device language-model benchmarks state the conditions that benchmark rules cover? An audit of 60
+reports against six rule sets": 60 reports of on-device language-model performance (2024 to 2026), coded for 13
+measurement conditions with evidence attached to every code, and the entries of six published rule sets for the same
+conditions.
 
 ## Check the numbers
 
@@ -17,7 +18,7 @@ the ones in the paper (`expected/`), and runs separate recomputations. It ends w
 Large language models did the coding. Claude Opus 5.5 coded every document from its full text and repeated 12 of them
 without access to the first codes. Claude Sonnet 5.6 then coded all 60 without seeing any earlier code. Claude Opus 5.6
 settled the differences by rereading the passages against the codebook. Every change is logged with its reason in
-`data/reconciliation.csv`.
+`data/reconciliation.csv`. Claude Opus 5.6 also read the benchmark rules and made the entries in `rules/`.
 
 ## Contents
 
@@ -31,11 +32,14 @@ settled the differences by rereading the passages against the codebook. Every ch
 | `corpus/exceptions/` | Reason given for every search match on a code of 0 |
 | `data/codes_final.csv` | Final codes, one row per document |
 | `data/reconciliation.csv` | Every change from the first pass, with reason |
+| `data/quantization_named.csv` | Format or bit width named by each of the 31 documents coded 0 for quantization (read by Claude Opus 5.6) |
 | `data/ambiguous_cells.csv` | Codes the codebook leaves open, with the other reading |
 | `data/search_terms.json` | Search patterns per item |
 | `data/exception_sentences.csv` | Each match with a few words of context and its reason |
 | `analysis/`, `verify/` | Analysis scripts and separately written recomputations |
-| `evidence/` | Raw measurements behind Table S2, and `table_s2.py`, which recomputes them |
+| `analysis/rule_gap.py` | Reports against the conditions that rules require to be reported, and the two-way error simulation (Sections 4.2 and 4.4) |
+| `rules/` | Entries of six rule sets for the 13 conditions with sections and links, the script that holds them, and the record of a second reading |
+| `evidence/` | Raw measurements behind Table S6, and `table_s2.py`, which recomputes them |
 | `expected/` | Values and tables as used in the paper |
 
 Codes are 1 (stated), 0 (not stated) or NA (not applicable). Document identifiers give the frame (P peer-reviewed, A

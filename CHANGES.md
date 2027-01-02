@@ -1,6 +1,25 @@
 # Changes
 
-## 1.0.1
+## 1.1.0 (2 January 2027)
+
+- `rules/`: new. Entries of six published rule sets for the 13 conditions, and the record of a second reading.
+- `analysis/rule_gap.py`: new. Audited reports against the conditions that a rule set requires to be reported, and a
+  simulation of coding errors in both directions.
+- `data/quantization_named.csv`: new. What each of the 31 documents coded 0 for quantization does name (format or bit width).
+- Labels: "Quantization bytes" is now "Quantization format and size", as in the paper. The idle-power comparison is
+  described as five jobs on three dates (1.0.1: "five days"). The wording for the phone measurement no longer says that
+  the phone was charging.
+- `check.py` also checks the table of rules and `rule_gap.py`; `expected/gap.json` is new.
+- The table of effects is Table S6 of the supplement (1.0.1: Table S2), and two generated tables number the items 1 to 15
+  instead of I1 to I15. In the figure and tables, items 14 and 15 are called "Device and processor" and "Code or data linked".
+- Table of effects, thermal state: the repeated runs are no longer described as "entered at different temperatures". In
+  five of the 46 groups all runs started at the same temperature. The values did not change.
+- `data/unmatched_quotes.csv`: the cause given for P_0067 I4 was corrected.
+- `PROTOCOL.md`: deviation 13 records the comparison with the rules. `README.md` has the new title of the paper.
+- No document code (1, 0 or NA) changed, and all counts of 1.0.1 are the same. In the scripts of 1.0.1, only labels and the
+  new checks changed.
+
+## 1.0.1 (26 December 2026)
 
 - Thread count (I1): the NA rule is written out as rule R6 in `CODEBOOK.md` and applied to every document. When a document
   does not say which processor ran the model, the code is 0. Final codes that differ from 1.0.0: A_0054, A_0093, G_0027,

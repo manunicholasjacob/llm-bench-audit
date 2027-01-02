@@ -4,7 +4,7 @@ A_0083,I1,"two-column text interleaves the span (""there- work-dispatch"")",kept
 A_0097,I7,"hyphenation across a line break (""Jet-/son"")",kept: a phrase search of the saved text finds the statement
 A_0099,I11,table cells extracted out of order,kept: a phrase search of the saved text finds the statement
 A_0108,I12,list layout split across columns,kept: a phrase search of the saved text finds the statement
-P_0067,I4,table cells with a plus-minus sign that the text extraction mangles,kept: a phrase search of the saved text finds the statement
+P_0067,I4,quote matches exactly but has fewer than two words of three or more characters,kept: a phrase search of the saved text finds the statement
 P_0067,I6,"hyphenation across a line break (""ther-/mal"")",kept: a phrase search of the saved text finds the statement
 P_0157,I1,two-column text interleaves the span,kept: a phrase search of the saved text finds the statement
 P_0233,I1,two-column text interleaves the span,kept: a phrase search of the saved text finds the statement

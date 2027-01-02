@@ -9,8 +9,8 @@ I7,Power source or mode,8,52,15.4,8.0,27.5
 I8,Frequency or governor,3,60,5.0,1.7,13.7
 I9,Background load,3,60,5.0,1.7,13.7
 I10,Warm-up or cold state,21,60,35.0,24.2,47.6
-I11,Quantization bytes,14,45,31.1,19.5,45.7
+I11,Quantization format and size,14,45,31.1,19.5,45.7
 I12,Runtime version,18,60,30.0,19.9,42.5
 I13,Prompt and output length,17,60,28.3,18.5,40.8
-I14,Hardware identity,44,60,73.3,61.0,82.9
-I15,Artifact,20,60,33.3,22.7,45.9
+I14,Device and processor,44,60,73.3,61.0,82.9
+I15,Code or data linked,20,60,33.3,22.7,45.9

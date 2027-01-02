@@ -92,7 +92,7 @@ this work does not count. Keywords: github, code, artifact, available, zenodo, s
 | I3, I4 | H3 session-to-session and seed-to-seed spread |
 | I5 | H4 tails under contention |
 | I6 | H5 thermal state |
-| I7 | H6 power source and background work on a charging device |
+| I7 | H6 power source and background work on a phone |
 | I8 | H7 governor and clock policy |
 | I9 | H8 background load and instrumentation |
 | I10 | H9 cold versus warm |

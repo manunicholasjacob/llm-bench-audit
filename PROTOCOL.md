@@ -133,3 +133,6 @@ document is singled out as an example of poor practice.
    states 16.0% and 52 of 60 documents still state fewer than one third. Reading the eight documents that name a Jetson or a
    laptop without the processor as NA instead gives 12 of 35, with the same median and the same 52. A_0031 is listed in
    data/ambiguous_cells.csv.
+13. 2 Jan 2027. A comparison with six published rule sets was added after all coding was complete (rules/,
+   analysis/rule_gap.py). In this comparison, naming any quantization format or bit width counts as stated
+   (data/quantization_named.csv). No document code changed.

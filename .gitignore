@@ -1,2 +1,5 @@
 __pycache__/
 *.pyc
+corpus/fulltext/
+corpus/raw/
+rules/tables/
